@@ -1,0 +1,74 @@
+project: PRIV-12
+stage: R6A
+method: codec-conditioned evidence verification feasibility pilot
+independent_confirmation: false
+manuscript_writing_authorized: false
+cfea_modified: false
+dimensions:
+  width: 640
+  height: 384
+neutral_luma: 128
+effective_decoder_parameters:
+  bitdepth: 8
+  num_y_points: 2
+  y_points:
+    -
+      - 0
+      - 64
+    -
+      - 255
+      - 64
+  ar_coeff_lag: 0
+  grain_scale_shift: 0
+  scaling_shift: 8
+  ar_coeff_shift: 6
+  overlap_flag: 1
+  clip_to_restricted_range: 0
+  signaled_grain_scaling_minus_8: 0
+  signaled_ar_coeff_shift_minus_6: 0
+api_mapping: scaling_shift and ar_coeff_shift stored in the decoder are effective values. clip_to_restricted_range is 0 because the registration does not request restricted-range clipping.
+carrier: One lossless synthetic constant IVF is decoded only to obtain a dav1d-allocated picture. Luma and chroma are the registered constant. Grain parameters are written by this pilot and are not read from target media.
+seed_schedule:
+  initialization: 7391
+  increment: 3381
+  modulus: 65536
+  zero_replacement: 7391
+  source: research/R1B/src/common.py recurrence
+wrong_schedule_offsets:
+  - 128
+  - 256
+  - 384
+  - 512
+  - 640
+  - 768
+  - 896
+  - 1024
+  - 1152
+  - 1280
+  - 1408
+  - 1536
+  - 1664
+  - 1792
+  - 1920
+aggregation: Per frame, subtract the spatial mean and divide by the L2 norm. Average the registered session, then mean-center and L2-normalize. A reference bank repeats the same session start twice.
+score: q(K,U)=inner(L(K),U)/norm(L(K)); UNDEFINED when the centered fingerprint norm is zero.
+witness: "positive unique rank one requires q_primary>0 and q_primary strictly above every registered wrong-schedule score."
+gates:
+  A: information integrity is mandatory
+  B: at least 5 of 6 grain-on banks have a positive unique rank-one witness
+  C: "at least 5 of 6 banks have q(G)>q(B)"
+  D: at most 1 of 6 native banks and at most 1 of 6 grain-off banks have such a witness; E0 is reported separately
+  E: at least 5 valid changes, positive alignment in at least 5 of 6, median directional energy at least 0.10
+  F: all mandatory correctness controls pass
+target_scores_included: false
+scientific_limitations:
+  - This pilot uses previously observed M02 development recordings and is not independent confirmation.
+  - A positive template match is not proof of AV1 encoding history, camera identity, or complete decoder contamination.
+  - A negative match is not proof that a video is uncontaminated.
+  - The template is a codec-conditioned candidate direction, not an estimate of the exact target grain.
+  - Wrong-schedule ranks are a fixed specificity diagnostic and are not calibrated p-values.
+  - directional_energy_fraction is the squared projection of the centered fingerprint change onto the template, not the fraction of camera evidence explained.
+  - J_template is not claimed to equal J_true, and the projected component is not a recovered camera fingerprint.
+  - Template subtraction is not implemented as a mitigation method.
+  - Passing the feasibility gates does not establish attribution accuracy or manuscript readiness.
+  - No new Strong-GO is awarded by this pilot.

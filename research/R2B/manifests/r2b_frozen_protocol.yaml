@@ -1,0 +1,120 @@
+protocol: PRIV12-R2B
+status: prospective_preoutcome_freeze
+devices: [D01, D04, D07, D08]
+development_device: D01
+evaluation_devices: [D04, D07, D08]
+reference_role: flat
+probe_role: outdoor
+cohort_rule: four devices are included because both native recordings exist; devices are not excluded by historical PCE
+d02_d06: not downloaded and not resumed in R2B
+spatial_supports:
+  S320: {width: 320, height: 240, crop: even_center, resize: false}
+  S640: {width: 640, height: 384, crop: even_center, resize: false}
+crop_formula: "x = ((display_width - out_width) // 2) // 2 * 2; y uses display_height and out_height"
+temporal:
+  first_five: [0, 1, 2, 3, 4]
+  bank_start: 16
+  bank_count: 192
+  native_prefixes: [48, 96, 192]
+  encoded_prefixes: [48, 96]
+primary_baseline: S640 prefix 96
+color:
+  matrix_when_metadata_absent: ITU-R BT.601
+  explicit_full_range: no 16/235 or 16/240 scaling; chroma neutral 128; coefficients 1.402, 0.344136, 0.714136, 1.772
+  explicit_limited_range: R2A scales 255/219 and 255/224 with the same coefficients
+  absent_range_and_matrix_on_yuv420p: limited-range BT.601 fallback, recorded as a metadata gap
+  rounding: numpy rint half-to-even then clip 0..255
+  chroma: nearest 2x2 replication
+  historical_r2a_representation: unchanged
+prnu:
+  repository: https://github.com/polimi-ispl/prnu-python
+  commit: 91e1585a39287e26f9e770b71cf9124c35d9248d
+  wavelet: db4
+  levels: 4
+  sigma: 5
+  estimator: single-process extract_multiple_aligned formula, RPsum / (NN + 1)
+  pce: signed circular, exclusion radius 5, cardinality 121 when the 11x11 neighborhood does not wrap onto itself
+  upstream_pce: separate diagnostic, default neighborhood radius 2
+  undefined_score: null, never coerced to zero
+  tie: exact equality is not unique rank one
+qualification:
+  unique_rank_one: true
+  minimum_pce: 100.0
+  ratio: 2.0
+  comparison: "genuine >= 2 * max(1, largest other-reference score for that probe)"
+  impostor_definition: the other references for the same probe, not the maximum cell of a different probe
+  matrix_denominators: full 4 genuine and 12 different; evaluation submatrix 3 genuine and 6 different
+  peak_search_flag: same three rules on peak-search PCE, reported separately
+  primary_witness_score: fixed-coordinate PCE
+encoder:
+  implementation: SVT-AV1 Encoder Lib v4.0.1 via ffmpeg libsvtav1
+  preset: 6
+  fps: 15
+  threads: 1
+  pix_fmt: yuv420p
+  resolution: 640x384
+  frames: 96
+  frame_origin: native presentation index 16
+  seed_override: false
+  profiles:
+  - id: E0-Q28
+    crf: 28
+    film_grain: 0
+    denoise: null
+    svt_params: "film-grain=0:keyint=-1:scd=0:lp=1"
+  - id: E1-Q28-D1
+    crf: 28
+    film_grain: 8
+    denoise: 1
+    svt_params: "film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1"
+  - id: E1-Q28-D0
+    crf: 28
+    film_grain: 8
+    denoise: 0
+    svt_params: "film-grain=8:film-grain-denoise=0:keyint=-1:scd=0:lp=1"
+  - id: E0-Q18
+    crf: 18
+    film_grain: 0
+    denoise: null
+    svt_params: "film-grain=0:keyint=-1:scd=0:lp=1"
+  - id: E1-Q18-D0
+    crf: 18
+    film_grain: 8
+    denoise: 0
+    svt_params: "film-grain=8:film-grain-denoise=0:keyint=-1:scd=0:lp=1"
+contrasts:
+  principal: same representation on the flat reference and the outdoor probe
+  names: [native_vs_E0-Q28, native_vs_E0-Q18, E0-Q28_vs_E0-Q18, E0-Q28_vs_E1-Q28-D0_grain_off, E1-Q28-D0_vs_E1-Q28-D1_grain_off, E0-Q18_vs_E1-Q18-D0_grain_off, E1-Q28-D0_vs_E1-Q18-D0_grain_off]
+  interpretation: separately encoded streams; a contrast is the total configuration change, not one isolated mathematical term
+  cross_matrices: reported separately and are not substituted for the principal contrasts
+decoder:
+  modes: [grain_off_base, grain_on_stream_seed]
+  factorial: [BG-BB, GB-BB, GG-BB, GG-GB-BG+BB]
+  interaction: score contrast, not a physical energy decomposition
+  e0_control: grain-on bytes must equal grain-off bytes
+decision:
+  native_flag_for_primary: S640 prefix 96 of the same score variant
+  encoded_48_is_temporal_diagnostic: true
+  class_priority: [bb_reduces, bb_preserves, native_lost_during_encoding, gg_high_without_interpretable_decision, native_already_weak]
+  strict_witness: qualified BB fixed-coordinate evidence, identical bitstream bytes across decoder modes, unique BB rank one, and a different-device reference that overtakes or ties under GG
+  thresholds: [30, 60, 100]
+  thresholds_are_not_population_false_positive_rates: true
+representative_surfaces:
+  - native_D01
+  - native_D04
+  - native_D07_D08
+  - E1Q28D1_D01_BB
+  - E1Q28D1_D01_GG
+  - E1Q18D0_D01_BB
+  - E1Q18D0_D01_GG
+budget_seconds: 7200
+r2a_limitations:
+  protocol_sha256: 041a9fa8d1697c0fa325c1ea87518e2d7f827958c9c2d68caab7d21ec13797d6
+  preoutcome_freeze: protocol yaml only; there was no complete pre-outcome implementation freeze
+  retrospective_implementation_freeze: not created
+  pi_wavelet_replay: not fully independent; PyWavelets was unavailable in the PI audit environment
+archives:
+  P0: {sha256: 823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1, bytes: 221546926}
+  R0_R1A: {sha256: 26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34, bytes: 18166249}
+  R1B: {sha256: fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280, bytes: 102455196}
+  R2A: {sha256: bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566, bytes: 224324089}

@@ -1,0 +1,24 @@
+stage: R4B
+description: Full-resolution AV1, registered spatial supports, and downstream H.264 delivery.
+evaluation_outcomes_observed_at_freeze: false
+cfea_definitions_changed: false
+atol: 1e-08
+rtol: 1e-10
+thresholds: [30, 60, 100]
+profiles: [E0-Q18, E1-Q18-D0]
+svt_preset: 6
+svt_crf: 18
+film_grain: [0, 8]
+film_grain_denoise: 0
+h264: libx264 preset fast crf 23 threads 1
+crop_center: historical R3A even center
+crop_common_origin: [128, 128]
+half_support: 2x2 area mean, numpy rint half-to-even
+conditions: [PRECROP_CENTER, FULL_CENTER, FULL_COMMON_ORIGIN, FULL_CENTER_HALF, DELIVERY_CENTER]
+delivery_label: UPSTREAM_DECODER_ASSOCIATED_DELIVERY_CHANGE
+delivery_persistence: attenuated when the absolute fixed-H0 GG-BB delta is smaller and the sign is unchanged; zero at atol; sign change recorded separately
+simulated_masking_is_not_prevalence: true
+s1_versus_s2_is_not_a_pure_coordinate_contrast: true
+svt_expected: SVT-AV1 Encoder Lib v4.3.0
+recordings: R1 and P1 only
+reference_bank: one 96-frame enrollment recording

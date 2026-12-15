@@ -1,0 +1,61 @@
+stage: R2A
+status: FROZEN_BEFORE_EVALUATION
+prnu:
+  url: https://github.com/polimi-ispl/prnu-python
+  commit: 91e1585a39287e26f9e770b71cf9124c35d9248d
+  wavelet: db4
+  levels: 4
+  sigma: 5
+  wdft_sigma: 0
+  processes: 1
+  zero_mean: ZeroMeanTotal
+  wiener: wiener_dft using sample standard deviation ddof=1
+pce:
+  fixed_coordinate: displacement (0, 0) on real(ifft2(fft2(A)*conj(fft2(B))))
+  exclusion: circular 11x11, offsets -5..5, periodic boundary
+  denominator: mean square of the cells outside that neighborhood
+  sign: sign(correlation) * correlation^2 / denominator
+  undefined: zero background energy or non-finite value is null, never stored as zero
+  peak_search: largest signed correlation on the same surface, then the same exclusion
+  upstream: polimi crosscorr_2d and pce with neigh_radius 2, called on copies
+  upstream_w0: luminance projection rgb2gray only for the upstream 2D baseline; signed scores use the summed channel surface
+color:
+  name: priv12_r2a_bt601_limited_nearest
+  matrix: ITU-R BT.601
+  range_in: limited
+  range_out: full 0..255
+  chroma: nearest 2x2 replication
+  rounding: numpy rint
+  clipping: 0..255
+geometry:
+  size: [320, 240]
+  skip_frames: 16
+  retain_frames: 48
+  native_long_frames: 192
+  crop: historical even center crop of the displayed frame
+  resize: false
+prefixes: [8, 24, 48]
+thresholds: [30, 60, 100]
+tie_policy: rank is 1 plus the number of impostors with a strictly greater score; any exact impostor equality is a tie and ranked_first is false
+encoders:
+  svt: preset 6, crf 28, film-grain 8, film-grain-denoise 1, keyint -1, scd 0, lp 1; E0 uses film-grain 0 without denoise
+  aom: cpu-used 6, cq 28, denoise-noise-level 8; E0 uses denoise-noise-level 0; aomenc ivf
+outdoor_selection:
+  rule: lexicographically first native outdoor still, excluding outdoorWA and outdoorYT, respecting VISION errata, no fallback to a later file
+  urls:
+    D01: https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/videos/outdoor/D01_V_outdoor_still_0001.mp4
+    D02: https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/videos/outdoor/D02_V_outdoor_still_0001.mov
+    D04: https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/videos/outdoor/D04_V_outdoor_still_0001.mp4
+    D06: https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/videos/outdoor/D06_V_outdoor_still_0001.mov
+    D07: https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/videos/outdoor/D07_V_outdoor_still_0001.3gp
+    D08: https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/videos/outdoor/D08_V_outdoor_still_0001.mp4
+interpretation:
+  h1_retained_if: W2 same-position equal-seed median NCC for continuous grain-on versus grain-on exceeds 0.10 and exceeds five times the absolute grain-off versus grain-off median
+  baseline_limited_if: fewer than 4 of the available genuine devices are uniquely rank 1 on native 48-frame F2 peak-search signed PCE, or the median genuine score does not exceed the median impostor score
+representative_surface: D01 versus D02, SVT-AV1 continuous, W2, presentation index 0, registered device order
+archives:
+  p0_sha256: 823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1
+  r0_r1a_sha256: 26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34
+  r0_r1a_bytes: 18166249
+  r1b_sha256: fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280
+  r1b_bytes: 102455196

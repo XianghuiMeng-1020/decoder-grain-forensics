@@ -1,0 +1,51 @@
+stage: R3A
+title: Independent Video-ACID validation
+dataset: Video-ACID DuplicateDevices eval-A and eval-B
+models:
+  development: [M02]
+  evaluation: [M03, M05, M07]
+devices_per_model: [A, B]
+device_convention: DuplicateDevices/eval-A is physical device A; eval-B is physical device B
+selection_salt: PRIV12-R3A-271203
+selection_order: SHA256 of salt:model_id:device_id:member_path, first four eligible recordings
+roles: [R1, R2, P1, P2]
+enrollment: [R1, R2]
+probes: [P1, P2]
+minimum_frames: 112
+skip_frames: 16
+keep_frames: 96
+secondary_frames_per_recording: 48
+spatial_support: 640x384
+crop: even center crop, no resize
+playback_fps: 15
+playback_rate_meaning: experimental convention, not the capture rate
+color: audited R2B BT.601 convention
+full_range: no 16/235 scale, chroma neutral 128
+limited_range: scales 255/219 and 255/224
+absent_metadata: documented limited-range fallback
+container_range_conflict: yuvj plus a limited container tag is not scaled as limited; the decoded picture color range is used. Decoder pc selects explicit full-range BT.601. Source matrix tags are recorded and do not change the registered coefficients.
+prnu_commit: 91e1585a39287e26f9e770b71cf9124c35d9248d
+wavelet: db4
+levels: 4
+sigma: 5
+fingerprint: running sum RPsum/(NN+1), not an average of normalized fingerprints
+secondary_reference: R1 first 48 plus R2 first 48, not a prefix of the 192-frame bank
+pce: signed circular, exclusion radius 5, cardinality 121
+upstream_pce: separate diagnostic, radius 2
+encoder: SVT-AV1 preset 6, CRF 18, 640x384, yuv420p, 15 fps, threads 1
+profiles: [E0-Q18, E1-Q18-D0]
+e1_grain: strength 8, denoise 0, no manual seed
+e0_control: same-bitstream grain on/off byte identity; reconstruction error is not the pass rule
+qualification_pce: 100
+qualification_ratio: 2
+thresholds_diagnostic_only: [30, 60, 100]
+frame_positions: [0, 31, 63, 95]
+replay_cases:
+  - M02 A R1
+  - M02 B P1
+  - M03 A R1
+  - M03 B P1
+  - M07 A P2
+budget_seconds: 14400
+no_parameter_tuning: true
+evaluation_outcomes_not_yet_observed: true

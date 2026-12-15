@@ -1,0 +1,25 @@
+stage: R4AR
+description: PI-authorized correction after R4A outcomes were observed.
+not_the_original_prospective_r4a_protocol: true
+historical_r4a_outcomes_already_observed: true
+not_independent_confirmation: true
+atol: 1e-08
+rtol: 1e-10
+thresholds: [30, 60, 100]
+observed_representations: [K_rG, K_pG]
+missing_counterfactual: grain-disabled base fingerprint K_B
+modes:
+  A: both base counterfactuals, full CFEA
+  B: reference base only, GG minus BG, no split into DB and DD
+  C: probe base only, GG minus GB, no split into BD and DD
+  D: observed GG only, insufficient counterfactual evidence
+partial_term: PARTIAL_DECODER_INTERVENTION
+input_level_masking: true
+original_r4a_outputs_are_not_rewritten: true
+expected_comparisons: 900
+anchor_comparison: R3A__primary__E1-Q18-D0__factorial__M03_A__M03_B_P1
+replay_recordings: [M02_A_R1, M02_A_R2, M02_B_P1, M03_A_R1, M03_A_R2, M03_B_P1, M07_A_P2]
+prnu_commit: 91e1585a39287e26f9e770b71cf9124c35d9248d
+wavelet: db4
+levels: 4
+sigma: 5

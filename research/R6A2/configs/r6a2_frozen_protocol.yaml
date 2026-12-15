@@ -1,0 +1,106 @@
+project: PRIV-12
+stage: R6A2
+method: codec-conditioned evidence verification
+historical_cfea_outcomes_already_observed: true
+independent_confirmation: false
+manuscript_readiness_awarded: false
+cfea_modified: false
+r6a_modified: false
+support_threshold: 0.05
+support_threshold_meaning: "development-stage internal screening rule, not a calibrated forensic threshold"
+high_score_pce: 100
+high_score_coordinate: fixed H0
+phase_seeds:
+  - 61201
+  - 61202
+  - 61203
+  - 61204
+  - 61205
+  - 61206
+  - 61207
+  - 61208
+  - 61209
+  - 61210
+  - 61211
+  - 61212
+  - 61213
+  - 61214
+  - 61215
+phase_generator: numpy.random.Generator(numpy.random.PCG64(seed))
+wrong_schedule_offsets:
+  - 128
+  - 256
+  - 384
+  - 512
+  - 640
+  - 768
+  - 896
+  - 1024
+  - 1152
+  - 1280
+  - 1408
+  - 1536
+  - 1664
+  - 1792
+  - 1920
+baseline_B1_offset: 128
+baseline_B2_seed: 61201
+mismatch_geometry:
+  1920x1080: 1080x1920
+  1080x1920: 1920x1080
+  1280x720: 1920x1080
+gate_b:
+  denominator: 18
+  min_grain_on: 15
+  max_native: 2
+  max_grain_off: 2
+gate_c:
+  denominator: 18
+  min_positive: 15
+  min_median_directional_energy: 0.25
+gate_d:
+  min_flag_fraction: 0.8
+  max_median_absolute_relative_discrepancy: 0.5
+  empty_group_passes: false
+gate_e:
+  groups:
+    - - R4B
+      - FULL_CENTER
+    - - R4B
+      - FULL_COMMON_ORIGIN
+    - - R5
+      - FULL_CENTER
+    - - R5
+      - FULL_COMMON_ORIGIN
+  min_flag_fraction: 0.7
+  empty_group_passes: false
+insufficient_competing_high_score_negatives_below: 5
+witnesses:
+  - bank_id: M03_A_REF
+    kind: first_evaluation_reference
+  - bank_id: M05_B_P2
+    kind: registered_probe
+  - bank_id: M07_B_P2
+    kind: registered_probe
+  - bank_id: M02_A_REF
+    kind: development_thin_case
+  - pair_id: FV_D10_R1__FV_D39_P1
+    condition: DELIVERY_CENTER
+    kind: mandatory_delivery_pair
+information_separation: "interface and phase gate, not an operating-system sandbox"
+limitations:
+  - "Historical CFEA outcomes on these cohorts were already observed. R6A2 is technical validation, not untouched independent confirmation."
+  - "The 0.05 support threshold is a development-stage internal screening rule. It is not a calibrated forensic threshold, likelihood ratio, or population false-positive rate."
+  - Wrong-schedule and phase-randomized controls are fixed specificity diagnostics. They are not calibrated p-values.
+  - "A supported template match is not proof of AV1 history, camera identity, or complete decoder contamination."
+  - Failure to establish template support is not proof that a video is uncontaminated.
+  - The projected component is an observed fingerprint component aligned with a registered codec-generated direction. It is not recovered camera noise and it is not removed from the media.
+  - CFEA uses grain-on and grain-off counterparts that observed-only inference does not receive. A smaller template error does not make CCEV a replacement for CFEA.
+  - The empirical development baseline uses six previously observed M02 counterfactuals. It is not the CCEV template and it is not resized onto other geometries.
+  - FULL_CENTER_HALF applies 2x2 area averaging separately to the rendered fixture and the neutral base. Absolute PCE values from 640x384 and 320x192 are not interchangeable.
+  - DELIVERY_CENTER reuses the upstream full-resolution center-crop template as a hypothesis about retained structure. It is an exploratory persistence diagnostic.
+  - S1/S2 changes both codec coordinates and pictured content. It does not isolate a pure coordinate effect.
+  - "FloreView and VISION were released by the same University of Florence research group. They are separate acquisitions, not collections by different institutions."
+  - "E0 grain-disabled files that are byte-identical to grain-off files are aliases, not additional independent negative recordings."
+  - Information separation is an interface and phase gate. It is not an adversarially secure operating-system sandbox.
+  - No manuscript readiness is awarded by this stage.

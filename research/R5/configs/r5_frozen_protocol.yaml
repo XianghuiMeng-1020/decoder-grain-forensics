@@ -1,0 +1,35 @@
+stage: R5
+dataset: FloreView
+doi: 10.1109/ACCESS.2023.3321991
+license: CC BY-SA 4.0
+same_research_group_as_VISION: true
+evaluation_outcomes_observed_at_freeze: false
+cfea_definitions_changed: false
+devices: FV_D04 FV_D10 FV_D19 FV_D23 FV_D15 FV_D39
+roles: R1 from L1, P1 from L2
+selection_salt: PRIV12-R5-FLOREVIEW-271207
+device_id_in_selection_hash: official directory name
+frames: 16 through 111 inclusive
+profiles: E0-Q18 and E1-Q18-D0
+preset: 6
+crf: 18
+film_grain: 0 and 8
+denoise: 0 when grain is enabled
+h264: libx264 preset fast crf 23 threads 1
+center_crop: even historical center 640x384
+common_origin: 128,128
+half_support: 320x192 rint half-to-even
+conditions: FULL_CENTER FULL_COMMON_ORIGIN FULL_CENTER_HALF DELIVERY_CENTER
+thresholds: 30 60 100
+atol: 1e-08
+rtol: 1e-10
+svt_expected: SVT-AV1 Encoder Lib v4.3.0
+prnu_commit: 91e1585a39287e26f9e770b71cf9124c35d9248d
+geometry_label_basis: displayed orientation joined with recording id and condition
+container_yuvj_tv_conflict: R3A resolver uses decoded-frame color metadata
+source_codec: h264/avc1 or hevc/hvc1 when that is the official file in Nat/jpeg-h264
+d23_official_compressor: hvc1 in the registered jpeg-h264 directory
+delivery_file_only: INSUFFICIENT_COUNTERFACTUAL_EVIDENCE
+simulated_masking_is_not_prevalence: true
+no_development_cohort: true
+thresholds_not_fit_on_confirmation: true

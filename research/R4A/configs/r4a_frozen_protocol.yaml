@@ -1,0 +1,47 @@
+stage: R4A
+method: Counterfactual Forensic Evidence Attribution
+atol: 1e-08
+rtol: 1e-10
+thresholds: [30, 60, 100]
+exclusion: wrapped square radius 5, cardinality 121 on the registered 384x640 and 240x320 fingerprints
+displacement: FFT lag index; reported shift is the negative of the historical signed_shift
+pce: sign(C) * C^2 / mean(background^2); zero background energy is UNDEFINED
+difference: float64(K_G) - float64(K_B) on stored fingerprints
+not_assumed: D = F(Y - B)
+surfaces:
+  C_BB: C(K_rB, K_pB)
+  C_DB: C(D_r, K_pB)
+  C_BD: C(K_rB, D_p)
+  C_DD: C(D_r, D_p)
+  C_GG: C(K_rG, K_pG)
+common_displacements: [H0=(0,0), HGG=argmax signed C_GG, HBB=argmax signed C_BB]
+peak_reselection: S(C_GG,hGG) - S(C_BB,hBB) = [S(C_GG,hGG) - S(C_BB,hGG)] + [S(C_BB,hGG) - S(C_BB,hBB)]
+availability:
+  A: both counterparts
+  B: probe grain masked; report GB minus BB only
+  C: reference grain masked; report BG minus BB only
+  D: both masked; decoder contribution is not identified
+labels:
+  DECODER_DEPENDENT_CROSSING: GG reaches T and BB does not
+  JOINT_DECODER_DEPENDENT_CROSSING: GG reaches T and BB, GB, BG do not; subclass of the previous label
+  BASE_PERSISTENT_CROSSING: GG and BB both reach T; not evidence of device identity
+  DECODER_ASSOCIATED_SUPPRESSION: BB reaches T and GG does not
+  NO_REGISTERED_CROSSING: neither reaches T
+  PARTIAL_COUNTERFACTUAL_EVIDENCE: one side masked
+  INSUFFICIENT_COUNTERFACTUAL_EVIDENCE: both sides masked
+witnesses_selected_before_cfea_scores:
+  - genuine: R3A primary M02_A vs M02_A_P1 factorial
+  - same_model_different_device: R3A primary M02_A vs M02_B_P1 factorial
+  - different_model: R3A primary M02_A vs M03_A_P1 factorial
+  - e0_negative_control: R3A primary M02_A vs M02_A_P1 e0_control
+  - availability_mask_probe_grain: R3A primary M02_A vs M02_A_P1 factorial mask B
+additional_surfaces: every R3A primary evaluation different-device comparison with fixed GG PCE >= 100
+replay_recordings: [M02_A_R1, M02_A_R2, M02_B_P1, M03_A_R1, M03_A_R2, M03_B_P1, M07_A_P2]
+boundaries:
+  - High PCE is not itself proof of decoder contamination.
+  - Grain-off evidence is not proof of common acquisition origin.
+  - The method does not recover sensor detail removed by compression.
+  - Diagnostic thresholds are not calibrated operating points.
+  - The inspected R3A cohort is not untouched confirmation.
+  - Bilinearity of correlation is not the contribution.
+  - Turning grain synthesis off is the intervention, not the attribution method.

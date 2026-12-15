@@ -1,0 +1,128 @@
+{
+  "bitstream_sha256": {
+    "D01_E0": "4054b88568c173f0147b316cb356bf95fd59e9ae5c4e7a149dd55e1182ad291a",
+    "D01_E1": "bb5cd77fd47ca0ceceb438e87c32eb1925d49ae6ccec2b53d63532c3d4127f6f",
+    "D02_E0": "7143c9f191492330de4cabf6fc6c4888d63111e477fd6b1205497ec93d533e20",
+    "D02_E1": "47d0bf4920f4257bb5be78d9f58fffa02f32da0786f4f37108642c8060c76216",
+    "D04_E0": "4b96506258dfbbd5126156769e4d7dbe82145077da659661a5ba0d17ddd23327",
+    "D04_E1": "ffe0742ab56507cdaa1b7e5795371b010606bde91479e0f597bd6a96eddc5e41",
+    "D06_E0": "dc999e5a3868eb4f4a9fbdfb2e294c8e183100098aee510ef9d5def4ede354f2",
+    "D06_E1": "f17e4b4211994384e8e1348dc8da67245be08185feb84682ab003235cc2cfd02",
+    "D07_E0": "9a7fdc17f72ba9ab6d3a97affac99e9b757971c9522ca84880f24bea13d55ce5",
+    "D07_E1": "1817008a3cc8ecac2f7414951efe725f8033fc082f158fadbf84682a62284e3a",
+    "D08_E0": "8feeff642c5705084bca7325cd3f0274ecf8f7107df6af0053953dd004e25ba4",
+    "D08_E1": "53a7d8d05fb6b1374fc3e43aa18bca05ea964ff05da1018fbcace30a58907f5b"
+  },
+  "coded_order_note": "The coded-order list is not assigned to presentation positions. Effective seeds come from returned display pictures whose base frames match the historical grain-off sequence.",
+  "criteria": {
+    "absolute_median_alternative_grain_correlation": 0.1,
+    "median_raw_grain_correlation_reduction": 0.2,
+    "median_residual_correlation_reduction": 0.005
+  },
+  "decoder": {
+    "api": "7.0.0",
+    "apply_grain": 0,
+    "installed_library": "/opt/homebrew/lib/libdav1d.dylib",
+    "library": "dav1d",
+    "license": "BSD-2-Clause",
+    "max_frame_delay": 1,
+    "n_threads": 1,
+    "route": "private Dav1dFrameHeader copy supplied to dav1d_apply_grain; dav1d 1.5.3 reads the seed from the output picture frame header",
+    "source_tag": "https://github.com/videolan/dav1d/tree/1.5.3",
+    "system_library_modified": false,
+    "version": "1.5.3"
+  },
+  "directions": {
+    "primary": "the first listed device keeps its original seed; the second receives the alternative seed",
+    "reverse": "predefined mechanism control, not an additional acquisition-device pair"
+  },
+  "historical_coded_order_seeds": [
+    7391,
+    34439,
+    20915,
+    14153,
+    10772,
+    17534,
+    27677,
+    24296,
+    31058,
+    47963,
+    41201,
+    37820,
+    44582,
+    54725,
+    51344,
+    58106
+  ],
+  "input_archive_bytes": 221546926,
+  "input_archive_sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+  "manifest_sha256": {
+    "input_bitstream_manifest.csv": "93fdb238e0e4d8f05dbfa9ed16e67875d5f8c0a2d599ac9c43c92ebf6e96cbfd",
+    "nonseed_parameter_manifest.jsonl": "45f9234d7beabed6333a421d35277e0d0041656d84b00ce61aadb6013906e306",
+    "presentation_order_grain_manifest.jsonl": "cf5aa4588fcebedeff522e37f35b60e0c4c1368f998b6fbaf22eba9764162fce",
+    "registered_alternative_seeds.csv": "1d6618688265f47ef0fda832693ecde6e1b058238987e8c905cd1471a00b24a8"
+  },
+  "operator": {
+    "border": 8,
+    "channel": "Y",
+    "dtype": "float64",
+    "formula": "H(X)=X-GaussianFilter(X, sigma=1.2)",
+    "mode": "reflect",
+    "truncate": 4.0
+  },
+  "pairs": [
+    {
+      "devices": [
+        "D01",
+        "D02"
+      ],
+      "id": "D01D02",
+      "role": "development_diagnostic"
+    },
+    {
+      "devices": [
+        "D04",
+        "D06"
+      ],
+      "id": "A",
+      "role": "primary"
+    },
+    {
+      "devices": [
+        "D07",
+        "D08"
+      ],
+      "id": "B",
+      "role": "primary"
+    }
+  ],
+  "project": "PRIV-12",
+  "question": "How much of the observed cross-device noise agreement can be causally attributed to the shared pseudorandom realization, when reconstructed content and all other film grain parameters are held fixed?",
+  "replicate_bank": "accepted alternative seeds for one registered device pair and presentation index",
+  "schema": "priv12_r1a_frozen_protocol_v1",
+  "seed_digest": "SHA-256 of the UTF-8 preimage; first two bytes as an unsigned big-endian integer",
+  "seed_order": "device ID, presentation index, replicate index",
+  "seed_preimage": "PRIV12-R1A-271201 | device_id | presentation_index | replicate_index | counter",
+  "seed_rejections": [
+    "zero",
+    "own_original_effective_seed",
+    "partner_original_effective_seed",
+    "already_accepted_in_pair_presentation_bank"
+  ],
+  "source_sha256": {
+    "research/R1A/Makefile": "82f5be4ae919ba3a2bf9d2b3eda937bb35804a912bc9993439f9c5cf6a65f304",
+    "research/R1A/src/analyze.py": "ae6d9446fe441a083e24f8d1e143c250b264ddd1fa3776c3bc1eb35369d616a7",
+    "research/R1A/src/figures.py": "790bf338d45987c27c2c2feb69d1f59b5624f2e72f45aa369892f0db24d750c9",
+    "research/R1A/src/grainlib.py": "4b7191e1de8a1e570ac97a0785f69fc9fc39155fd4c7d38010dbb3de06f979c5",
+    "research/R1A/src/metrics.py": "a779bbd7ca6907ef940926506cc0e0e04161a3b82bce3613a10131ab36b2f6c0",
+    "research/R1A/src/prepare.py": "5f08df49b84a2eab9139b5bb02b238e5066c00f5b59370faa7629a79260d74c8",
+    "research/R1A/src/priv12_grain.c": "b5521532f3deffbcd161c143a9abc86787e6787a1a506cf9c3aeec6f769b51f2",
+    "research/R1A/src/priv12_grain.h": "0fa045a68d16cd3da00c9acbc13c5c9d7e5dd402109db2fb8cb6ade7f622fd47",
+    "research/R1A/src/probe_main.c": "5a07381abc84c901e604f9f0af004900b0329a0d164b10c79d81ae474fac0f3c",
+    "research/R1A/src/run_r1a.py": "c8d20e30086223023797143db2b08dfacd8112dc0baef93b36651dd85bd69477",
+    "research/R1A/src/seeds.py": "c564272835e9fca31b75e7f9072a539e642f426e9488b9a5c29d512f2ad3cffd",
+    "research/R1A/src/synthesize.py": "ef391f35f57ce15f5995daf109fc8fc8806cde6a010cc31c1e1f160f418fa39f",
+    "research/R1A/tests/test_r1a.py": "58cf816b2f9cc7335d1f63f938e1799780ad4002a9541c4b861772b88e5e2180"
+  },
+  "stage": "R1A"
+}
