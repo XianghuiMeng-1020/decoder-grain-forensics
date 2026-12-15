@@ -9,6 +9,7 @@ outputs/
 data/sources/
 *.yuv
 *.mp4
+!research/R0/resources/smoke/*.mp4
 *.ivf
 *.partial
 *.dylib
