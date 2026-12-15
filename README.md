@@ -48,8 +48,9 @@ The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==
 ```bash
 git clone https://github.com/XianghuiMeng-1020/decoder-grain-forensics.git
 cd decoder-grain-forensics
-python3 -m venv .venv
+python3.13 -m venv .venv
 . .venv/bin/activate
+python -m pip install -U pip
 python -m pip install -e ".[dev]"
 sh scripts/setup_environment.sh
 ```
