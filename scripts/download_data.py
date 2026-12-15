@@ -1,0 +1,116 @@
+#!/usr/bin/env python3
+"""Download registered FloreView recordings and verify their checksums.
+
+Source videos are not stored in this repository. A file that already
+matches the registered size and SHA-256 is left unchanged. A partial
+file is resumed. A checksum mismatch is reported and is not replaced
+with a different recording.
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_MANIFEST = ROOT / "data" / "manifests" / "floreview_sources.csv"
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for chunk in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def read_manifest(path: Path) -> list[dict]:
+    import csv
+
+    with path.open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    if not rows:
+        raise SystemExit(f"manifest is empty: {path}")
+    return rows
+
+
+def fetch(url: str, destination: Path, expected_bytes: int) -> None:
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    partial = destination.with_suffix(destination.suffix + ".partial")
+    offset = partial.stat().st_size if partial.exists() else 0
+    request = urllib.request.Request(url)
+    if offset:
+        request.add_header("Range", f"bytes={offset}-")
+    try:
+        response = urllib.request.urlopen(request, timeout=120)
+    except urllib.error.HTTPError as exc:
+        raise SystemExit(f"download failed {url}: HTTP {exc.code}") from exc
+    except urllib.error.URLError as exc:
+        raise SystemExit(f"download failed {url}: {exc.reason}") from exc
+    status = getattr(response, "status", 200)
+    if offset and status == 200:
+        offset = 0
+        partial.unlink(missing_ok=True)
+    mode = "ab" if offset else "wb"
+    with response, partial.open(mode) as handle:
+        while True:
+            chunk = response.read(1 << 20)
+            if not chunk:
+                break
+            handle.write(chunk)
+    size = partial.stat().st_size
+    if expected_bytes and size != expected_bytes:
+        raise SystemExit(
+            f"size mismatch for {destination.name}: expected {expected_bytes}, received {size}. "
+            "The partial file was kept and was not replaced with another source."
+        )
+    digest = sha256_file(partial)
+    partial.replace(destination)
+    return digest
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Download registered FloreView source recordings.")
+    parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
+    parser.add_argument("--data-dir", type=Path, default=ROOT / "data" / "sources")
+    parser.add_argument("--limit", type=int, default=0, help="Download at most this many files. Zero means all.")
+    args = parser.parse_args()
+    rows = read_manifest(args.manifest)
+    if args.limit:
+        rows = rows[: args.limit]
+    failures = 0
+    for row in rows:
+        relative = Path(row["relative_path"])
+        destination = args.data_dir / relative
+        expected = row["sha256"].strip().lower()
+        expected_bytes = int(row["bytes"])
+        if destination.exists() and destination.stat().st_size == expected_bytes and sha256_file(destination) == expected:
+            print(f"verified {relative}")
+            continue
+        print(f"download {row['url']}")
+        try:
+            digest = fetch(row["url"], destination, expected_bytes)
+        except SystemExit as exc:
+            print(exc, file=sys.stderr)
+            failures += 1
+            continue
+        if digest != expected:
+            destination.unlink(missing_ok=True)
+            print(
+                f"checksum mismatch for {relative}: expected {expected}, computed {digest}. "
+                "No substitute file was kept.",
+                file=sys.stderr,
+            )
+            failures += 1
+            continue
+        print(f"stored {relative}")
+    if failures:
+        raise SystemExit(f"{failures} source files could not be verified")
+
+
+if __name__ == "__main__":
+    main()

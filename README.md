@@ -1,0 +1,128 @@
+# When Noise Agreement Is Not Camera Evidence: Decoder-Synthesized Grain in AV1 Video Forensics
+
+**Decoder Grain Forensics**
+
+AV1 film grain can be synthesized by the decoder from metadata in a bitstream. Two decodes of the same bitstream, one with grain enabled and one with grain disabled, can produce different noise fingerprints. Agreement between those fingerprints is evidence about the decoder, not by itself evidence about the camera.
+
+This repository contains the implementations, registered configurations, template arrays, reference results, and replay entrypoints for that study.
+
+![Same-bitstream grain intervention and temporal-origin crossings](assets/figures/overview.svg)
+
+## What the software does
+
+**Decoder-induced shared forensic evidence.** A source recording is canonicalized and encoded once. The same bitstream is decoded with film grain off (`B`) and film grain on (`G`). `N` is the decoded original dataset representation. It is not a raw sensor image, and it is not `B`.
+
+**Counterfactual attribution.** Correlation surfaces are decomposed on that identical bitstream:
+
+`C(G, G) = C(B, B) + C(B, G−B) + C(G−B, B) + C(G−B, G−B)`
+
+The identity is checked on the full surface. Scores are reported at a fixed location, at a common location, and at independently selected peaks. PCE values are not added together.
+
+**Conditional codec-structure verification.** A centered fingerprint is scored against a primary grain template and a registered bank of schedule and phase controls. Support requires the primary score to be at least 0.05 and strictly greater than every registered control. The value 0.05 is a threshold on the primary score, not a margin.
+
+Spatial-origin and temporal-origin experiments test when that agreement follows the decoder's grain schedule. A fixed-location score projection and a template-subspace ablation are included as further investigations. They are not general fingerprint-restoration or pair-attribution methods.
+
+## Findings carried by the reference tables
+
+On the temporal-origin cohort, matched content with different grain schedules reverses the supported template hypothesis for 11 of 12 recordings at full-frame center and at the common-origin crop. `FV_D40_R1` is the recording without that support.
+
+Different-device joint crossings at full-frame center, fixed zero displacement, and diagnostic PCE threshold 100:
+
+| Comparison | Joint crossings |
+| --- | ---: |
+| L128 with L128 | 24/30 |
+| L128 with R0 | 0/30 |
+| R0 with R0 | 23/30 |
+| R0 with L128 | 0/30 |
+
+The same pattern holds for the common-origin crop in the reference table: matched windows cross, and the crossed schedule does not. Both registered signed joint-component contrasts agree on all 30 different-device pairs.
+
+Across the independent-device grain-on fingerprints, conditional template support is 31/32. Grain-off support is 0/32. Native support is 0/32. The unsupported grain-on fingerprint is `FV_D34_R1` at the common-origin crop.
+
+The diagnostic PCE threshold is not a calibrated false-positive rate for a population of cameras. Template support does not identify a camera, and absence of support is not an unconditional detector of a missing camera.
+
+## Installation
+
+The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, and `PyWavelets==1.8.0`. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom version is 3.12.1. A newer libaom binary is not a substitute for that version.
+
+```bash
+git clone https://github.com/XianghuiMeng-1020/decoder-grain-forensics.git
+cd decoder-grain-forensics
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install -e ".[dev]"
+sh scripts/setup_environment.sh
+```
+
+`scripts/setup_environment.sh` prints the tools it can find. It does not download a different encoder and present it as 4.3.0.
+
+## Data
+
+FloreView recordings are not in this repository. The twelve temporal-origin sources, their official URLs, sizes, and SHA-256 values are in `data/manifests/floreview_sources.csv`. The dataset page is [https://lesc.dinfo.unifi.it/FloreView/](https://lesc.dinfo.unifi.it/FloreView/). The recordings are CC BY-SA 4.0 and are not redistributed here.
+
+```bash
+python scripts/download_data.py
+python scripts/prepare_data.py
+python scripts/prepare_templates.py
+```
+
+`download_data.py` resumes partial files, skips files that already match the registered checksum, and stops when a download is the wrong size or digest. `prepare_data.py` only checks that the files exist until you pass `--execute`. Canonical YUV is written under the output directory you choose:
+
+```bash
+python scripts/prepare_data.py --execute --output outputs/media
+```
+
+## Replay and reproduction
+
+Numerical replay recomputes the temporal-origin correlations, PCE, conditional scores, support decisions, and contrasts from the stored arrays. It also recomputes the template-subspace categories for the rows whose fingerprint arrays are in the repository. Rows without those arrays are counted in the report and are not treated as replayed. The fixed-location projection implementation and its reference table are included; the historical projection strips are not in the compact array set, so that table is not replayed by this command.
+
+```bash
+python scripts/verify_results.py
+python scripts/make_overview.py
+pytest
+```
+
+`verify_results.py` writes `outputs/verify_results.json`. It does not replace the reference tables.
+
+End-to-end media reproduction encodes the canonical inputs and decodes each bitstream twice:
+
+```bash
+python scripts/run_experiments.py --check-config
+python scripts/run_experiments.py --family temporal_origin --execute --output outputs/media
+```
+
+`--family temporal_origin --execute` requires the canonical JSON written by `prepare_data.py --execute`. Other families remain executable from the preserved modules under `research/` together with their manifests. Their large intermediate frame caches are not stored in Git. `scripts/reproduce_results.py` runs the numerical replay and prints the media commands.
+
+Build the grain decoder on a machine with dav1d headers before a media run:
+
+```bash
+sh scripts/build_grain_library.sh
+```
+
+## Repository structure
+
+```text
+configs/          registered dataset, codec, and experiment values
+src/decoder_grain_forensics/   workspace setup and import path
+research/         preserved implementations, templates, fingerprints, reference tables
+scripts/          download, preparation, replay, and figure generation
+data/manifests/   source URLs and checksums
+tests/            numerical convention tests
+assets/figures/   overview figure
+```
+
+The directories inside `research/` keep the layout the implementations use to locate templates and reference tables. Public commands do not require editing those paths. Set `--output` or the environment variable `DGF_OUTPUT` for new media. `DGF_ROOT` overrides the repository root when the tree is relocated.
+
+## Extending the implementation
+
+The correlation, PCE, template score, projection, and subspace functions are importable after `decoder_grain_forensics.configure()`. A new experiment can call those functions on arrays it computes, write into a separate output directory, and leave `research/**/results` unchanged. The support threshold, control bank, encoder profile, and frame windows are registered values. Changing them creates a new experiment; it does not reproduce the tables in this repository.
+
+## Citation
+
+See `CITATION.cff`. This is a software citation. It is not a claim that a paper has been published.
+
+## License
+
+Project license: all rights reserved until the author selects a license. See `LICENSE`.
+
+The vendored PRNU implementation in `research/R2A/third_party/prnu-python` is MIT and remains under that license. See `NOTICE`. FloreView recordings are not covered by the software license.
