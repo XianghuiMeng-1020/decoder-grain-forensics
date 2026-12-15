@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_disabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D29",
+    "model_id": "Motorola_MotoG5SPlus",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D29_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D29_R1__B.npy",
+    "representation": "B",
+    "sha256": "712d8ca5b697dacf0936a47c70f46eef80cd0e0e04a769ccc9fe70f11486c2c2",
+    "source_sha256": "4fc927cc98d0fd5a880677026b697c738c8da468656f2e468db3081c33734143"
+  },
+  "source_sha256": "4fc927cc98d0fd5a880677026b697c738c8da468656f2e468db3081c33734143"
+}

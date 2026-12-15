@@ -1,0 +1,22 @@
+{
+  "bytes": 715921465,
+  "mismatches": 0,
+  "partial_excluded": "True",
+  "recordings": [
+    "FV_D01_R1",
+    "FV_D01_P1",
+    "FV_D18_R1",
+    "FV_D18_P1",
+    "FV_D31_R1",
+    "FV_D31_P1",
+    "FV_D40_R1",
+    "FV_D40_P1",
+    "FV_D44_R1",
+    "FV_D44_P1",
+    "FV_D46_R1",
+    "FV_D46_P1"
+  ],
+  "redownloaded": false,
+  "utc": "2026-12-15T02:50:32Z",
+  "verified_sources": 12
+}

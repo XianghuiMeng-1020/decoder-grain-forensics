@@ -1,0 +1,33 @@
+{
+  "r6b1_records": {
+    "expected_sha256": "6b5e0af7a7fd903d27c806d25555c8545ddf675aab1ace7caf52da0c62d35993",
+    "located_names": [
+      "PRIV12_R6B1_PI_HANDOFF.zip"
+    ],
+    "matches": [],
+    "note": "The records archive was not reconstructed. A different R6B1 handoff, when present, is listed under its own hash.",
+    "status": "ABSENT",
+    "unsplit_workspace_handoff": {
+      "bytes": 1732421988,
+      "is_records_archive": false,
+      "path": "PRIV12_R6B1_PI_HANDOFF.zip",
+      "sha256": "f49b0874b170da0b540f9fb89ae4e05b9a51369f8d4b02d087f3869ea5ba774a"
+    }
+  },
+  "r6cd_archive": {
+    "bytes": 133169486,
+    "expected_bytes": 133169486,
+    "expected_sha256": "0db62ee1bed261e889ebb508427756aa57c5f236ebdd8376decaf5c99ec58da4",
+    "matches": true,
+    "path": "PRIV12_R6CD_PI_HANDOFF.zip",
+    "present": true,
+    "sha256": "0db62ee1bed261e889ebb508427756aa57c5f236ebdd8376decaf5c99ec58da4"
+  },
+  "r6cd_freeze": {
+    "expected_sha256": "cd902c5baad32260941204277f76a6e8761a0439e46e4fee7c5aad048f8050e1",
+    "matches": true,
+    "path": "research/R6CD/r6cd_frozen_implementation.zip",
+    "present": true,
+    "sha256": "cd902c5baad32260941204277f76a6e8761a0439e46e4fee7c5aad048f8050e1"
+  }
+}

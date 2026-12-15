@@ -1,0 +1,53 @@
+{
+  "eligible_devices": 31,
+  "ranked_official": [
+    "D36_Xiaomi_RedmiNote9",
+    "D32_Samsung_GalaxyA52s",
+    "D34_Google_Pixel5",
+    "D41_LG_V50ThinQ",
+    "D38_Xiaomi_Redmi5Plus",
+    "D26_Huawei_Nova5T",
+    "D09_Sony_XperiaM2",
+    "D29_Motorola_MotoG5SPlus",
+    "D42_LG_G7ThinQ",
+    "D07_Samsung_GalaxyNote8",
+    "D18_Samsung_GalaxyS6",
+    "D21_OnePlus_6T",
+    "D28_Motorola_MotoG",
+    "D30_Samsung_GalaxyS10+",
+    "D31_Xiaomi_MiA2Lite",
+    "D40_Motorola_MotoG9Plus",
+    "D17_Samsung_GalaxyS21+",
+    "D11_Huawei_Mate10Lite",
+    "D05_Huawei_P9Lite",
+    "D16_Samsung_GalaxyA12",
+    "D45_LG_G4c",
+    "D20_Xiaomi_RedmiNote8",
+    "D33_Huawei_Mate10Pro",
+    "D25_Samsung_GalaxyS20+",
+    "D06_Motorola_MotoG",
+    "D12_Huawei_P30Lite",
+    "D03_Huawei_P8Lite",
+    "D46_Xiaomi_MiMix3",
+    "D44_Samsung_GalaxyS10",
+    "D01_Samsung_GalaxyA40",
+    "D43_OnePlus_8T"
+  ],
+  "rule": "Metadata eligibility uses the R5 Nat/jpeg-h264 L1/L2 rules, the 112-frame metadata minimum, and a full-frame template geometry. More than eight eligible devices are reduced by SHA-256 rank of 20261214 and the official name.",
+  "seed": "20261214",
+  "selected_before_download": [
+    "D36_Xiaomi_RedmiNote9",
+    "D32_Samsung_GalaxyA52s",
+    "D34_Google_Pixel5",
+    "D41_LG_V50ThinQ",
+    "D38_Xiaomi_Redmi5Plus",
+    "D26_Huawei_Nova5T",
+    "D09_Sony_XperiaM2",
+    "D29_Motorola_MotoG5SPlus"
+  ],
+  "supported_geometries": [
+    "1080x1920",
+    "1280x720",
+    "1920x1080"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "evaluation",
+    "condition": "FULL_CENTER_HALF",
+    "device_id": "A",
+    "device_key": "M05_A",
+    "independent_extraction": true,
+    "model_id": "M05",
+    "range_mode": "full",
+    "recording_id": "M05_A_P1",
+    "relative_path": "research/R4B/fingerprints/FULL_CENTER_HALF__M05_A_P1__G.npy",
+    "representation": "G",
+    "role": "P1",
+    "sha256": "5a2ff61cfc3f6d2e7b4623a606fca8499292b11b519183771bdde23c528ec82d",
+    "shape": "192x320",
+    "source_sha256": "a817a1a928afadabedecc3b73be9bb226f9683092d62e6a5a85b3368cc6dd8a5",
+    "w2_sha256": "b781e7b114a7b1d1d6f9c74bf4e8203a9694eae9ccbe7c9229f9b85bd41d44e1"
+  },
+  "source_sha256": "a817a1a928afadabedecc3b73be9bb226f9683092d62e6a5a85b3368cc6dd8a5"
+}

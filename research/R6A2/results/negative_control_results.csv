@@ -1,0 +1,5 @@
+control,supported,denominator,note
+native,0,18,primary evaluation banks
+grain_off,0,18,primary evaluation banks
+e0,0,18,reported separately from grain-off
+e0_aliases,124,152,aliases are not additional independent negative recordings

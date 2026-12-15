@@ -1,0 +1,44 @@
+{
+  "independent_pi_execution": false,
+  "levels": 4,
+  "local_replay_executed": true,
+  "numpy": "2.3.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "python": "3.13.4 (main, Jun  3 2025, 15:34:24) [Clang 17.0.0 (clang-1700.0.13.3)]",
+  "pywavelets": "1.8.0",
+  "pywavelets_linux_wheels": {
+    "distribution": "PyWavelets",
+    "executed_in_the_local_scientific_environment": false,
+    "license": "MIT",
+    "project_url": "https://pypi.org/project/PyWavelets/1.8.0/",
+    "provenance": "Official PyPI bdist_wheel files. Digests were compared with the PyPI JSON digests and with a local SHA-256 of the downloaded bytes.",
+    "substitutes_the_local_wavelet_implementation": false,
+    "version": "1.8.0",
+    "wheels": [
+      {
+        "bytes": 4454604,
+        "filename": "pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "installed_or_executed_locally": false,
+        "platform": "manylinux_2_17_x86_64",
+        "python": "cp313",
+        "relative_path": "research/R4AR/wheels/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "sha256": "aa0607a9c085b8285bc0d04e33d461a6c80f8c325389221ffb1a45141861138e",
+        "url": "https://files.pythonhosted.org/packages/bf/1a/bfca9eab23bd7b27843b0ce95c47796033a7b2c93048315f5fc5d6ac6428/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+      },
+      {
+        "bytes": 4412669,
+        "filename": "pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "installed_or_executed_locally": false,
+        "platform": "manylinux_2_17_aarch64",
+        "python": "cp313",
+        "relative_path": "research/R4AR/wheels/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+        "sha256": "426ff3799446cb4da1db04c2084e6e58edfe24225596805665fd39c14f53dece",
+        "url": "https://files.pythonhosted.org/packages/da/55/87b4ad6128b2e85985908e958e856e0b680cdcc03cc490e2cc995164b13a/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+      }
+    ]
+  },
+  "scipy": "1.17.0",
+  "sigma": 5.0,
+  "wavelet": "db4"
+}

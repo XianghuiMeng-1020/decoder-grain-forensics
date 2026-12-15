@@ -1,0 +1,21 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "development",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_id": "A",
+    "device_key": "M02_A",
+    "independent_extraction": true,
+    "model_id": "M02",
+    "range_mode": "limited",
+    "recording_id": "M02_A_R1",
+    "relative_path": "research/R4B/fingerprints/FULL_COMMON_ORIGIN__M02_A_R1__N.npy",
+    "representation": "N",
+    "role": "R1",
+    "sha256": "20356b3f9fd2e548325e1fc69e3969eaa25f03e958c2d7a27fca1a4cfdcc400f",
+    "shape": "384x640",
+    "source_sha256": "3382ce2bdb5308958b93954f3c4d880077f32a21857aecc6366ead044b0fd3cf",
+    "w2_sha256": "28a9ac06b1856de604f1293bda5b57ba389973ecf00979e15498973f7e6bbddf"
+  },
+  "source_sha256": "3382ce2bdb5308958b93954f3c4d880077f32a21857aecc6366ead044b0fd3cf"
+}

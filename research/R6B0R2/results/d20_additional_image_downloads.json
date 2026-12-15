@@ -1,0 +1,293 @@
+{
+  "header_scan_rows": [
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.679620027542114,
+      "exif_orientation": 3,
+      "relative_path": "images/flat/D20_I_flat_0084.jpg",
+      "returncode": 0,
+      "selection_key": "9a56bb423aae855f4dca326f8991ad5ecc2acdfcb999ef9ea6fed814f16a4ae4",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.675050973892212,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0076.jpg",
+      "returncode": 0,
+      "selection_key": "9a74070ffd43967ef3fce1d4163999dbcfd0d90eca8bb6dd336d9271ecfc5371",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.678761005401611,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0034.jpg",
+      "returncode": 0,
+      "selection_key": "9a9921fee7c614b3bb524527489a566370047255fdec2a6db9751fc8b1fd34a1",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.627455949783325,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0047.jpg",
+      "returncode": 0,
+      "selection_key": "9f0c0f9d8ffd9779005542cfe27e283ea7149b98ec3f65274a02605276c1bef2",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 5.324465751647949,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0001.jpg",
+      "returncode": 0,
+      "selection_key": "a169a97e2d1df9c42d189fb1347f0e15d9c67acbd94876e8d1a7c0e2815b5ac3",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.636116027832031,
+      "exif_orientation": 3,
+      "relative_path": "images/flat/D20_I_flat_0027.jpg",
+      "returncode": 0,
+      "selection_key": "a55f4655d285d111f6a40862d668e031face5aa096b020a3aef5c272951f9a0a",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": false,
+      "display_height": 2592,
+      "display_width": 1936,
+      "elapsed": 4.642740964889526,
+      "exif_orientation": 8,
+      "relative_path": "images/flat/D20_I_flat_0070.jpg",
+      "returncode": 0,
+      "selection_key": "ad1aaa3983980e32ae30005b95eae994464995e296b6bf7200f48719dec36871",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": false,
+      "display_height": 2592,
+      "display_width": 1936,
+      "elapsed": 4.619700908660889,
+      "exif_orientation": 6,
+      "relative_path": "images/flat/D20_I_flat_0014.jpg",
+      "returncode": 0,
+      "selection_key": "b2405ed1c3b962e6b73871361786ecf9c07ced4b478680b89cdf35a2da42287c",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": false,
+      "display_height": 2592,
+      "display_width": 1936,
+      "elapsed": 4.633302688598633,
+      "exif_orientation": 6,
+      "relative_path": "images/flat/D20_I_flat_0036.jpg",
+      "returncode": 0,
+      "selection_key": "b2ed5f302e032e8fb3b7f5bcd64850aadfab15ce4f8704eaaf39815ee992e252",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": false,
+      "display_height": 2592,
+      "display_width": 1936,
+      "elapsed": 4.668472766876221,
+      "exif_orientation": 6,
+      "relative_path": "images/flat/D20_I_flat_0041.jpg",
+      "returncode": 0,
+      "selection_key": "b4cb591e30d225c442f6f60f3ea96b1a78bb7c076fa5fe7405af70e4092ab5d4",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.680962085723877,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0023.jpg",
+      "returncode": 0,
+      "selection_key": "b4f1f24baeafb0cb0f9d802b02a8628880bbecfa1265c82c58650f1d41855efb",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": false,
+      "display_height": 2592,
+      "display_width": 1936,
+      "elapsed": 4.655681133270264,
+      "exif_orientation": 6,
+      "relative_path": "images/flat/D20_I_flat_0026.jpg",
+      "returncode": 0,
+      "selection_key": "b5975dee4d0b6bbc1810f34500356c61da68018158968526ca1fbebc2bd4f278",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.634034872055054,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0095.jpg",
+      "returncode": 0,
+      "selection_key": "b7a9f47c88755370111219b8ee44b61af69927d56b5cd519cf6730b7ddca73d6",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 4.626517057418823,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0085.jpg",
+      "returncode": 0,
+      "selection_key": "b8f2db5e9e12f7ff4e281e20b9cabf593beda4773455a5ae986392fc554bb428",
+      "stored_height": 1936,
+      "stored_width": 2592
+    },
+    {
+      "bytes": 131072,
+      "compatible": true,
+      "display_height": 1936,
+      "display_width": 2592,
+      "elapsed": 5.533665657043457,
+      "exif_orientation": 1,
+      "relative_path": "images/flat/D20_I_flat_0113.jpg",
+      "returncode": 0,
+      "selection_key": "bedcbe7482f0610ed6f0ffd7c443ce92c61f267242dee1c5612a6e67f556204e",
+      "stored_height": 1936,
+      "stored_width": 2592
+    }
+  ],
+  "outcomes": [
+    {
+      "bytes": 1115357,
+      "content_length": 1115357,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0084.jpg",
+      "sha256": "2bbee9ea5060d1b303d5ee7901b3134bd53421c6a9a0d26bac0f4a48715b19b4"
+    },
+    {
+      "bytes": 1097178,
+      "content_length": 1097178,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0076.jpg",
+      "sha256": "8d43a161190b9466753b52f0c817bbf61c5b18ecb4272a6d1352aaa0803ac04f"
+    },
+    {
+      "bytes": 1116733,
+      "content_length": 1116733,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0034.jpg",
+      "sha256": "e581297dac979bfc92a2c33d3dca3eb6acf9223a68e0df325d19497938191e98"
+    },
+    {
+      "bytes": 1221001,
+      "content_length": 1221001,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0047.jpg",
+      "sha256": "5394382d19579595d2c73715fbf8085b3378cdc1991e1c919293e9c8295aefbb"
+    },
+    {
+      "bytes": 1158158,
+      "content_length": 1158158,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0001.jpg",
+      "sha256": "71deee7fadcd8f152ed040cf514fbcd83b4203ea897e978230a3628f197cba89"
+    },
+    {
+      "bytes": 1216314,
+      "content_length": 1216314,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0027.jpg",
+      "sha256": "95e6aa68de993af242304d702863d5335bcea9e75c73747cd620a4be01bf4c7e"
+    },
+    {
+      "bytes": 1222308,
+      "content_length": 1222308,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0023.jpg",
+      "sha256": "81a03c869db2970b937b279479925728cb67b0671da5d5e2be59e407826aba61"
+    },
+    {
+      "bytes": 1233352,
+      "content_length": 1233352,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0095.jpg",
+      "sha256": "67c7e947efc98140192ed4d7fc305375f216ebdae07b6650870711d56b3d4168"
+    },
+    {
+      "bytes": 1274017,
+      "content_length": 1274017,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0085.jpg",
+      "sha256": "89f7083b61310580bec1f62751f5a68649d7deeea01c460f6ec85c709771c6a5"
+    },
+    {
+      "bytes": 1101014,
+      "content_length": 1101014,
+      "method": "existing_complete",
+      "ok": true,
+      "path": "datasets/VISION/native/r6b0/D20/images/flat/D20_I_flat_0113.jpg",
+      "sha256": "935bf798c9117c124d1fe3be92be00b58cfad90c88bd100b32d012129bf98f68"
+    }
+  ],
+  "targets": [
+    "images/flat/D20_I_flat_0084.jpg",
+    "images/flat/D20_I_flat_0076.jpg",
+    "images/flat/D20_I_flat_0034.jpg",
+    "images/flat/D20_I_flat_0047.jpg",
+    "images/flat/D20_I_flat_0001.jpg",
+    "images/flat/D20_I_flat_0027.jpg",
+    "images/flat/D20_I_flat_0023.jpg",
+    "images/flat/D20_I_flat_0095.jpg",
+    "images/flat/D20_I_flat_0085.jpg",
+    "images/flat/D20_I_flat_0113.jpg"
+  ]
+}

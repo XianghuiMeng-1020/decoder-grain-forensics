@@ -1,0 +1,4 @@
+representation,reference,probe,original_fixed_pce,regenerated_fixed_pce,score_difference
+N,M03_A_N_ref192,M03_B_P1_N_probe96,0.25355205822437205,0.25355205822437205,0
+B,M03_A_B_ref192,M03_B_P1_B_probe96,-0.090683131324273414,-0.090683131324273414,0
+G,M03_A_G_ref192,M03_B_P1_G_probe96,21137.470686468951,21137.470686468951,0

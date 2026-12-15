@@ -1,0 +1,11 @@
+{
+  "evidence": {
+    "inference_loads": 6,
+    "inference_module_imports_private_evaluation": false,
+    "missing_observed_paths": [],
+    "private_load_refused": true,
+    "unexpected_inference_paths": []
+  },
+  "name": "true_inference_input_isolation",
+  "passed": true
+}

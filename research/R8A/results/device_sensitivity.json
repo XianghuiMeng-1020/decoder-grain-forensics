@@ -1,0 +1,118 @@
+{
+  "folds": [
+    {
+      "left_out_device": "FV_D09",
+      "full_denominator": 39,
+      "applicable": 39,
+      "unavailable": 0,
+      "t1": 30,
+      "t1_coverage": 0.7692307692307693,
+      "t1_or_t2": 30,
+      "b0": 39,
+      "b1": 39,
+      "b2": 39,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D26",
+      "full_denominator": 38,
+      "applicable": 38,
+      "unavailable": 0,
+      "t1": 29,
+      "t1_coverage": 0.7631578947368421,
+      "t1_or_t2": 29,
+      "b0": 38,
+      "b1": 38,
+      "b2": 38,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D29",
+      "full_denominator": 39,
+      "applicable": 39,
+      "unavailable": 0,
+      "t1": 27,
+      "t1_coverage": 0.6923076923076923,
+      "t1_or_t2": 27,
+      "b0": 39,
+      "b1": 39,
+      "b2": 39,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D32",
+      "full_denominator": 38,
+      "applicable": 38,
+      "unavailable": 0,
+      "t1": 30,
+      "t1_coverage": 0.7894736842105263,
+      "t1_or_t2": 30,
+      "b0": 38,
+      "b1": 38,
+      "b2": 38,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D34",
+      "full_denominator": 48,
+      "applicable": 48,
+      "unavailable": 0,
+      "t1": 35,
+      "t1_coverage": 0.7291666666666666,
+      "t1_or_t2": 35,
+      "b0": 48,
+      "b1": 48,
+      "b2": 48,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D36",
+      "full_denominator": 38,
+      "applicable": 38,
+      "unavailable": 0,
+      "t1": 31,
+      "t1_coverage": 0.8157894736842105,
+      "t1_or_t2": 31,
+      "b0": 38,
+      "b1": 38,
+      "b2": 38,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D38",
+      "full_denominator": 40,
+      "applicable": 40,
+      "unavailable": 0,
+      "t1": 28,
+      "t1_coverage": 0.7,
+      "t1_or_t2": 28,
+      "b0": 40,
+      "b1": 40,
+      "b2": 40,
+      "b2_unavailable": 0
+    },
+    {
+      "left_out_device": "FV_D41",
+      "full_denominator": 39,
+      "applicable": 39,
+      "unavailable": 0,
+      "t1": 30,
+      "t1_coverage": 0.7692307692307693,
+      "t1_or_t2": 30,
+      "b0": 39,
+      "b1": 39,
+      "b2": 39,
+      "b2_unavailable": 0
+    }
+  ],
+  "devices": [
+    "FV_D09",
+    "FV_D26",
+    "FV_D29",
+    "FV_D32",
+    "FV_D34",
+    "FV_D36",
+    "FV_D38",
+    "FV_D41"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "crf": 18,
+  "h264": {
+    "codec": "libx264",
+    "crf": 23,
+    "preset": "fast",
+    "threads": 1
+  },
+  "historical_r3a_string": "SVT-AV1 Encoder Lib v4.3.0",
+  "new_av1_bitstreams": 32,
+  "new_h264_bitstreams": 32,
+  "preset": 6,
+  "profiles": [
+    "E0-Q18",
+    "E1-Q18-D0"
+  ],
+  "svt_matches_historical_r3a_string": true,
+  "svt_version_lines": [
+    "Svt[info]: SVT [version]:\tSVT-AV1 Encoder Lib v4.3.0"
+  ]
+}

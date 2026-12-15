@@ -1,0 +1,127 @@
+{
+  "cfea_ccev_definition_files": [
+    {
+      "in_r6cd_freeze_delta": false,
+      "path": "research/R4A/src/r4a/metrics.py",
+      "present": true,
+      "sha256": "2b835e03fa8c3ad1e281c3dc607a0ebab5f9c55325834a3f3d2ffb9bcedac79b"
+    },
+    {
+      "in_r6cd_freeze_delta": false,
+      "path": "research/R4AR/src/r4ar/availability.py",
+      "present": true,
+      "sha256": "3ba6c76050f66fd9ee98ad7ae3b6323893baf6f842d700195861344e73651692"
+    },
+    {
+      "in_r6cd_freeze_delta": false,
+      "path": "research/R6A2/src/r6a2/inference.py",
+      "present": true,
+      "sha256": "a998103b5ea32b8c9b8b453456b4c470d359a9d492f06a355d3cd1b6cf0637e8"
+    },
+    {
+      "in_r6cd_freeze_delta": false,
+      "path": "research/R2B/src/r2b/prnu_local.py",
+      "present": true,
+      "sha256": "8f77edd72d1ee65e2be823ca4c4b50090c52fe2331b3ad6ed73bd78e4a279f1d"
+    },
+    {
+      "in_r6cd_freeze_delta": false,
+      "path": "research/R2A/src/pce_scores.py",
+      "present": true,
+      "sha256": "f5aa5fe2bb593c075f288dbe7a908f8137ef190a33645a4f47429a6ed3b2f3cb"
+    }
+  ],
+  "chronology": {
+    "order": [
+      "The prospective R6CD freeze was written before forensic scores and contains the KeyError fixture lookup and the checkpoint tail slice.",
+      "SVT-D1 encodes and fingerprints were produced after the reconstruction-call repair that is inside the freeze.",
+      "fixture.py was amended after synthesis raised KeyError and before any fixture result row existed.",
+      "The first complete run reused checkpoints whose tail slice overlapped the previous recording.",
+      "media.py was then amended to store only the rows added for the current recording, and the checkpoint payloads were filtered to that recording.",
+      "The final R6CD tables were rebuilt from those filtered checkpoints. CFEA, CCEV and CCEV-W2 source files were not in the diff."
+    ],
+    "original_freeze_replaced": false,
+    "original_freeze_sha256": "cd902c5baad32260941204277f76a6e8761a0439e46e4fee7c5aad048f8050e1"
+  },
+  "definitions_unchanged_by_amendment": true,
+  "explanations": [
+    {
+      "affected_outputs": [
+        "synthetic_spatial_fixture_manifest.csv",
+        "synthetic_spatial_causality_results.csv",
+        "synthetic_fixture_note.json",
+        "representative_neutral_1920x1080_position0.npy"
+      ],
+      "change": "registered_params nests neutral_luma under effective_parameters. The frozen lookup raised KeyError after synthesis and before a fixture row was written.",
+      "definitions_changed": false,
+      "path": "src/r6cd/fixture.py"
+    },
+    {
+      "affected_outputs": [
+        "encoder_manifest.csv",
+        "matched_base_results.csv",
+        "grain_mechanism_results.csv",
+        "codec_generalization_summary.csv"
+      ],
+      "change": "The reconstruction call was aligned to the three-argument function. Checkpoint serialization now keeps the matched and grain rows created for the current recording instead of a tail that included the previous recording.",
+      "definitions_changed": false,
+      "path": "src/r6cd/media.py"
+    }
+  ],
+  "files": [
+    {
+      "changed": true,
+      "diff_path": "research/R6CD_R/witnesses/fixture.py.diff",
+      "executed_sha256": "51b7c7e2c589c5d944ef3fe6f270411d5e440a2aba3ca3903aab989123ac07d3",
+      "frozen_sha256": "3e36d327a4cad09e685050ab748e0395fb7819493ed5cdc3ac77f295fdb952ff",
+      "path": "src/r6cd/fixture.py"
+    },
+    {
+      "changed": true,
+      "diff_path": "research/R6CD_R/witnesses/media.py.diff",
+      "executed_sha256": "4106c9c1ff3b8fdd54130a6e7b0e6b697d74da5c904a7128e8a3c0eccbafba54",
+      "frozen_sha256": "44bda66607c0d6068fd4d6ecc6c1fc5e39b63e49e57c63203ed46a107d7cfa6d",
+      "path": "src/r6cd/media.py"
+    }
+  ],
+  "freeze_member_count_excluding_sha256sums": 11,
+  "other_freeze_members_unchanged": true,
+  "other_members": [
+    {
+      "path": "configs/PI_AUTHORIZED_PROTOCOL.md",
+      "same_as_freeze": true
+    },
+    {
+      "path": "src/r6cd/__init__.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "src/r6cd/forensics.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "src/r6cd/common.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "src/r6cd/pipeline.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "src/r6cd/correction.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "tests/test_r6cd.py",
+      "same_as_freeze": true
+    },
+    {
+      "path": "manifests/registered_source_manifest.csv",
+      "same_as_freeze": true
+    },
+    {
+      "path": "manifests/encoder_profile_manifest.json",
+      "same_as_freeze": true
+    }
+  ]
+}

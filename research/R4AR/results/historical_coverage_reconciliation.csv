@@ -1,0 +1,4 @@
+record,status,rows,detail,original,r2a_archived,r2a_archived_factorial,r2a_archived_e0,r2b_d1,total,factorial,e0_control,comparisons,added,cells_are_not_independent_devices
+note,r2a_independent_e0e0_not_expanded,144,These rows are one mode pair. They are not expanded into artificial four-mode comparisons.,,,,,,,,,,,
+note,coverage_counts,,,784,84,66,18,32,900,562,338,,,
+denominator,,,,784,,,,,,562,338,900,116,true

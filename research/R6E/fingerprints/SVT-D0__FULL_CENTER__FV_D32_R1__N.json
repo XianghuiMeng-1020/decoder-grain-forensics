@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "native_displayed_crop",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D32",
+    "model_id": "Samsung_GalaxyA52s",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D32_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D32_R1__N.npy",
+    "representation": "N",
+    "sha256": "824491ea341f94d3417198cc4ce7201b77283e27b4edac749e0782b6173c46ed",
+    "source_sha256": "02be4eaf9e08252bea4b90c2c40e7ece7b4bdd68936b3e346f1fd14161bf17d5"
+  },
+  "source_sha256": "02be4eaf9e08252bea4b90c2c40e7ece7b4bdd68936b3e346f1fd14161bf17d5"
+}

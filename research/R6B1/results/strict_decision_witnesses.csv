@@ -1,0 +1,11 @@
+quality,track,candidate_set,probe_device,assignment,type,name,impostor_index,case_level,workflow_qualified
+Q18,N,external,D05,still_evaluation,A,genuine_rejection,,false,true
+Q18,N,external,D20,still_evaluation,A,genuine_rejection,,false,true
+Q18,N,full,D05,still_evaluation,A,genuine_rejection,,false,true
+Q18,B,external,D05,still_evaluation,A,genuine_rejection,,false,true
+Q18,B,external,D14,move_evaluation,A,genuine_rejection,,false,true
+Q18,B,external,D20,still_evaluation,A,genuine_rejection,,false,true
+Q18,B,full,D05,still_evaluation,A,genuine_rejection,,false,true
+Q18,B,full,D14,move_evaluation,A,genuine_rejection,,false,true
+Q10,N,full,D02,still_evaluation,A,genuine_rejection,,false,true
+Q10,B,full,D02,still_evaluation,A,genuine_rejection,,false,true

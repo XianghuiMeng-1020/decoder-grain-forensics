@@ -1,0 +1,191 @@
+{
+  "accepted_counts_retained": true,
+  "aom_build_status": "READY",
+  "aom_ccev_applicability": "LIMITED",
+  "aom_mechanism_outcome": "EXECUTED",
+  "aom_summary": [
+    {
+      "base_persistent_crossings_threshold_100": 0,
+      "ccev_joint_denominator": 18,
+      "ccev_support_on_joint_crossings": 18,
+      "ccev_w2_extended": false,
+      "comparison_groups": 36,
+      "condition": "FULL_CENTER",
+      "different_device_joint_crossings": 15,
+      "g_template_supported_recordings": 12,
+      "genuine_groups": 6,
+      "genuine_joint_crossings": 3,
+      "hypothesis": "existing_unweighted_recurrence_aggregate",
+      "joint_decoder_dependent_crossings_threshold_100": 18,
+      "mean_pattern_energy": 0.004639783869554967,
+      "mean_pooled_grain_energy": 0.4290229691399468,
+      "profile": "AOM-E1",
+      "quality_matched_to_svt": false
+    },
+    {
+      "base_persistent_crossings_threshold_100": 0,
+      "ccev_joint_denominator": 32,
+      "ccev_support_on_joint_crossings": 32,
+      "ccev_w2_extended": false,
+      "comparison_groups": 36,
+      "condition": "FULL_COMMON_ORIGIN",
+      "different_device_joint_crossings": 27,
+      "g_template_supported_recordings": 12,
+      "genuine_groups": 6,
+      "genuine_joint_crossings": 5,
+      "hypothesis": "existing_unweighted_recurrence_aggregate",
+      "joint_decoder_dependent_crossings_threshold_100": 32,
+      "mean_pattern_energy": 0.004592708231490336,
+      "mean_pooled_grain_energy": 0.42917902911150896,
+      "profile": "AOM-E1",
+      "quality_matched_to_svt": false
+    }
+  ],
+  "checkpoint_exact_24": true,
+  "checks": [
+    {
+      "id": 1,
+      "name": "r6cd_archive",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "original_freeze_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "amendment_limited_to_two_files",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "checkpoint_denominators",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "r6b1_records",
+      "status": "ABSENT"
+    },
+    {
+      "id": 6,
+      "name": "accepted_r6b2_counts",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "svt_fixed_h0_counts",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "svt_peak_persistent_separate",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "fixture_not_repeated",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "encoder_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "encode_count",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "e0_negative_controls",
+      "status": "PASS"
+    },
+    {
+      "byte_equal_count": 0,
+      "id": 13,
+      "name": "e1_decoder_rows",
+      "status": "PASS"
+    },
+    {
+      "failures": 0,
+      "id": 14,
+      "name": "cfea_identity_failures",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "observed_only_seal",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "multiset_agreements": 12,
+      "name": "private_validation_after_seal",
+      "order_agreements": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "comparison_groups",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "prospective_freeze",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "no_ccev_w2_extension",
+      "status": "PASS"
+    }
+  ],
+  "created_utc": "2026-12-13T16:33:22.531065+00:00",
+  "freeze_sha256": "e9e7af4b1a62dac6aa0bec5b23881d602f0de1fd4265a4979b7a76a0e1af6c89",
+  "handoff": {
+    "bitstreams": {
+      "bytes": 47752656,
+      "path": "PRIV12_R6CD_R_BITSTREAMS.zip",
+      "sha256": "9cf2b415c1914492471b1aee67ed562f95f493d93bf6370ebc1a73cc08988984"
+    },
+    "bytes": 82571618,
+    "members": 246,
+    "path": "PRIV12_R6CD_R_PI_HANDOFF.zip",
+    "sha256": "59ddb5bc5092584f08370f2c567e2d3f6af0f62e1aeb0785a8bfa213ebf5af0f"
+  },
+  "historical_evidence_integrity": "PASS",
+  "implementation_amendment_closure": "CLOSED",
+  "manuscript_writing_authorized": false,
+  "publication_readiness_awarded": false,
+  "r6b1_records": "ABSENT",
+  "r6e_authorized": false,
+  "reporting_closure": "CLOSED",
+  "status": "R6CD_R_COMPLETE_PENDING_PI_AUDIT",
+  "svt_summary_retained": {
+    "FULL_CENTER": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 11,
+      "different_model_joint_crossings": 8,
+      "genuine_joint_crossings": 2,
+      "joint_crossings": 13,
+      "same_model_joint_crossings": 3
+    },
+    "FULL_COMMON_ORIGIN": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 17,
+      "different_model_joint_crossings": 14,
+      "genuine_joint_crossings": 3,
+      "joint_crossings": 20,
+      "same_model_joint_crossings": 3
+    }
+  }
+}

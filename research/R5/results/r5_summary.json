@@ -1,0 +1,67 @@
+{
+  "cfea_definitions_changed": false,
+  "correctness_failed": [],
+  "cross_platform_extraction_is_not_hash_equality": true,
+  "disk_free_bytes_at_start": 241488359424,
+  "environment": {
+    "independent_pi_execution": false,
+    "numpy": "2.3.5",
+    "python": "3.13.4",
+    "pywavelets": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "freeze": {
+    "bytes": 890794,
+    "evaluation_outcomes_observed_at_freeze": false,
+    "sha256": "5cf1210c2e912a52901ae5d4d23685b2f2ecd41e0601cee01b8eca60bc78711f"
+  },
+  "historical_archives_match": true,
+  "historical_outputs_overwritten": false,
+  "limitations": [
+    "Diagnostic thresholds are not calibrated forensic operating points.",
+    "Thirty different-device cells are nested in six devices.",
+    "S1 and S2 change both codec coordinates and pictured content.",
+    "Absolute PCE values from 640x384 and 320x192 supports are not interchangeable.",
+    "The H.264 branches are two delivery histories.",
+    "A delivered file without the upstream bitstream and processing history has insufficient counterfactual evidence.",
+    "CFEA is not established here as a better source classifier.",
+    "FloreView and VISION come from the same research group.",
+    "This confirmation cohort was not used to tune the method."
+  ],
+  "packages": {
+    "desktop": [
+      "outputs/export/PRIV12_R5_PI_HANDOFF.zip",
+      "outputs/export/PRIV12_R5_REPLAY_D04_R1.zip",
+      "outputs/export/PRIV12_R5_REPLAY_D10_P1.zip"
+    ],
+    "primary": {
+      "bytes": 252431782,
+      "members": 551,
+      "path": "PRIV12_R5_PI_HANDOFF.zip",
+      "sha256": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a",
+      "verified": true
+    },
+    "supplements": [
+      {
+        "bytes": 307943747,
+        "members": 37,
+        "path": "PRIV12_R5_REPLAY_D04_R1.zip",
+        "sha256": "86be469b4b0d0210093bd4fce185e34c03d21217a91508bc1cc86374be30d2d0",
+        "verified": true
+      },
+      {
+        "bytes": 286867417,
+        "members": 37,
+        "path": "PRIV12_R5_REPLAY_D10_P1.zip",
+        "sha256": "e3f2ce036fe1184bef0580bcdc4a67253ded691155d05166444e3c3fb0e8a365",
+        "verified": true
+      }
+    ]
+  },
+  "publication_readiness_awarded": false,
+  "simulated_masking_is_not_prevalence": true,
+  "stage": "R5",
+  "status": "R5_COMPLETE_PENDING_PI_AUDIT",
+  "surface_identity_failures": 0,
+  "vision_and_floreview_share_a_research_group": true
+}

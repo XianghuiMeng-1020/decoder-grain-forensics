@@ -1,0 +1,16 @@
+{
+  "calibration_cells_scored_before_evaluation": true,
+  "created_utc": "2026-12-11T18:12:04.440695+00:00",
+  "devices": [
+    "D02",
+    "D06",
+    "D05",
+    "D14",
+    "D15"
+  ],
+  "thresholds": {
+    "image_W0": 37.42570844441914,
+    "image_W1": 0.0040719692146731325,
+    "image_W2": 0.010906367718173774
+  }
+}

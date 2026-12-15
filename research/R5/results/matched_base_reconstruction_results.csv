@@ -1,0 +1,13 @@
+byte_equal,max_abs,sum_square,sum_abs,unequal_samples,recording_id
+true,0,0,0,0,FV_D04_R1
+true,0,0,0,0,FV_D04_P1
+true,0,0,0,0,FV_D10_R1
+true,0,0,0,0,FV_D10_P1
+true,0,0,0,0,FV_D19_R1
+true,0,0,0,0,FV_D19_P1
+true,0,0,0,0,FV_D23_R1
+true,0,0,0,0,FV_D23_P1
+true,0,0,0,0,FV_D15_R1
+true,0,0,0,0,FV_D15_P1
+true,0,0,0,0,FV_D39_R1
+true,0,0,0,0,FV_D39_P1

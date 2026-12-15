@@ -1,0 +1,73 @@
+{
+  "all_match": true,
+  "archives": [
+    {
+      "bytes": 261369728,
+      "exists": true,
+      "expected_bytes": 261369728,
+      "expected_sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+      "match": true,
+      "name": "R4B_handoff",
+      "relative": "PRIV12_R4B_PI_HANDOFF.zip",
+      "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0"
+    },
+    {
+      "bytes": 397484,
+      "exists": true,
+      "expected_bytes": 397484,
+      "expected_sha256": "4917b082fce0b91f0f44f5520d4d5e33045596044e385273310d32edf70cc050",
+      "match": true,
+      "name": "R4B_freeze",
+      "relative": "research/R4B/r4b_frozen_implementation.zip",
+      "sha256": "4917b082fce0b91f0f44f5520d4d5e33045596044e385273310d32edf70cc050"
+    },
+    {
+      "bytes": 34613751,
+      "exists": true,
+      "expected_bytes": 34613751,
+      "expected_sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+      "match": true,
+      "name": "R4AR_handoff",
+      "relative": "PRIV12_R4AR_PI_HANDOFF.zip",
+      "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be"
+    },
+    {
+      "bytes": 395867915,
+      "exists": true,
+      "expected_bytes": 395867915,
+      "expected_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+      "match": true,
+      "name": "R3A_handoff",
+      "relative": "PRIV12_R3A_PI_HANDOFF.zip",
+      "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+    }
+  ],
+  "destructive_cleanup": false,
+  "disk_free_bytes": 241488359424,
+  "disk_total_bytes": 994610155520,
+  "local_supplements": [
+    {
+      "bytes": 460149252,
+      "exists": true,
+      "expected_bytes": 460149252,
+      "expected_sha256": "d0f27a08bab120e6abae9f0490b52cf64a84e2a310db74bc65c6748fdcb60ffa",
+      "local_absence_would_be_required_to_call_this_data_loss": false,
+      "match": true,
+      "name": "PRIV12_R4B_REPLAY_CROPS_ORIGIN_A.zip",
+      "sha256": "d0f27a08bab120e6abae9f0490b52cf64a84e2a310db74bc65c6748fdcb60ffa",
+      "uploaded_to_pi_in_previous_turn": false
+    },
+    {
+      "bytes": 393302800,
+      "exists": true,
+      "expected_bytes": 393302800,
+      "expected_sha256": "9916964d108e7057c5c1371a3b8cee65ed5251e410b5b873a503d5eb1c75c7fd",
+      "local_absence_would_be_required_to_call_this_data_loss": false,
+      "match": true,
+      "name": "PRIV12_R4B_REPLAY_CROPS_DELIVERY.zip",
+      "sha256": "9916964d108e7057c5c1371a3b8cee65ed5251e410b5b873a503d5eb1c75c7fd",
+      "uploaded_to_pi_in_previous_turn": false
+    }
+  ],
+  "local_supplements_match": true
+}

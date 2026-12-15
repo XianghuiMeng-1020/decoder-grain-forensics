@@ -1,0 +1,19 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "confirmation",
+    "condition": "FULL_CENTER_HALF",
+    "device_key": "FV_D19",
+    "independent_extraction": true,
+    "model_id": "Google_Pixel3a",
+    "range_mode": "limited",
+    "recording_id": "FV_D19_R1",
+    "relative_path": "research/R5/fingerprints/FULL_CENTER_HALF__FV_D19_R1__B.npy",
+    "representation": "B",
+    "role": "R1",
+    "sha256": "ef889c03e86c6bd2632278f45f597bbfe40932445f4bb2530c310bfeef521bdd",
+    "shape": "192x320",
+    "source_sha256": "867db2b5ba820318bfd5f689ccd5c29a65590373a24c17060d99b8f58bb76594"
+  },
+  "source_sha256": "867db2b5ba820318bfd5f689ccd5c29a65590373a24c17060d99b8f58bb76594"
+}

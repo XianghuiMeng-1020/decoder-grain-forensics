@@ -1,0 +1,19 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "confirmation",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D04",
+    "independent_extraction": true,
+    "model_id": "Xiaomi_RedmiNote8T",
+    "range_mode": "limited",
+    "recording_id": "FV_D04_P1",
+    "relative_path": "research/R5/fingerprints/FULL_CENTER__FV_D04_P1__B.npy",
+    "representation": "B",
+    "role": "P1",
+    "sha256": "d521cddd95c12a610a8ce51d195d762a0c450afd3ddc3a02aa97a259206f5766",
+    "shape": "384x640",
+    "source_sha256": "9e572e85fefdc3f10519308af290382f4d4e34d33c2be84a4f1788e1c0fa4eda"
+  },
+  "source_sha256": "9e572e85fefdc3f10519308af290382f4d4e34d33c2be84a4f1788e1c0fa4eda"
+}

@@ -1,0 +1,116 @@
+{
+  "exitstatus": 0,
+  "collected": 21,
+  "passed": 21,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_01_historical_input_integrity",
+      "outcome": "passed",
+      "duration_seconds": 0.00044712499948218465
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_02_native_decoder_initialization",
+      "outcome": "passed",
+      "duration_seconds": 0.060609249980188906
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_03_presentation_frame_alignment",
+      "outcome": "passed",
+      "duration_seconds": 0.045537208032328635
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_04_metadata_ownership_and_isolation",
+      "outcome": "passed",
+      "duration_seconds": 0.05798695795238018
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_05_original_seed_reproduction",
+      "outcome": "passed",
+      "duration_seconds": 0.0004552080063149333
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_06_sham_intervention_equivalence",
+      "outcome": "passed",
+      "duration_seconds": 0.022438666026573628
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_07_base_picture_invariance",
+      "outcome": "passed",
+      "duration_seconds": 0.0003125829971395433
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_08_nonseed_parameter_invariance",
+      "outcome": "passed",
+      "duration_seconds": 0.051907457993365824
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_09_alternative_seed_validity",
+      "outcome": "passed",
+      "duration_seconds": 0.0036412079934962094
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_10_deterministic_seed_registration",
+      "outcome": "passed",
+      "duration_seconds": 0.004272125021088868
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_11_no_forbidden_seed_collisions",
+      "outcome": "passed",
+      "duration_seconds": 0.0009361249976791441
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_12_e0_negative_control",
+      "outcome": "passed",
+      "duration_seconds": 0.0002495000371709466
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_13_no_double_grain_application",
+      "outcome": "passed",
+      "duration_seconds": 0.0012927499483339489
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_14_signed_pixel_subtraction",
+      "outcome": "passed",
+      "duration_seconds": 0.00043583300430327654
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_15_linear_residual_reconstruction",
+      "outcome": "passed",
+      "duration_seconds": 0.015733459033071995
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_16_four_term_covariance_decomposition",
+      "outcome": "passed",
+      "duration_seconds": 0.0027792920009233057
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_17_normalized_covariance_identity",
+      "outcome": "passed",
+      "duration_seconds": 0.002037958998698741
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_18_undefined_correlation_handling",
+      "outcome": "passed",
+      "duration_seconds": 0.0004567920113913715
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_19_deterministic_intervention_replay",
+      "outcome": "passed",
+      "duration_seconds": 0.20579483400797471
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_20_device_pair_and_repeated_measure_denominators",
+      "outcome": "passed",
+      "duration_seconds": 0.0033132920507341623
+    },
+    {
+      "nodeid": "research/R1A/tests/test_r1a.py::test_21_freeze_precedes_primary_outcomes",
+      "outcome": "passed",
+      "duration_seconds": 0.0002253329730592668
+    }
+  ],
+  "asan": "unavailable_platform_init_abort",
+  "ubsan": "executed_clean_before_registered_run"
+}

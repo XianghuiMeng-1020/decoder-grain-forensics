@@ -1,0 +1,130 @@
+{
+  "commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "compatibility_patch": {
+    "file": "prnu/functions.py",
+    "function": "inten_scale",
+    "reason": "NumPy 2 raises on uint8 subtraction below zero. The exp is evaluated in float64. Pixels below 252 are still replaced by im/252, which is the value retained by NumPy 1.23.",
+    "upstream_copy": "prnu/functions.py.upstream"
+  },
+  "files": {
+    "LICENSE.md": {
+      "bytes": 1068,
+      "sha256": "1d8084ef9ea897ec462ce6c0e538f97967894699aac65c933804062714d3330a"
+    },
+    "README.md": {
+      "bytes": 676,
+      "sha256": "ddc84fbe7262f8b5156ff86e5f3bb40fb01e71ec418772f5ebb5a9164e106936"
+    },
+    "example.py": {
+      "bytes": 2884,
+      "sha256": "d0e069a21a69435529e08817a74850e3ec935819fdf9a78690774097f29a1cc4"
+    },
+    "prnu/__init__.py": {
+      "bytes": 235,
+      "sha256": "c08e77cd5006255f606f7d262259136d6edc2c256cea37181a33d9971380a3ec"
+    },
+    "prnu/__pycache__/__init__.cpython-313.pyc": {
+      "bytes": 481,
+      "sha256": "57e5da06168980015a608c72fa82010deb5edf2b565ad4ce062facbab534d819"
+    },
+    "prnu/__pycache__/functions.cpython-313.pyc": {
+      "bytes": 25327,
+      "sha256": "693234c4cd41d45d5396ec4d3b0bfba63f01fb89267869ad7cc25b6c6dbd860b"
+    },
+    "prnu/functions.py": {
+      "bytes": 17119,
+      "sha256": "3f3ddc640f0437d792fdd2a95c0c6adb0a5299327155fb175bf2df33f212a1fa"
+    },
+    "prnu/functions.py.upstream": {
+      "bytes": 16907,
+      "sha256": "9c26c0c854283145218950c7a63f04ef894b7c1b735bb18249ac42d74408b45f"
+    },
+    "requirements.txt": {
+      "bytes": 56,
+      "sha256": "16e7ddaf241c7e7e80dc3754630dd091c2ab5d2d1d80659e8aed7c62c3664b0d"
+    },
+    "test/__init__.py": {
+      "bytes": 211,
+      "sha256": "7b11968836ffd4a0b0a5434cfb5e7c526a987a13faf9fe2cddc5165ed7b2ed91"
+    },
+    "test/__pycache__/test_prnu.cpython-313.pyc": {
+      "bytes": 8895,
+      "sha256": "8407ab3566ca2a71ad54aae7540f81d84c2555b982d16c444f9352a6c170ed25"
+    },
+    "test/data/camera.jpg": {
+      "bytes": 790253,
+      "sha256": "55274751d89bd4a63b77f773ab75669ccc202564e4f394e5ee506515947638bf"
+    },
+    "test/data/ff-jpg/Nikon_D70s_0_22193.JPG": {
+      "bytes": 735683,
+      "sha256": "daaa914254d427b3713d6ae2782ee805256eb70e90be12f2d51758b92644c876"
+    },
+    "test/data/ff-jpg/Nikon_D70s_1_23220.JPG": {
+      "bytes": 766611,
+      "sha256": "4c5473a164e1cf6d82db917d345f262e940626185442581c7c689fca2ba3a44d"
+    },
+    "test/data/nat-jpg/Nikon_D70s_0_22115.JPG": {
+      "bytes": 790253,
+      "sha256": "55274751d89bd4a63b77f773ab75669ccc202564e4f394e5ee506515947638bf"
+    },
+    "test/data/prnu1.jpg": {
+      "bytes": 1043516,
+      "sha256": "14324ef14574470983ece7ac3cd0b341ee7403017cc5f58b0eb06ea93f1b8663"
+    },
+    "test/data/prnu2.jpg": {
+      "bytes": 1121307,
+      "sha256": "d3eb4a64e641f6559de7e2a331f0484ccb9d4fada4568068c3f05fc6f3b8447d"
+    },
+    "test/test_prnu.py": {
+      "bytes": 4169,
+      "sha256": "7ea45508a0078a445a60fb2006b6821a741dbc1ae2498fcfbd31ae41a2b87d73"
+    }
+  },
+  "license": "\nThe MIT License (MIT)\n\nCopyright (c) 2018 \n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n",
+  "numpy_bool_note": "gt and stats refer to numpy.bool, removed in NumPy 2. The registered extraction and PCE functions do not call them. Upstream tests that need numpy.bool are executed with a harness alias numpy.bool = numpy.bool_ and without editing upstream source.",
+  "public_names": [
+    "ArgumentError",
+    "Pool",
+    "aligned_cc",
+    "auc",
+    "cpu_count",
+    "crosscorr_2d",
+    "cut_ctr",
+    "extract_multiple_aligned",
+    "extract_single",
+    "fft2",
+    "filters",
+    "functions",
+    "gt",
+    "ifft2",
+    "inten_sat_compact",
+    "inten_scale",
+    "noise_extract",
+    "noise_extract_compact",
+    "np",
+    "pce",
+    "pywt",
+    "rgb2gray",
+    "roc_curve",
+    "saturation",
+    "stats",
+    "threshold",
+    "tqdm",
+    "wiener_adaptive",
+    "wiener_dft",
+    "zero_mean",
+    "zero_mean_total"
+  ],
+  "requirements": "numpy==1.23.5\npillow\npywavelets\nscipy\nscikit-learn\ntqdm\n",
+  "signatures": {
+    "aligned_cc": "(k1: numpy.ndarray, k2: numpy.ndarray) -> dict",
+    "crosscorr_2d": "(k1: numpy.ndarray, k2: numpy.ndarray) -> numpy.ndarray",
+    "extract_multiple_aligned": "(imgs: list, levels: int = 4, sigma: float = 5, processes: int = None, batch_size=12, tqdm_str: str = '') -> numpy.ndarray",
+    "extract_single": "(im: numpy.ndarray, levels: int = 4, sigma: float = 5, wdft_sigma: float = 0) -> numpy.ndarray",
+    "noise_extract": "(im: numpy.ndarray, levels: int = 4, sigma: float = 5) -> numpy.ndarray",
+    "pce": "(cc: numpy.ndarray, neigh_radius: int = 2) -> dict",
+    "wiener_dft": "(im: numpy.ndarray, sigma: float) -> numpy.ndarray",
+    "zero_mean_total": "(im: numpy.ndarray) -> numpy.ndarray"
+  },
+  "url": "https://github.com/polimi-ispl/prnu-python"
+}

@@ -1,0 +1,323 @@
+{
+  "gates": [
+    {
+      "devices": 8,
+      "encodes": 16,
+      "gate": "A",
+      "name": "integrity_and_independence",
+      "overlap": [],
+      "status": "PASS"
+    },
+    {
+      "comparison_groups": 64,
+      "criterion": "minimum_witness_not_a_prevalence",
+      "devices_in_different_device_joint_crossings": 8,
+      "different_device_joint_crossings": 45,
+      "gate": "B",
+      "genuine_joint_crossings": 7,
+      "joint_crossings": 52,
+      "name": "mechanism_confirmation",
+      "pairs": [
+        [
+          "FV_D36",
+          "FV_D36"
+        ],
+        [
+          "FV_D36",
+          "FV_D32"
+        ],
+        [
+          "FV_D36",
+          "FV_D41"
+        ],
+        [
+          "FV_D36",
+          "FV_D38"
+        ],
+        [
+          "FV_D36",
+          "FV_D26"
+        ],
+        [
+          "FV_D36",
+          "FV_D09"
+        ],
+        [
+          "FV_D36",
+          "FV_D29"
+        ],
+        [
+          "FV_D32",
+          "FV_D36"
+        ],
+        [
+          "FV_D32",
+          "FV_D32"
+        ],
+        [
+          "FV_D32",
+          "FV_D34"
+        ],
+        [
+          "FV_D32",
+          "FV_D41"
+        ],
+        [
+          "FV_D32",
+          "FV_D38"
+        ],
+        [
+          "FV_D32",
+          "FV_D26"
+        ],
+        [
+          "FV_D32",
+          "FV_D09"
+        ],
+        [
+          "FV_D32",
+          "FV_D29"
+        ],
+        [
+          "FV_D34",
+          "FV_D36"
+        ],
+        [
+          "FV_D34",
+          "FV_D26"
+        ],
+        [
+          "FV_D34",
+          "FV_D09"
+        ],
+        [
+          "FV_D41",
+          "FV_D36"
+        ],
+        [
+          "FV_D41",
+          "FV_D32"
+        ],
+        [
+          "FV_D41",
+          "FV_D41"
+        ],
+        [
+          "FV_D41",
+          "FV_D38"
+        ],
+        [
+          "FV_D41",
+          "FV_D26"
+        ],
+        [
+          "FV_D41",
+          "FV_D09"
+        ],
+        [
+          "FV_D41",
+          "FV_D29"
+        ],
+        [
+          "FV_D38",
+          "FV_D36"
+        ],
+        [
+          "FV_D38",
+          "FV_D32"
+        ],
+        [
+          "FV_D38",
+          "FV_D41"
+        ],
+        [
+          "FV_D38",
+          "FV_D38"
+        ],
+        [
+          "FV_D38",
+          "FV_D26"
+        ],
+        [
+          "FV_D38",
+          "FV_D09"
+        ],
+        [
+          "FV_D38",
+          "FV_D29"
+        ],
+        [
+          "FV_D26",
+          "FV_D36"
+        ],
+        [
+          "FV_D26",
+          "FV_D32"
+        ],
+        [
+          "FV_D26",
+          "FV_D41"
+        ],
+        [
+          "FV_D26",
+          "FV_D38"
+        ],
+        [
+          "FV_D26",
+          "FV_D26"
+        ],
+        [
+          "FV_D26",
+          "FV_D09"
+        ],
+        [
+          "FV_D26",
+          "FV_D29"
+        ],
+        [
+          "FV_D09",
+          "FV_D36"
+        ],
+        [
+          "FV_D09",
+          "FV_D32"
+        ],
+        [
+          "FV_D09",
+          "FV_D41"
+        ],
+        [
+          "FV_D09",
+          "FV_D26"
+        ],
+        [
+          "FV_D09",
+          "FV_D09"
+        ],
+        [
+          "FV_D09",
+          "FV_D29"
+        ],
+        [
+          "FV_D29",
+          "FV_D36"
+        ],
+        [
+          "FV_D29",
+          "FV_D32"
+        ],
+        [
+          "FV_D29",
+          "FV_D41"
+        ],
+        [
+          "FV_D29",
+          "FV_D38"
+        ],
+        [
+          "FV_D29",
+          "FV_D26"
+        ],
+        [
+          "FV_D29",
+          "FV_D09"
+        ],
+        [
+          "FV_D29",
+          "FV_D29"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "applicable": 52,
+      "coverage": 1.0,
+      "gate": "C",
+      "joint_cases": 52,
+      "name": "ccev_aggregate_confirmation",
+      "not_established": 0,
+      "status": "PASS",
+      "supported": 52,
+      "supported_control_recordings": [],
+      "supported_native_or_base_controls": 0,
+      "unavailable": 0
+    },
+    {
+      "device_genuine_absolute_error": {
+        "FV_D09": 0.00043296903032423017,
+        "FV_D26": 0.0001395771322056298,
+        "FV_D29": 0.00011767530879255774,
+        "FV_D32": 0.0002838152176298332,
+        "FV_D34": 0.0003289472192639824,
+        "FV_D36": 0.00027755205719857533,
+        "FV_D38": 0.00046581602248887337,
+        "FV_D41": 2.4741904592218405e-05
+      },
+      "different_device_comparisons": 56,
+      "different_device_median_absolute_error": 0.00026532908721653393,
+      "different_device_noop_median_absolute_error": 0.0003687329440872941,
+      "empirical_donor": "UNAVAILABLE",
+      "empirical_superiority_claimed": false,
+      "gate": "D",
+      "genuine_comparisons": 8,
+      "genuine_improved_count": 5,
+      "genuine_improved_fraction": 0.625,
+      "genuine_median_absolute_error": 0.00028068363741420426,
+      "genuine_noop_median_absolute_error": 0.0003700315028468134,
+      "leave_one_device_out": [
+        {
+          "different_device_median_absolute_error": 0.00024307135007274096,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D09"
+        },
+        {
+          "different_device_median_absolute_error": 0.00026532908721653393,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D26"
+        },
+        {
+          "different_device_median_absolute_error": 0.00021048732461960212,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D29"
+        },
+        {
+          "different_device_median_absolute_error": 0.0003252405915433168,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D32"
+        },
+        {
+          "different_device_median_absolute_error": 0.0003112992851367209,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D34"
+        },
+        {
+          "different_device_median_absolute_error": 0.00021048732461960212,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D36"
+        },
+        {
+          "different_device_median_absolute_error": 0.00024307135007274096,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D38"
+        },
+        {
+          "different_device_median_absolute_error": 0.0001907135506708941,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D41"
+        }
+      ],
+      "name": "ccev_w2_confirmation",
+      "pass": false,
+      "primary_condition": "FULL_CENTER",
+      "status": "NOT_ESTABLISHED"
+    }
+  ]
+}

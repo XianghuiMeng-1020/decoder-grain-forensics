@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-06T18:55:57.532712+00:00",
+  "development_scientific_scores_observed": false,
+  "evaluation_outcomes_observed": false,
+  "event": "preoutcome_freeze",
+  "excluded": [
+    "logs",
+    "packaging metadata",
+    "future output manifests",
+    "archive cross-reference files",
+    "this event file",
+    "the hash list itself"
+  ],
+  "file_count": 32,
+  "implementation_zip_bytes": 581356,
+  "implementation_zip_sha256": "f53b900751ca099a8f6cc7bb7d5a9fca699cc31da2a04d2d538d646500c1ba31",
+  "list_sha256": "a90dbf06e8e9dc2dfe378127fecaca6b072b57113a53a33c464e07758378496b",
+  "protocol_sha256": "290c51d9474c4c03582a0897cc15d9132b0b463afafd1c7766b1a666bf155d6a",
+  "stage": "R3A"
+}

@@ -1,0 +1,16 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D39",
+    "model_id": "Motorola_MotoG5",
+    "profile": "AOM-E1",
+    "recording_id": "FV_D39_P1",
+    "relative_path": "research/R6CD_R/fingerprints/AOM-E1__FULL_COMMON_ORIGIN__FV_D39_P1__G.npy",
+    "representation": "G",
+    "reused_historical_fingerprint": false,
+    "sha256": "f34ba641f157c30300f6852fe8b1e779883e6462404e5b11ace8b89762d926a9",
+    "source_sha256": "e6e873a591fa5816d5e1f5ae92e828aa8465029e0776ea2325ee79f927b5edad"
+  },
+  "source_sha256": "e6e873a591fa5816d5e1f5ae92e828aa8465029e0776ea2325ee79f927b5edad"
+}

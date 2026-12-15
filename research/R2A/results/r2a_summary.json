@@ -1,0 +1,105 @@
+{
+  "archives": {
+    "p0": {
+      "bytes": 221546926,
+      "expected": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+      "path": "historical/PI_audited_archives/PRIV12_P0_PI_HANDOFF.zip",
+      "sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1"
+    },
+    "r0_r1a": {
+      "bytes": 18166249,
+      "expected": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+      "expected_bytes": 18166249,
+      "path": "PRIV12_R0_R1A_PI_HANDOFF.zip",
+      "sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34"
+    },
+    "r1b": {
+      "bytes": 102455196,
+      "expected": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "expected_bytes": 102455196,
+      "path": "PRIV12_R1B_PI_HANDOFF.zip",
+      "sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280"
+    }
+  },
+  "baseline_status": "BASELINE_LIMITED",
+  "decision_level": "not_interpretable_without_a_separating_native_baseline",
+  "elapsed_seconds": 623.0760622024536,
+  "figures": [
+    "fig1_stage_survival.png",
+    "fig2_intervention.png",
+    "fig3_native_distributions.png",
+    "fig4_factorial_matrices.png",
+    "fig5_ranks.png",
+    "fig6_margins.png",
+    "fig7_aggregation.png",
+    "fig8_fixed_vs_peak.png",
+    "fig9_correlation_surfaces.png"
+  ],
+  "freeze_sha256": "041a9fa8d1697c0fa325c1ea87518e2d7f827958c9c2d68caab7d21ec13797d6",
+  "h1_any_retained": true,
+  "h1_cells": [
+    {
+      "encoder": "svt",
+      "h1_numeric_rule": true,
+      "off": -4.145923106363343e-06,
+      "on": 0.5438912968723801,
+      "pair": "D01_D02"
+    },
+    {
+      "encoder": "svt",
+      "h1_numeric_rule": true,
+      "off": 0.0005864039756375203,
+      "on": 0.7146048614616252,
+      "pair": "D04_D06"
+    },
+    {
+      "encoder": "svt",
+      "h1_numeric_rule": true,
+      "off": -0.0008514980182372917,
+      "on": 0.6298499813071903,
+      "pair": "D07_D08"
+    },
+    {
+      "encoder": "aom",
+      "h1_numeric_rule": true,
+      "off": -0.0037084325219328414,
+      "on": 0.5692105027777897,
+      "pair": "D01_D02"
+    },
+    {
+      "encoder": "aom",
+      "h1_numeric_rule": true,
+      "off": -0.0004866576457720898,
+      "on": 0.6807907796672089,
+      "pair": "D04_D06"
+    },
+    {
+      "encoder": "aom",
+      "h1_numeric_rule": true,
+      "off": 0.0013485735882500399,
+      "on": 0.6047698163165296,
+      "pair": "D07_D08"
+    }
+  ],
+  "handoff": {
+    "bytes": 224324089,
+    "desktop": "outputs/export/PRIV12_R2A_PI_HANDOFF.zip",
+    "path": "PRIV12_R2A_PI_HANDOFF.zip",
+    "sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566"
+  },
+  "native_median_genuine_pce_peak": 19.671179677346235,
+  "native_median_max_impostor_pce_peak": 22.65710009704978,
+  "native_unique_rank1": 1,
+  "pytest": {
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "....................                                                     [100%]\n=============================== warnings summary ===============================\ntests/test_r2a.py::test_upstream_matches_adapter_stages\ntests/test_r2a.py::test_fingerprint_matches_upstream_and_prefix\ntests/test_r2a.py::test_prefix_is_the_leading_count\n  .venv/lib/python3.13/site-packages/pywt/_multilevel.py:43: UserWarning: Level value of 4 is too high: all coefficients will experience boundary effects.\n    warnings.warn(\n\ntests/test_r2a.py: 1908 warnings\n  research/R2A/third_party/prnu-python/prnu/functions.py:333: DeprecationWarning: Please import `uniform_filter` from the `scipy.ndimage` namespace; the `scipy.ndimage.filters` namespace is deprecated and will be removed in SciPy 2.0.0.\n    avg_win_energy[:, :, window_idx] = filters.uniform_filter(energy,\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n20 passed, 1911 warnings in 2.20s\n"
+  },
+  "ready_devices": [
+    "D01",
+    "D04",
+    "D07",
+    "D08"
+  ],
+  "status": "R2A_PARTIAL_PENDING_PI_DECISION"
+}

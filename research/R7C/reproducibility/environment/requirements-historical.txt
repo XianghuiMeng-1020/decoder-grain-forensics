@@ -1,0 +1,7 @@
+# Python versions recorded in the P0 device manifest on the Linux execution host.
+numpy==2.3.5
+scipy==1.17.0
+pytest==9.2.0
+# The archived device version record does not state a Matplotlib version.
+# The migration host currently has 3.10.8; this is not a frozen P0 version claim.
+matplotlib

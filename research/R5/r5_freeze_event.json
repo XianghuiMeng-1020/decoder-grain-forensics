@@ -1,0 +1,13 @@
+{
+  "cfea_definitions_changed": false,
+  "created_utc": "2026-12-07T20:40:51.176156+00:00",
+  "evaluation_outcomes_observed_at_freeze": false,
+  "event": "prospective_freeze_before_floreview_outcomes",
+  "file_count": 24,
+  "historical_scientific_output_overwritten": false,
+  "implementation_zip_bytes": 890794,
+  "implementation_zip_sha256": "5cf1210c2e912a52901ae5d4d23685b2f2ecd41e0601cee01b8eca60bc78711f",
+  "list_sha256": "b3ceb9bebce15080b3f4708aabd281bf812c97a794e3421ea3dabdca5a4978c5",
+  "stage": "R5",
+  "svt_expected": "SVT-AV1 Encoder Lib v4.3.0"
+}

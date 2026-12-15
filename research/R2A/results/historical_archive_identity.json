@@ -1,0 +1,22 @@
+{
+  "p0": {
+    "bytes": 221546926,
+    "expected": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+    "path": "historical/PI_audited_archives/PRIV12_P0_PI_HANDOFF.zip",
+    "sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1"
+  },
+  "r0_r1a": {
+    "bytes": 18166249,
+    "expected": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+    "expected_bytes": 18166249,
+    "path": "PRIV12_R0_R1A_PI_HANDOFF.zip",
+    "sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34"
+  },
+  "r1b": {
+    "bytes": 102455196,
+    "expected": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+    "expected_bytes": 102455196,
+    "path": "PRIV12_R1B_PI_HANDOFF.zip",
+    "sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280"
+  }
+}

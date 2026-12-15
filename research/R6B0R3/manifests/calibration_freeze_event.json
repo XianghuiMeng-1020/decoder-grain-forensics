@@ -1,0 +1,23 @@
+{
+  "evaluation_started": true,
+  "workflows": {
+    "W0": {
+      "evaluation_scores_existed": false,
+      "impostors": 30,
+      "sealed_utc": "2026-12-12T09:35:49.102152+00:00",
+      "threshold": 37.42570844441914
+    },
+    "W1": {
+      "evaluation_scores_existed": false,
+      "impostors": 30,
+      "sealed_utc": "2026-12-12T06:55:36.362677+00:00",
+      "threshold": 0.0042335450054939135
+    },
+    "W2": {
+      "evaluation_scores_existed": false,
+      "impostors": 30,
+      "sealed_utc": "2026-12-12T00:39:15.169367+00:00",
+      "threshold": 0.011152018283414113
+    }
+  }
+}

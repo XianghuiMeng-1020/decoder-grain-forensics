@@ -1,0 +1,56 @@
+{
+  "canonical": {
+    "bytes": 247943035,
+    "members": 9,
+    "path": "PRIV12_R3A_REPLAY_CANONICAL.zip",
+    "sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2",
+    "verified": true
+  },
+  "complete_w2": [
+    {
+      "bytes": 283331738,
+      "members": 5,
+      "path": "PRIV12_R3A_REPLAY_W2_M03_A_R1.zip",
+      "sha256": "1eb52d0486573122278f1d2cb83fc27ff7902b0f7318b656b24271569fee5743",
+      "verified": true
+    },
+    {
+      "bytes": 283331738,
+      "members": 5,
+      "path": "PRIV12_R3A_REPLAY_W2_M03_A_R2.zip",
+      "sha256": "f34c0fd004b33b78d40e0cd112c0c98e1d654cca61a2a32f4dfc1f8b45b74643",
+      "verified": true
+    },
+    {
+      "bytes": 283331738,
+      "members": 5,
+      "path": "PRIV12_R3A_REPLAY_W2_M03_B_P1.zip",
+      "sha256": "dfe3445251edbd5001d953afff6be95f8f635a5121cc15b6a906541d7efecf17",
+      "verified": true
+    }
+  ],
+  "desktop": [
+    "outputs/export/PRIV12_R4AR_PI_HANDOFF.zip",
+    "outputs/export/PRIV12_R3A_REPLAY_CANONICAL.zip",
+    "outputs/export/PRIV12_R3A_REPLAY_W2_SLICES.zip",
+    "outputs/export/PRIV12_R3A_REPLAY_W2_M03_A_R1.zip",
+    "outputs/export/PRIV12_R3A_REPLAY_W2_M03_A_R2.zip",
+    "outputs/export/PRIV12_R3A_REPLAY_W2_M03_B_P1.zip"
+  ],
+  "desktop_handoff": "outputs/export/PRIV12_R4AR_PI_HANDOFF.zip",
+  "handoff": {
+    "bytes": 34613751,
+    "members": 51,
+    "path": "PRIV12_R4AR_PI_HANDOFF.zip",
+    "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+    "verified": true
+  },
+  "handoff_digest_recorded_outside_archive": true,
+  "slices": {
+    "bytes": 110364384,
+    "members": 114,
+    "path": "PRIV12_R3A_REPLAY_W2_SLICES.zip",
+    "sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3",
+    "verified": true
+  }
+}

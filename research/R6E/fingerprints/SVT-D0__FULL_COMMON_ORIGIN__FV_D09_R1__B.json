@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_disabled",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D09",
+    "model_id": "Sony_XperiaM2",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D09_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_COMMON_ORIGIN__FV_D09_R1__B.npy",
+    "representation": "B",
+    "sha256": "d093b224aa485db28f3b42a226f5daddaa636486c70ce30b985361abd9889d55",
+    "source_sha256": "675e5f11d68bf6fe6a7968cb6a88cfc5bb9d9b79847a5854f9afddc031dbb6bf"
+  },
+  "source_sha256": "675e5f11d68bf6fe6a7968cb6a88cfc5bb9d9b79847a5854f9afddc031dbb6bf"
+}

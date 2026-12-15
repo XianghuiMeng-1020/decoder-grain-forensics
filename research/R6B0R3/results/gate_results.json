@@ -1,0 +1,52 @@
+{
+  "A": {
+    "d20_flat_video_complete": false,
+    "flat_video_required": false,
+    "image_reference_devices": [
+      "D02",
+      "D06",
+      "D05",
+      "D14",
+      "D15",
+      "D20"
+    ]
+  },
+  "B": {
+    "passed": true
+  },
+  "C": {
+    "historical_50_image": "PASS",
+    "six_reference_development_diagnostic": {
+      "note": "Diagnostic against the available reference set. It does not replace historical Gate C.",
+      "rows": 4,
+      "unique_rank_one": 3
+    }
+  },
+  "D": {
+    "complete": true,
+    "external": {
+      "descriptive_auc": 0.8802083333333334,
+      "genuine_above_threshold": 7,
+      "genuine_denominator": 8,
+      "impostor_crossings": 0,
+      "impostor_denominator": 24,
+      "unique": 7,
+      "unique_denominator": 8
+    },
+    "state": "PASS"
+  },
+  "E": {
+    "reason": "D20 flat-field enrollment video is incomplete. Image-reference qualification is independent of this gate.",
+    "state": "NOT_EXECUTED"
+  },
+  "F": {
+    "passed": true
+  },
+  "image_reference_qualified": true,
+  "thresholds": {
+    "W0": 37.42570844441914,
+    "W1": 0.0042335450054939135,
+    "W2": 0.011152018283414113
+  },
+  "video_enrollment_qualified": false
+}

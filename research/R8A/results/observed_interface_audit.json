@@ -1,0 +1,19 @@
+{
+  "opened_representations": [
+    "G"
+  ],
+  "opened_count": 1728,
+  "unique_paths": 224,
+  "unexpected_paths": [],
+  "hash_mismatches": [],
+  "refused_policy": "The loader raises before opening a path whose name is a base, native, or alias fingerprint.",
+  "categories": {
+    "T1": "JOINT_TEMPLATE_DEPENDENT_OBSERVED_CROSSING",
+    "T2": "NONJOINT_TEMPLATE_SENSITIVE_OBSERVED_CROSSING",
+    "T3": "TEMPLATE_ABLATION_PERSISTENT_CROSSING",
+    "T4": "NO_REGISTERED_OBSERVED_CROSSING",
+    "T5": "TEMPLATE_SUPPORT_NOT_ESTABLISHED",
+    "T6": "UNAVAILABLE_OR_UNDEFINED"
+  },
+  "primary_threshold": 100
+}

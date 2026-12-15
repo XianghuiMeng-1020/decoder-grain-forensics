@@ -1,0 +1,19 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "confirmation",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D39",
+    "independent_extraction": true,
+    "model_id": "Motorola_MotoG5",
+    "range_mode": "full",
+    "recording_id": "FV_D39_R1",
+    "relative_path": "research/R5/fingerprints/FULL_COMMON_ORIGIN__FV_D39_R1__N.npy",
+    "representation": "N",
+    "role": "R1",
+    "sha256": "487be321a31b0738da76e280d24208705ac93ead88b4a0c1e9c028953a65da1e",
+    "shape": "384x640",
+    "source_sha256": "4fed343266b2afd1ba56f150b267721d9f3cfda5ebb3fda678ca6bb9379f6e36"
+  },
+  "source_sha256": "4fed343266b2afd1ba56f150b267721d9f3cfda5ebb3fda678ca6bb9379f6e36"
+}

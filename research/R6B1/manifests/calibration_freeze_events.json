@@ -1,0 +1,20 @@
+{
+  "qualities": {
+    "Q10": {
+      "evaluation_scores_existed": false,
+      "g_scores_consulted": false,
+      "impostors": 30,
+      "sealed_utc": "2026-12-13T00:30:08.170965+00:00",
+      "tau_B": 0.011373182452769135,
+      "tau_N": 0.011152018283414113
+    },
+    "Q18": {
+      "evaluation_scores_existed": false,
+      "g_scores_consulted": false,
+      "impostors": 30,
+      "sealed_utc": "2026-12-12T12:26:08.391611+00:00",
+      "tau_B": 0.0115240008891033,
+      "tau_N": 0.011152018283414113
+    }
+  }
+}

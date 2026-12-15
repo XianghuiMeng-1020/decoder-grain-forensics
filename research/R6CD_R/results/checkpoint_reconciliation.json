@@ -1,0 +1,133 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": "FV_D04_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4863663,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D04_P1"
+    },
+    {
+      "checkpoint": "FV_D04_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.486742,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D04_R1"
+    },
+    {
+      "checkpoint": "FV_D10_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4870658,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D10_P1"
+    },
+    {
+      "checkpoint": "FV_D10_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.487568,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D10_R1"
+    },
+    {
+      "checkpoint": "FV_D15_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4880838,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D15_P1"
+    },
+    {
+      "checkpoint": "FV_D15_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4884372,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D15_R1"
+    },
+    {
+      "checkpoint": "FV_D19_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4887557,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D19_P1"
+    },
+    {
+      "checkpoint": "FV_D19_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4890604,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D19_R1"
+    },
+    {
+      "checkpoint": "FV_D23_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4893918,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D23_P1"
+    },
+    {
+      "checkpoint": "FV_D23_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4897232,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D23_R1"
+    },
+    {
+      "checkpoint": "FV_D39_P1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.490051,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D39_P1"
+    },
+    {
+      "checkpoint": "FV_D39_R1.json",
+      "grain_only_this_recording": true,
+      "grain_rows": 2,
+      "matched_only_this_recording": true,
+      "matched_rows": 2,
+      "mtime_utc": 1797166162.4904263,
+      "predates_note": "These files were rewritten when the overlapping tail was removed. Their current payloads contain one recording. The pre-repair overlapping payloads were not kept as separate files.",
+      "recording_id": "FV_D39_R1"
+    }
+  ],
+  "exact_24": true,
+  "grain_duplicate_keys": {},
+  "grain_missing": [],
+  "grain_rows": 24,
+  "matched_duplicate_keys": {},
+  "matched_missing": [],
+  "matched_rows": 24,
+  "recordings": 12,
+  "svt_reencoded": false
+}

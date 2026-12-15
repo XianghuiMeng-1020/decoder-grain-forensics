@@ -1,0 +1,282 @@
+{
+  "documented_before_evaluation_scores": true,
+  "fallback_statement": "Explicit yuvj / pc / jpeg / full metadata uses full-range BT.601 without 16-235 scaling. Explicit tv / mpeg / limited metadata uses limited-range BT.601. When range, matrix, primaries, and transfer are absent and the pixel format is yuv420p, the deterministic fallback is limited-range BT.601. That fallback records a metadata gap.",
+  "files": [
+    {
+      "device": "D01",
+      "flat_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": "pc",
+        "fallback": false,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "full",
+        "name": "explicit_full_range_bt601",
+        "pix_fmt": "yuvj420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "outdoor_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": "pc",
+        "fallback": false,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "full",
+        "name": "explicit_full_range_bt601",
+        "pix_fmt": "yuvj420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "same_rule_for_both_roles": true
+    },
+    {
+      "device": "D04",
+      "flat_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "outdoor_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "same_rule_for_both_roles": true
+    },
+    {
+      "device": "D07",
+      "flat_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "outdoor_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "same_rule_for_both_roles": true
+    },
+    {
+      "device": "D08",
+      "flat_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "outdoor_rule": {
+        "chroma": "nearest 2x2 replication",
+        "color_range": null,
+        "fallback": true,
+        "full_range_formula": "Y + BT.601 chroma, chroma neutral 128, no 16/235 scale",
+        "limited_range_formula": "R2A limited-range scales 255/219 and 255/224",
+        "matrix": "ITU-R BT.601",
+        "matrix_metadata_absent": true,
+        "mode": "limited",
+        "name": "absent_metadata_fallback_bt601_limited",
+        "pix_fmt": "yuv420p",
+        "rounding": "numpy.rint half-to-even, clip 0..255"
+      },
+      "same_rule_for_both_roles": true
+    }
+  ],
+  "range_byte_checks": [
+    {
+      "bytes": 115200,
+      "device": "D01",
+      "equal": true,
+      "role": "flat",
+      "source_pix_fmt": "yuvj420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D01",
+      "equal": true,
+      "role": "outdoor",
+      "source_pix_fmt": "yuvj420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D04",
+      "equal": true,
+      "role": "flat",
+      "source_pix_fmt": "yuv420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D04",
+      "equal": true,
+      "role": "outdoor",
+      "source_pix_fmt": "yuv420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D07",
+      "equal": true,
+      "role": "flat",
+      "source_pix_fmt": "yuv420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D07",
+      "equal": true,
+      "role": "outdoor",
+      "source_pix_fmt": "yuv420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D08",
+      "equal": true,
+      "role": "flat",
+      "source_pix_fmt": "yuv420p"
+    },
+    {
+      "bytes": 115200,
+      "device": "D08",
+      "equal": true,
+      "role": "outdoor",
+      "source_pix_fmt": "yuv420p"
+    }
+  ],
+  "synthetic_patches": {
+    "cases": [
+      {
+        "actual_rgb": [
+          0,
+          0,
+          0
+        ],
+        "expected_rgb": [
+          0,
+          0,
+          0
+        ],
+        "mode": "limited",
+        "name": "limited_black",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          255,
+          255,
+          255
+        ],
+        "expected_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mode": "limited",
+        "name": "limited_white",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          0,
+          0,
+          0
+        ],
+        "expected_rgb": [
+          0,
+          0,
+          0
+        ],
+        "mode": "full",
+        "name": "full_black",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          255,
+          255,
+          255
+        ],
+        "expected_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mode": "full",
+        "name": "full_white",
+        "pass": true
+      },
+      {
+        "actual_rgb": {
+          "full": [
+            218,
+            104,
+            15
+          ],
+          "limited": [
+            233,
+            103,
+            1
+          ]
+        },
+        "expected_rgb": "different",
+        "mode": "both",
+        "name": "colored_full_differs_from_limited",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          128,
+          128,
+          128
+        ],
+        "expected_rgb": [
+          128,
+          128,
+          128
+        ],
+        "mode": "full",
+        "name": "full_neutral_midgray",
+        "pass": true
+      }
+    ],
+    "pass": true
+  }
+}

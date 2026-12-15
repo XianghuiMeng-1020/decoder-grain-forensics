@@ -1,0 +1,134 @@
+{
+  "accepted_r6b2": {
+    "base_persistent_peak_records": 6,
+    "base_persistent_source_pairs": 3,
+    "ccev_on_matched_subset": 154,
+    "ccev_support_flags": 276,
+    "coordinate_disagreements": 508,
+    "empirical_available": 160,
+    "empirical_sign_only": 160,
+    "gg_peak_pce_mismatches": 0,
+    "joint_crossings": 283,
+    "peak_records": 592,
+    "symmetric_empirical": 154
+  },
+  "coordinate_convention": {
+    "common_HBB": "The signed displacement of the BB surface argmax, applied to every component.",
+    "common_HGG": "The signed displacement of the GG surface argmax, applied to every component.",
+    "diagnostic_ratio_is_not_a_calibrated_false_positive_rate": true,
+    "fixed_H0": "Signed displacement (0, 0). This is not an independently searched peak.",
+    "ordinary_peak_search": "Each BB, GB, BG and GG surface uses its own argmax. Those signed displacements are not the raw FFT indices.",
+    "scores_were_not_relabeled": true,
+    "stored_shift": "shift = -signed_shift(fft_index, length). signed_shift returns the index when it is at most length//2, otherwise index-length."
+  },
+  "coordinate_records_in_reconciliation_csv": 592,
+  "fixed_and_peak_counts_are_separate": true,
+  "svt_d1_common_hbb_threshold_100": {
+    "FULL_CENTER": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 0,
+      "different_model_joint_crossings": 0,
+      "genuine_joint_crossings": 0,
+      "joint_crossings": 0,
+      "same_model_joint_crossings": 0
+    },
+    "FULL_COMMON_ORIGIN": {
+      "base_persistent_crossings": 3,
+      "base_persistent_different_device": 2,
+      "base_persistent_pairs": [
+        "FV_D10|FV_D10|genuine",
+        "FV_D10|FV_D15|different_model_impostor",
+        "FV_D10|FV_D39|different_model_impostor"
+      ],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 0,
+      "different_model_joint_crossings": 0,
+      "genuine_joint_crossings": 0,
+      "joint_crossings": 0,
+      "same_model_joint_crossings": 0
+    }
+  },
+  "svt_d1_common_hgg_threshold_100": {
+    "FULL_CENTER": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 13,
+      "different_model_joint_crossings": 10,
+      "genuine_joint_crossings": 2,
+      "joint_crossings": 15,
+      "same_model_joint_crossings": 3
+    },
+    "FULL_COMMON_ORIGIN": {
+      "base_persistent_crossings": 3,
+      "base_persistent_different_device": 2,
+      "base_persistent_pairs": [
+        "FV_D10|FV_D10|genuine",
+        "FV_D10|FV_D15|different_model_impostor",
+        "FV_D10|FV_D39|different_model_impostor"
+      ],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 17,
+      "different_model_joint_crossings": 14,
+      "genuine_joint_crossings": 3,
+      "joint_crossings": 20,
+      "same_model_joint_crossings": 3
+    }
+  },
+  "svt_d1_fixed_h0_threshold_100": {
+    "FULL_CENTER": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 11,
+      "different_model_joint_crossings": 8,
+      "genuine_joint_crossings": 2,
+      "joint_crossings": 13,
+      "same_model_joint_crossings": 3
+    },
+    "FULL_COMMON_ORIGIN": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 17,
+      "different_model_joint_crossings": 14,
+      "genuine_joint_crossings": 3,
+      "joint_crossings": 20,
+      "same_model_joint_crossings": 3
+    }
+  },
+  "svt_d1_ordinary_peak_search_threshold_100": {
+    "FULL_CENTER": {
+      "base_persistent_crossings": 0,
+      "base_persistent_different_device": 0,
+      "base_persistent_pairs": [],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 13,
+      "different_model_joint_crossings": 10,
+      "genuine_joint_crossings": 2,
+      "joint_crossings": 15,
+      "same_model_joint_crossings": 3
+    },
+    "FULL_COMMON_ORIGIN": {
+      "base_persistent_crossings": 3,
+      "base_persistent_different_device": 2,
+      "base_persistent_pairs": [
+        "FV_D10|FV_D10|genuine",
+        "FV_D10|FV_D15|different_model_impostor",
+        "FV_D10|FV_D39|different_model_impostor"
+      ],
+      "comparison_groups": 36,
+      "different_device_joint_crossings": 17,
+      "different_model_joint_crossings": 14,
+      "genuine_joint_crossings": 3,
+      "joint_crossings": 20,
+      "same_model_joint_crossings": 3
+    }
+  }
+}

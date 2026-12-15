@@ -1,0 +1,77 @@
+{
+  "freeze": {
+    "identity": "correction_c1",
+    "message": "correction C1 matches; the original pre-outcome freeze is preserved",
+    "original_still_matches": false,
+    "pass": true,
+    "sha256": "db0f7cd20d9a18abdc33765f4367ec5172ff331f5f4897a72ccca371ca8c9088"
+  },
+  "post_outcomes": {
+    "log": "logs/unittest_post_outcomes.txt",
+    "pass": true,
+    "returncode": 0
+  },
+  "pre_freeze": {
+    "note": "freeze already existed; pre-freeze log retained if present",
+    "pass": true
+  },
+  "replay": {
+    "checks": [
+      {
+        "name": "D01_native_w2",
+        "status": "pass"
+      },
+      {
+        "name": "D01_native_fingerprint_n96",
+        "status": "pass"
+      },
+      {
+        "name": "D01_E1Q28D1_off_fingerprint_n96",
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": 69.74901703193095,
+        "name": "native_D01",
+        "recomputed_pce_fixed": 69.74901703193095,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": 1.998917050564352,
+        "name": "native_D04",
+        "recomputed_pce_fixed": 1.998917050564352,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": 0.09790679198803519,
+        "name": "native_D07_D08",
+        "recomputed_pce_fixed": 0.09790679198803519,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": -0.001345713321081282,
+        "name": "E1Q28D1_D01_BB",
+        "recomputed_pce_fixed": -0.001345713321081282,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": 1553.780774872826,
+        "name": "E1Q28D1_D01_GG",
+        "recomputed_pce_fixed": 1553.7807748728264,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": -0.5496076580946057,
+        "name": "E1Q18D0_D01_BB",
+        "recomputed_pce_fixed": -0.5496076580946057,
+        "status": "pass"
+      },
+      {
+        "csv_pce_fixed": 1610.51128240912,
+        "name": "E1Q18D0_D01_GG",
+        "recomputed_pce_fixed": 1610.5112824091204,
+        "status": "pass"
+      }
+    ],
+    "pass": true
+  }
+}

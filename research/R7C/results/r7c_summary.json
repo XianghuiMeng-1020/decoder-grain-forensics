@@ -1,0 +1,50 @@
+{
+  "coordinates": {
+    "historical_score_rows": 3744,
+    "quantity_rows_corrected": 288,
+    "score_or_coordinate_changes": 0
+  },
+  "gate_a": "NOT_ESTABLISHED",
+  "gate_d": "NOT_ESTABLISHED",
+  "manuscript_writing_authorized": false,
+  "publication_readiness_awarded": false,
+  "replay": {
+    "ccev": {
+      "fingerprints": 96,
+      "max_control_error": 0.0,
+      "max_primary_error": 0.0,
+      "mismatches": 0,
+      "phase_scores": 1440,
+      "wrong_scores": 1440
+    },
+    "coordinates": {
+      "historical_shift_roundtrip_failures": [],
+      "r7_coordinate_failures": 0,
+      "r7_coordinate_tests_run": 5
+    },
+    "integrity": {
+      "freeze_matches_preserved_hash": true,
+      "freeze_sha256": "f7b6d02e58e1f431a1147d641c20fff476149c45b0e9948bc273825e670636cc",
+      "freeze_unchanged": true,
+      "seal_records_private_validation_absent": true,
+      "seal_unchanged": true
+    },
+    "phase": {
+      "byte_equalities": 30,
+      "files": 30,
+      "historical_hash_matches": 30,
+      "max_abs": 0.0,
+      "numerical_equalities": 30,
+      "numpy": "2.3.5"
+    },
+    "w2": {
+      "defined_projections": 2560,
+      "negative_mismatches": 0,
+      "negative_rows": 256,
+      "negative_threshold_changes": 0,
+      "projection_mismatches": 0,
+      "unavailable_empirical": 128
+    }
+  },
+  "status": "R7C_COMPLETE_PENDING_PI_AUDIT"
+}

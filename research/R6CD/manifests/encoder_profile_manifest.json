@@ -1,0 +1,50 @@
+{
+  "environment": {
+    "aom_execution": "BLOCKED",
+    "aom_reason": "The audited libaom 3.12.1 binary is absent. aomenc 3.15.3 was not used as a substitute.",
+    "historical_aomenc_path": "/opt/homebrew/Cellar/aom/3.12.1/bin/aomenc",
+    "historical_aomenc_present": false,
+    "installed_aom_denoise_help": [
+      "--denoise-noise-level=<arg> Amount of noise (from 0 = don't denoise, to 50)",
+      "--enable-dnl-denoising=<arg>",
+      "Apply denoising to the frame being encoded when denoise-noise-level is enabled (0: false, 1: true (default))"
+    ],
+    "installed_aom_version": "av1    - AOMedia Project AV1 Encoder 3.15.3 (default)",
+    "installed_aomenc": "/opt/homebrew/bin/aomenc",
+    "libaom_expected": "AOMedia Project AV1 Encoder 3.12.1",
+    "quality_note": "SVT CRF 18 and AOM CQ 28 are historical operating points, not quality-matched settings.",
+    "svt_execution": "AUTHORIZED",
+    "svt_expected": "SVT-AV1 Encoder Lib v4.3.0"
+  },
+  "profiles": {
+    "AOM-E0": {
+      "cq_level": 28,
+      "denoise_noise_level": 0,
+      "reason": "The audited libaom 3.12.1 binary is absent. aomenc 3.15.3 was not used as a substitute.",
+      "status": "BLOCKED"
+    },
+    "AOM-E1": {
+      "cq_level": 28,
+      "denoise_noise_level": 8,
+      "reason": "The audited libaom 3.12.1 binary is absent. aomenc 3.15.3 was not used as a substitute.",
+      "status": "BLOCKED"
+    },
+    "SVT-D1": {
+      "changed_parameter": "film-grain-denoise",
+      "film_grain_denoise": 1,
+      "params": "film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1",
+      "params_differ_only_by_denoise": true,
+      "unchanged": "preset 6, CRF 18, film grain 8, keyint=-1, scd=0, lp=1"
+    },
+    "historical_comparator": {
+      "crf": 18,
+      "encoder": "SVT-AV1",
+      "film_grain": 8,
+      "film_grain_denoise": 0,
+      "params": "film-grain=8:film-grain-denoise=0:keyint=-1:scd=0:lp=1",
+      "preset": 6,
+      "reencoded": false,
+      "version": "SVT-AV1 Encoder Lib v4.3.0"
+    }
+  }
+}

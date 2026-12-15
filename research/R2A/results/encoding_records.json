@@ -1,0 +1,146 @@
+[
+  {
+    "bitstream_bytes": 96716,
+    "bitstream_path": "research/R2A/bitstreams/probe_D01_svt_E1.mp4",
+    "bitstream_sha256": "d37d96501115e1048b622283def7099cc3eb5dd4033da812b349366b373b73cf",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D01_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D01_svt_E1.mp4'",
+    "condition": "E1",
+    "device": "D01",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 92500,
+    "bitstream_path": "research/R2A/bitstreams/probe_D01_svt_E0.mp4",
+    "bitstream_sha256": "f575108e5c9fe95aff32723c957fe363bf6ece495132adc629fd02af85eb9f30",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D01_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=0:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D01_svt_E0.mp4'",
+    "condition": "E0",
+    "device": "D01",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 84075,
+    "bitstream_path": "research/R2A/bitstreams/probe_D01_aom_E1.ivf",
+    "bitstream_sha256": "136e448bf6e27a66c647c69bde05cc9d37fd560eae0c3ab841f52ba08df1af21",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=8 -o 'research/R2A/bitstreams/probe_D01_aom_E1.ivf' 'research/R2A/logs/sources/D01_outdoor.y4m'",
+    "condition": "E1",
+    "device": "D01",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 80502,
+    "bitstream_path": "research/R2A/bitstreams/probe_D01_aom_E0.ivf",
+    "bitstream_sha256": "221967adcaae5a18ed4849aa3a26f8c1e06acd8730569e988eb00776d7395c5b",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=0 -o 'research/R2A/bitstreams/probe_D01_aom_E0.ivf' 'research/R2A/logs/sources/D01_outdoor.y4m'",
+    "condition": "E0",
+    "device": "D01",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 173209,
+    "bitstream_path": "research/R2A/bitstreams/probe_D04_svt_E1.mp4",
+    "bitstream_sha256": "54d35c00420493e70fe71a198aacb3f35c95df9fbc96e4a43e9aa53bae721e7d",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D04_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D04_svt_E1.mp4'",
+    "condition": "E1",
+    "device": "D04",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 167581,
+    "bitstream_path": "research/R2A/bitstreams/probe_D04_svt_E0.mp4",
+    "bitstream_sha256": "3036992a9b1a0cbc2444186224a06e6546e562bf1a2f4ce1413424cae32905ac",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D04_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=0:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D04_svt_E0.mp4'",
+    "condition": "E0",
+    "device": "D04",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 168785,
+    "bitstream_path": "research/R2A/bitstreams/probe_D04_aom_E1.ivf",
+    "bitstream_sha256": "7ddad328fd718e63f9e9635f94c2d682ddcdce4a6ff69a8e5b7136cfd9e5f9f2",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=8 -o 'research/R2A/bitstreams/probe_D04_aom_E1.ivf' 'research/R2A/logs/sources/D04_outdoor.y4m'",
+    "condition": "E1",
+    "device": "D04",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 167167,
+    "bitstream_path": "research/R2A/bitstreams/probe_D04_aom_E0.ivf",
+    "bitstream_sha256": "c30f6471b38d78d6f892538494342cfbf575f68c7818d749c86c72f9132d4337",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=0 -o 'research/R2A/bitstreams/probe_D04_aom_E0.ivf' 'research/R2A/logs/sources/D04_outdoor.y4m'",
+    "condition": "E0",
+    "device": "D04",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 89668,
+    "bitstream_path": "research/R2A/bitstreams/probe_D07_svt_E1.mp4",
+    "bitstream_sha256": "585c8e57a9fb46ca4bd625aa6b6bd43e2c54dd395f6c87d2207dc3bfbb549259",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D07_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D07_svt_E1.mp4'",
+    "condition": "E1",
+    "device": "D07",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 83908,
+    "bitstream_path": "research/R2A/bitstreams/probe_D07_svt_E0.mp4",
+    "bitstream_sha256": "c5cc54510a5c39d53e6ab8249cae430a9b1682d532407120a426bd8724049d1c",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D07_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=0:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D07_svt_E0.mp4'",
+    "condition": "E0",
+    "device": "D07",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 73203,
+    "bitstream_path": "research/R2A/bitstreams/probe_D07_aom_E1.ivf",
+    "bitstream_sha256": "020fbb354bb237bd8b97f02101c5f6182d216f09d94dfee631e9bbc4b741ae55",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=8 -o 'research/R2A/bitstreams/probe_D07_aom_E1.ivf' 'research/R2A/logs/sources/D07_outdoor.y4m'",
+    "condition": "E1",
+    "device": "D07",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 71530,
+    "bitstream_path": "research/R2A/bitstreams/probe_D07_aom_E0.ivf",
+    "bitstream_sha256": "1a837cc1249be9a34a9b15fb8611620128e3df9c766d05a70c8eb0f650f95f6a",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=0 -o 'research/R2A/bitstreams/probe_D07_aom_E0.ivf' 'research/R2A/logs/sources/D07_outdoor.y4m'",
+    "condition": "E0",
+    "device": "D07",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 121808,
+    "bitstream_path": "research/R2A/bitstreams/probe_D08_svt_E1.mp4",
+    "bitstream_sha256": "5b5f4aae30f4298662c7bc6c4c07320b2508093f8990ae3770dcd5af599af5ad",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D08_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=8:film-grain-denoise=1:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D08_svt_E1.mp4'",
+    "condition": "E1",
+    "device": "D08",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 117128,
+    "bitstream_path": "research/R2A/bitstreams/probe_D08_svt_E0.mp4",
+    "bitstream_sha256": "da286b9d77fad63e9d89b49b31fd224fb81d364857bba3c5cdf59637f887820f",
+    "command": "ffmpeg -y -hide_banner -loglevel info -f rawvideo -pixel_format yuv420p -video_size 320x240 -framerate 15 -i 'research/R2A/arrays/canonical/D08_outdoor48.yuv' -an -c:v libsvtav1 -preset 6 -crf 28 -threads 1 -pix_fmt yuv420p -svtav1-params film-grain=0:keyint=-1:scd=0:lp=1 'research/R2A/bitstreams/probe_D08_svt_E0.mp4'",
+    "condition": "E0",
+    "device": "D08",
+    "encoder": "svt"
+  },
+  {
+    "bitstream_bytes": 107356,
+    "bitstream_path": "research/R2A/bitstreams/probe_D08_aom_E1.ivf",
+    "bitstream_sha256": "7e27ba3bf1ecfdebfa8ba7ed4ba9d4c885cadddbbd896ae42e8fe82ceb11868c",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=8 -o 'research/R2A/bitstreams/probe_D08_aom_E1.ivf' 'research/R2A/logs/sources/D08_outdoor.y4m'",
+    "condition": "E1",
+    "device": "D08",
+    "encoder": "aom"
+  },
+  {
+    "bitstream_bytes": 104431,
+    "bitstream_path": "research/R2A/bitstreams/probe_D08_aom_E0.ivf",
+    "bitstream_sha256": "c879484e8ed272b159e1739cb5b8a1fe1a0abba994f5bbffad438a4a099e9218",
+    "command": "aomenc --codec=av1 --width=320 --height=240 --fps=15/1 --bit-depth=8 --profile=0 --cpu-used=6 --passes=1 --end-usage=q --cq-level=28 --target-bitrate=0 --threads=1 --row-mt=0 --ivf --kf-min-dist=0 --kf-max-dist=9999 --denoise-noise-level=0 -o 'research/R2A/bitstreams/probe_D08_aom_E0.ivf' 'research/R2A/logs/sources/D08_outdoor.y4m'",
+    "condition": "E0",
+    "device": "D08",
+    "encoder": "aom"
+  }
+]

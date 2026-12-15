@@ -1,0 +1,7 @@
+device_key,r1_path,p1_path,distinct_paths,distinct_sha256,r1_location,p1_location,same_displayed_geometry
+FV_D04,Nat/jpeg-h264/L1/S6/D04_L1S6C4.mp4,Nat/jpeg-h264/L2/S3/D04_L2S3C4.mp4,true,true,L1,L2,true
+FV_D10,Nat/jpeg-h264/L1/S6/D10_L1S6C4.mp4,Nat/jpeg-h264/L2/S1/D10_L2S1C4.mp4,true,true,L1,L2,true
+FV_D19,Nat/jpeg-h264/L1/S2/D19_L1S2C4.mp4,Nat/jpeg-h264/L2/S4/D19_L2S4C4.mp4,true,true,L1,L2,true
+FV_D23,Nat/jpeg-h264/L1/S5/D23_L1S5C4.mp4,Nat/jpeg-h264/L2/S4/D23_L2S4C4.mp4,true,true,L1,L2,true
+FV_D15,Nat/jpeg-h264/L1/S5/D15_L1S5C4.mp4,Nat/jpeg-h264/L2/S1/D15_L2S1C4.mp4,true,true,L1,L2,true
+FV_D39,Nat/jpeg-h264/L1/S3/D39_L1S3C4.mp4,Nat/jpeg-h264/L2/S1/D39_L2S1C4.mp4,true,true,L1,L2,true

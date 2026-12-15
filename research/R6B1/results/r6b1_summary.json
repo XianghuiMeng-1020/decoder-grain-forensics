@@ -1,0 +1,127 @@
+{
+  "created_utc": "2026-12-13T09:17:13.747122+00:00",
+  "elapsed_seconds": 78209.66118004202,
+  "gates": {
+    "A": {
+      "state": "PASS"
+    },
+    "B": {
+      "state": "PASS"
+    },
+    "C": {
+      "state": "PASS",
+      "thresholds": {
+        "Q10": {
+          "tau_B": 0.011373182452769135,
+          "tau_N": 0.011152018283414113
+        },
+        "Q18": {
+          "tau_B": 0.0115240008891033,
+          "tau_N": 0.011152018283414113
+        }
+      }
+    },
+    "D": {
+      "rows": [
+        {
+          "auc": 0.796875,
+          "candidate_set": "external",
+          "genuine_denominator": 8,
+          "genuine_hits": 6,
+          "impostor_denominator": 24,
+          "impostor_hits": 0,
+          "maximum_impostor_crossings": 2,
+          "quality": "Q18",
+          "required_genuine": 6,
+          "required_unique": 6,
+          "state": "PASS",
+          "threshold": 0.011152018283414113,
+          "track": "N",
+          "unique": 6,
+          "unique_denominator": 8
+        },
+        {
+          "auc": 0.796875,
+          "candidate_set": "external",
+          "genuine_denominator": 8,
+          "genuine_hits": 6,
+          "impostor_denominator": 24,
+          "impostor_hits": 0,
+          "maximum_impostor_crossings": 2,
+          "quality": "Q18",
+          "required_genuine": 6,
+          "required_unique": 6,
+          "state": "PASS",
+          "threshold": 0.0115240008891033,
+          "track": "B",
+          "unique": 6,
+          "unique_denominator": 8
+        },
+        {
+          "auc": 0.9010416666666666,
+          "candidate_set": "external",
+          "genuine_denominator": 8,
+          "genuine_hits": 6,
+          "impostor_denominator": 24,
+          "impostor_hits": 1,
+          "maximum_impostor_crossings": 2,
+          "quality": "Q10",
+          "required_genuine": 6,
+          "required_unique": 6,
+          "state": "PASS",
+          "threshold": 0.011152018283414113,
+          "track": "N",
+          "unique": 7,
+          "unique_denominator": 8
+        },
+        {
+          "auc": 0.9010416666666666,
+          "candidate_set": "external",
+          "genuine_denominator": 8,
+          "genuine_hits": 6,
+          "impostor_denominator": 24,
+          "impostor_hits": 1,
+          "maximum_impostor_crossings": 2,
+          "quality": "Q10",
+          "required_genuine": 6,
+          "required_unique": 6,
+          "state": "PASS",
+          "threshold": 0.011373182452769135,
+          "track": "B",
+          "unique": 7,
+          "unique_denominator": 8
+        }
+      ]
+    },
+    "E": {
+      "complete": true,
+      "note": "Zero strict events is a valid scientific result when the registered comparisons are complete.",
+      "strict_events": 10
+    },
+    "F": {
+      "hypothesis_rows": 144,
+      "state": "PASS"
+    },
+    "publication_readiness_awarded": false,
+    "video_enrollment": "NOT_AUTHORIZED"
+  },
+  "handoff": {
+    "bytes": 1732421988,
+    "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF.zip",
+    "sha256": "f49b0874b170da0b540f9fb89ae4e05b9a51369f8d4b02d087f3869ea5ba774a"
+  },
+  "publication_readiness_awarded": false,
+  "rgb_byte_identical": false,
+  "status": "R6B1_COMPLETE_PENDING_PI_AUDIT",
+  "tau_N": 0.011152018283414113,
+  "thresholds": {
+    "Q10": {
+      "tau_B": 0.011373182452769135,
+      "tau_N": 0.011152018283414113
+    },
+    "Q18": {
+      "tau_B": 0.0115240008891033,
+      "tau_N": 0.011152018283414113
+    }
+  }
+}

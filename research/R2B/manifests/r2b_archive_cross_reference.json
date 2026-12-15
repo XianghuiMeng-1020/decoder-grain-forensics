@@ -1,0 +1,7 @@
+{
+  "primary_count": 504,
+  "primary_zip": "PRIV12_R2B_PI_HANDOFF.zip",
+  "rule": "Primary contains code, freeze, manifests, results, figures, logs, all fingerprints, all new bitstreams, and the pre-registered representative raw arrays. Supplemental contains the full arrays directory.",
+  "supplemental_count": 360,
+  "supplemental_zip": "PRIV12_R2B_SUPPLEMENTAL_RAW.zip"
+}

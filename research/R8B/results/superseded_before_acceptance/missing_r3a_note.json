@@ -1,0 +1,1 @@
+{"reason":"Replaced before any source was accepted. Color-range resolution imported r3a, which was absent from the path, so every probed file failed before canonicalization.","sha256":"521530e64181213b74b865e3dc9af35ed1dc232ee8f1bb3b38889782977710e9"}

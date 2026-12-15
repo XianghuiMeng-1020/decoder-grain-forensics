@@ -1,0 +1,152 @@
+{
+  "administrative_continue": true,
+  "cfea_definitions_changed": false,
+  "correctness_failed": [],
+  "cross_platform_extraction_is_not_hash_equality": true,
+  "environment": {
+    "independent_pi_execution": false,
+    "numpy": "2.3.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.4",
+    "pywavelets": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "freeze": {
+    "bytes": 397484,
+    "evaluation_outcomes_observed_at_freeze": false,
+    "sha256": "4917b082fce0b91f0f44f5520d4d5e33045596044e385273310d32edf70cc050"
+  },
+  "historical_outputs_overwritten": false,
+  "limitations": [
+    "Diagnostic thresholds are not calibrated forensic operating points.",
+    "Pairwise cells are nested in eight already observed devices.",
+    "FULL_COMMON_ORIGIN changes both codec coordinates and the pictured content.",
+    "Absolute PCE values from 640x384 and 320x192 supports are not interchangeable.",
+    "The H.264 branches are two delivery histories, not two modes of one H.264 bitstream.",
+    "A delivered file without the upstream bitstream and processing history has insufficient counterfactual evidence.",
+    "CFEA is not established here as a better source classifier.",
+    "The one-recording reference bank is not the historical 192-frame enrollment bank.",
+    "The frozen grain-agreement writer labeled geometry from crop dimensions of the last energy row. The delivered table uses displayed orientation. Fingerprint scores were not changed.",
+    "The first pipeline handoff included w2_slices and exceeded 450 MiB. The delivered primary separates those slices."
+  ],
+  "packages": {
+    "desktop": [
+      "outputs/export/PRIV12_R4B_PI_HANDOFF.zip",
+      "outputs/export/PRIV12_R4B_REPLAY_CROPS_CENTER_A.zip",
+      "outputs/export/PRIV12_R4B_REPLAY_CROPS_CENTER_B.zip",
+      "outputs/export/PRIV12_R4B_REPLAY_CROPS_DELIVERY.zip",
+      "outputs/export/PRIV12_R4B_REPLAY_CROPS_ORIGIN_A.zip",
+      "outputs/export/PRIV12_R4B_REPLAY_CROPS_ORIGIN_B.zip",
+      "outputs/export/PRIV12_R4B_REPRESENTATIVE_BITSTREAMS.zip",
+      "outputs/export/PRIV12_R4B_W2_SLICES_CENTER.zip",
+      "outputs/export/PRIV12_R4B_W2_SLICES_ORIGIN_DELIVERY.zip"
+    ],
+    "final_hashes_recorded_outside_archive_copy": true,
+    "grain_agreement_writer_output_sha256": "4d0a49eea7ed3815e77af2e617d4b24e48edc28b7bd1248258bbae07c102eed0",
+    "handoff": {
+      "bytes": 261369728,
+      "members": 587,
+      "path": "PRIV12_R4B_PI_HANDOFF.zip",
+      "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+      "verified": true
+    },
+    "pipeline_handoff_before_split": {
+      "bytes": 686247546,
+      "replaced_after_slice_split": true,
+      "sha256": "f0db8764c9c456280c9ed3abf5da1d0d37dfe14d904ee0fdf19b94e71652189e"
+    },
+    "replay_crop_split_for_500mb_limit": {
+      "limit_bytes": 500000000,
+      "parts": [
+        {
+          "bytes": 457213566,
+          "name": "PRIV12_R4B_REPLAY_CROPS_CENTER_A.zip",
+          "recordings": [
+            "M02_A_R1",
+            "M02_B_P1",
+            "M03_A_R1"
+          ],
+          "replaces": "PRIV12_R4B_REPLAY_CROPS_CENTER.zip",
+          "sha256": "82790a6999a0a3b190efedf2093930de3116cef9d223be1251b4bb1930d37ded"
+        },
+        {
+          "bytes": 304830832,
+          "name": "PRIV12_R4B_REPLAY_CROPS_CENTER_B.zip",
+          "recordings": [
+            "M03_B_P1",
+            "M05_A_P1"
+          ],
+          "replaces": "PRIV12_R4B_REPLAY_CROPS_CENTER.zip",
+          "sha256": "eaaf3e300a98631d9e4a8f70eeaa6c1719180da799c78fa4c01f0047884b3a45"
+        },
+        {
+          "bytes": 460149252,
+          "name": "PRIV12_R4B_REPLAY_CROPS_ORIGIN_A.zip",
+          "recordings": [
+            "M02_A_R1",
+            "M02_B_P1",
+            "M03_A_R1"
+          ],
+          "replaces": "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip",
+          "sha256": "d0f27a08bab120e6abae9f0490b52cf64a84e2a310db74bc65c6748fdcb60ffa"
+        },
+        {
+          "bytes": 306787956,
+          "name": "PRIV12_R4B_REPLAY_CROPS_ORIGIN_B.zip",
+          "recordings": [
+            "M03_B_P1",
+            "M05_A_P1"
+          ],
+          "replaces": "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip",
+          "sha256": "a4512f1446b24fe722ab401e83fa9d114d161e8d6161468b9060eca1a12cfaec"
+        }
+      ],
+      "replaced": {
+        "PRIV12_R4B_REPLAY_CROPS_CENTER.zip": {
+          "bytes": 761978460,
+          "sha256": "5c56f631bde000e7df7c731f72e64729341d20424c6568310f739c698b74e76b"
+        },
+        "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip": {
+          "bytes": 766871270,
+          "sha256": "4584f81ac9a96d3143f64322ec4cc2ae28f3fa16a73f5fb4581b64b1b0324a4c"
+        }
+      }
+    },
+    "unchanged_media_supplements": [
+      {
+        "bytes": 393302800,
+        "path": "PRIV12_R4B_REPLAY_CROPS_DELIVERY.zip",
+        "sha256": "9916964d108e7057c5c1371a3b8cee65ed5251e410b5b873a503d5eb1c75c7fd"
+      },
+      {
+        "bytes": 225532950,
+        "path": "PRIV12_R4B_REPRESENTATIVE_BITSTREAMS.zip",
+        "sha256": "08d04d4e63fc1065786b2c633a2201963e7e2028ff08ab21330d76576464cd47"
+      }
+    ],
+    "w2_slice_supplements": [
+      {
+        "bytes": 173165526,
+        "members": 322,
+        "path": "PRIV12_R4B_W2_SLICES_CENTER.zip",
+        "sha256": "a718a8a0cd4a65cb621e887994779c95b0c2d0b01566692ad0f628c4556627ae",
+        "verified": true
+      },
+      {
+        "bytes": 314725980,
+        "members": 322,
+        "path": "PRIV12_R4B_W2_SLICES_ORIGIN_DELIVERY.zip",
+        "sha256": "993bb223f9d75de2428d4bee4507bf7abc2f6cd5b1d949d6672ee67ad5a951b0",
+        "verified": true
+      }
+    ],
+    "workspace_only_because_above_450_mib": []
+  },
+  "publication_readiness_awarded": false,
+  "simulated_masking_is_not_prevalence": true,
+  "stage": "R4B",
+  "status": "R4B_COMPLETE_PENDING_PI_AUDIT",
+  "summary_shared_value_differences": 0,
+  "surface_identity_failures": 0,
+  "svt_expected": "SVT-AV1 Encoder Lib v4.3.0"
+}

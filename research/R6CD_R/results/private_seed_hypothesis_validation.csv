@@ -1,0 +1,13 @@
+recording_id,profile,order_agreement,multiset_agreement,unique_seeds,repeated_seed_states,missing_from_recurrence,extra_seeds,grain_present_frames,validated_after_inference_seal,schedule_was_not_fit_to_target
+FV_D04_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D04_P1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D10_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D10_P1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D19_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D19_P1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D23_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D23_P1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D15_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D15_P1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D39_R1,AOM-E1,false,true,96,0,0,0,96,true,true
+FV_D39_P1,AOM-E1,false,true,96,0,0,0,96,true,true

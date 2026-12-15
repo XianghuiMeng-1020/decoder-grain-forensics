@@ -1,0 +1,15 @@
+{
+  "branch": "REFERENCE50_PARTIAL_COHORT",
+  "created_utc": "2026-12-11T15:18:57.039168+00:00",
+  "d20_videos_complete": false,
+  "eligible_image_counts": {
+    "D02": 50,
+    "D05": 50,
+    "D06": 50,
+    "D14": 50,
+    "D15": 50,
+    "D20": 50
+  },
+  "frozen_before_external_scores": true,
+  "reason": "D20 required video resources were not all acquired. The other registered devices keep the original 50-image workflow."
+}

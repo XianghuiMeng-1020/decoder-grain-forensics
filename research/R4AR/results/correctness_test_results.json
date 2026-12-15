@@ -1,0 +1,217 @@
+{
+  "all_passed": true,
+  "failed_count": 0,
+  "passed_count": 35,
+  "tests": [
+    {
+      "detail": "mode B rejects a supplied k_pb",
+      "id": "7_input_level_mask_rejects_hidden_probe_base",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "changing an unread k_pb leaves mode B unchanged",
+      "id": "8_partial_output_independent_of_inaccessible_array",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "the private full function sees the base the partial function does not receive",
+      "id": "8b_full_information_changes_when_hidden_array_changes",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "reference-only intervention subtracts BG from GG",
+      "id": "4_b_mode_delta_is_gg_minus_bg",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "probe-only intervention subtracts GB from GG",
+      "id": "5_c_mode_delta_is_gg_minus_gb",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "no-base mode returns GG and does not invent a zero decoder effect",
+      "id": "6_d_mode_keeps_observed_score_without_a_zero_effect",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "B max 5.759101724159937e-14 C max 8.348877145181177e-14",
+      "id": "9_partial_surface_identity",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "symmetric attribution identity holds for B and C",
+      "id": "10_partial_peak_background_identity",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "peak-search accounting holds",
+      "id": "11_partial_reselection_identity",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "five partial labels",
+      "id": "12_partial_labels",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "zero background stays undefined",
+      "id": "13_undefined_zero_background",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "public partial dictionaries omit BB and joint fields",
+      "id": "14_no_hidden_component_keys",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "synthetic four-component identity",
+      "id": "3_full_component_identity_on_synthetic",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "archives=True",
+      "id": "1_historical_archive_identities",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "files=145",
+      "id": "2_original_r4a_immutability",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "stored_failures=0 surface_failures=0",
+      "id": "3_complete_information_preserved",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "median=795.2199366025397",
+      "id": "4_b_mode_anchor",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "median=793.9990716666982",
+      "id": "5_c_mode_anchor",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "checked=900",
+      "id": "6_d_mode_preserves_observed_gg",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "failures=0",
+      "id": "9_real_partial_surface_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "rows=3600",
+      "id": "10_real_partial_attribution",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "rows=1800",
+      "id": "11_real_partial_reselection",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "rows=24300",
+      "id": "12_real_partial_labels",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "a defined row has a score; an undefined score is not stored as zero",
+      "id": "13_real_undefined_not_zeroed",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "partial rows leave hidden scores empty",
+      "id": "14_real_rows_do_not_expose_hidden_scores",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "groups=84",
+      "id": "15_r2a_archived_groups",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "groups=32",
+      "id": "16_r2b_d1_groups",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "failed=0",
+      "id": "17_historical_score_join",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "n=900",
+      "id": "18_no_duplicate_groups",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "e0=338",
+      "id": "19_e0_basis_recorded",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "unique=664 mismatches=0",
+      "id": "20_input_fingerprint_immutability",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "canonical=7 bytes=247726080",
+      "id": "21_replay_resource_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "rows=15",
+      "id": "22_representative_replay_comparison",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899",
+      "id": "23_correction_freeze_integrity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "30,60,100",
+      "id": "thresholds_registered",
+      "kind": "integration",
+      "passed": true
+    }
+  ]
+}

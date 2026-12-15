@@ -1,0 +1,47 @@
+{
+  "archives": [
+    {
+      "bytes": 395867915,
+      "matches_registration": true,
+      "name": "R3A",
+      "path": "PRIV12_R3A_PI_HANDOFF.zip",
+      "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+    },
+    {
+      "bytes": 34613751,
+      "matches_registration": true,
+      "name": "R4AR",
+      "path": "PRIV12_R4AR_PI_HANDOFF.zip",
+      "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be"
+    },
+    {
+      "bytes": 261369728,
+      "matches_registration": true,
+      "name": "R4B",
+      "path": "PRIV12_R4B_PI_HANDOFF.zip",
+      "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0"
+    },
+    {
+      "bytes": 252431782,
+      "matches_registration": true,
+      "name": "R5",
+      "path": "PRIV12_R5_PI_HANDOFF.zip",
+      "sha256": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a"
+    },
+    {
+      "bytes": 66056587,
+      "matches_registration": true,
+      "name": "R6A",
+      "path": "PRIV12_R6A_PI_HANDOFF.zip",
+      "sha256": "e90aaa2448e350fae1a1df18b1048ff239088cff135fd232e5ddd596f483b01f"
+    },
+    {
+      "bytes": 1521937,
+      "matches_registration": true,
+      "name": "R6A_FREEZE",
+      "path": "research/R6A/r6a_frozen_implementation.zip",
+      "sha256": "5b3aee1d5aac2768321743b865dc92d35ba3cb7a88cb667c86ca9028da9d1c0a"
+    }
+  ],
+  "created_utc": "2026-12-08T04:31:58.321604+00:00"
+}

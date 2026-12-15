@@ -1,0 +1,6 @@
+{
+  "defect": "After all scores, figures, and the first handoff were sealed, check 27 raised NameError because sha256_file was used without an import. The import was added inside that function. No encoder, decoder, fingerprint, or score code changed, and the scientific tables were not recomputed.",
+  "diff": "--- c1/checks.py\n+++ c2/checks.py\n@@ -442,6 +442,8 @@\n     if archive.testzip() is not None:\n         raise AssertionError(\"freeze zip crc failed\")\n     archive.close()\n+    from .common import sha256_file\n+\n     correction = ROOT / \"research/R3A/r3a_c1_freeze_event.json\"\n     if correction.exists():\n         corrected = read_json(correction)\n",
+  "scientific_outcomes_observed_before_correction": true,
+  "scientific_tables_recomputed": false
+}

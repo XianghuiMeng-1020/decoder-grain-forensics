@@ -1,0 +1,114 @@
+{
+  "mandatory_checks": [
+    {
+      "id": 1,
+      "name": "historical_input_hashes",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "r6b1_missing_artifact_reconciliation",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "fixed_location_score_reproduction",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "search_reselection_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "neutral_full_resolution_template",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "name": "source_frame_seed_convention",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "w2_geometric_transformation",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "strip_and_window_coordinates",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "template_centering_and_norm",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "projection_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "signed_numerator",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "denominator_factor",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "undefined_zero_norm",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "observed_only_signature",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "inference_independence",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "name": "frozen_controls",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "empirical_donor_separation",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "comparison_accounting",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "alias_aware_negative_evidence",
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "name": "primary_error_definition",
+      "status": "PASS"
+    },
+    {
+      "id": 21,
+      "name": "gate_calculation",
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "name": "prospective_freeze_integrity",
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "A": {
+    "checks": {
+      "canonical_lengths": true,
+      "continuation_frozen_before_encoding": true,
+      "devices": true,
+      "distinct_source_hashes": true,
+      "hash_rejection": true,
+      "loader_rejection": true,
+      "recordings": true,
+      "recovered_source_hashes": true,
+      "registration_a_hash": true,
+      "registration_b_before_encoding": true,
+      "registration_b_unchanged": true,
+      "reset_identity": true,
+      "same_bitstream": true,
+      "seal": true,
+      "symlink_rejection": true
+    },
+    "decision": "PASS",
+    "isolation_mode": "sandbox-exec_denied_private_directory",
+    "sandbox_limitation": ""
+  },
+  "B": {
+    "applicable_recordings": 12,
+    "decision": "PASS",
+    "full_denominator": 12,
+    "temporal_origin_mechanism": "ESTABLISHED_FOR_THE_REGISTERED_COHORT"
+  },
+  "C": {
+    "adverse_control_rows": 0,
+    "applicable_denominator": 12,
+    "applicable_hits": 11,
+    "decision": "PASS",
+    "full_denominator": 12,
+    "full_hits": 11,
+    "l0_h0_support": 11
+  },
+  "D": {
+    "comparisons_are_not_independent_devices": true,
+    "contrasts": {
+      "L128_MATCHED_VERSUS_L128_R0": {
+        "denominator": 30,
+        "hits": 30,
+        "median_paired_difference": 3301.1601157286786
+      },
+      "R0_MATCHED_VERSUS_R0_L128": {
+        "denominator": 30,
+        "hits": 30,
+        "median_paired_difference": 3275.4852892878343
+      }
+    },
+    "decision": "PASS",
+    "independent_devices": 6
+  },
+  "E": {
+    "decision": "PASS",
+    "known_hypothesis_distinguished_from_unknown": true,
+    "negative_outcomes_retained": true,
+    "replay_passed": true
+  }
+}

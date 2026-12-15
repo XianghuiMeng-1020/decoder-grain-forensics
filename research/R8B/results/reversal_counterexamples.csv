@@ -1,0 +1,2 @@
+recording_id,device_key,condition,matched_content_hypothesis_reversal,l0_h0_supported,l0_h128_supported,l128_h128_score,l128_h0_score,r0_h0_score,r0_h128_score,l128_h128_supported,l128_h0_supported,r0_h0_supported,r0_h128_supported,adverse_native_or_base_support,primary_support,support_threshold
+FV_D40_R1,FV_D40,FULL_CENTER,False,False,False,0.045980365816004266,0.0009699731871951877,0.044269082818356495,0.001057542955707055,False,False,False,False,,True,0.05

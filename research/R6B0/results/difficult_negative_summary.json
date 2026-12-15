@@ -1,0 +1,27 @@
+{
+  "cell_count": 1512,
+  "e0_peak": "5/324",
+  "grain_off_peak": "6/396",
+  "independent_recordings": {
+    "high_cells_by_condition": {
+      "grain_off_peak": 6,
+      "native_fixed": 13,
+      "native_peak": 13
+    },
+    "high_cells_collapsed_across_conditions": {
+      "grain_off_peak": 3,
+      "native_fixed": 7,
+      "native_peak": 7
+    }
+  },
+  "native_fixed": "13/324",
+  "native_peak": "13/324",
+  "preserved_pi_observation": {
+    "e0_peak_pce_ge_100": "5/324",
+    "grain_off_peak_pce_ge_100": "6/396",
+    "native_fixed_pce_ge_100": "13/324",
+    "native_peak_pce_ge_100": "13/324",
+    "note": "Repeated conditions and E0 aliases are included in these denominators. They are not a new held-out evaluation."
+  },
+  "reproduced_registered_denominators": true
+}

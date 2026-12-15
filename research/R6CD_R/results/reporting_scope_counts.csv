@@ -1,0 +1,5 @@
+score_setting,condition,comparison_groups,joint_crossings,genuine_joint_crossings,different_device_joint_crossings,same_model_joint_crossings,different_model_joint_crossings,base_persistent_crossings,base_persistent_different_device,base_persistent_pairs
+fixed_H0,FULL_CENTER,36,13,2,11,3,8,0,0,
+fixed_H0,FULL_COMMON_ORIGIN,36,20,3,17,3,14,0,0,
+ordinary_peak_search,FULL_CENTER,36,15,2,13,3,10,0,0,
+ordinary_peak_search,FULL_COMMON_ORIGIN,36,20,3,17,3,14,3,2,FV_D10|FV_D10|genuine|FV_D10|FV_D15|different_model_impostor|FV_D10|FV_D39|different_model_impostor

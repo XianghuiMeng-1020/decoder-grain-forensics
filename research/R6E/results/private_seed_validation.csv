@@ -1,0 +1,17 @@
+recording_id,order_agreement,multiset_agreement,unique_seeds,repeated_seed_states,missing_from_recurrence,extra_seeds,grain_present_frames,schedule_was_not_fit_to_target
+FV_D36_R1,true,true,96,0,0,0,96,true
+FV_D36_P1,true,true,96,0,0,0,96,true
+FV_D32_R1,true,true,96,0,0,0,96,true
+FV_D32_P1,true,true,96,0,0,0,96,true
+FV_D34_R1,true,true,96,0,0,0,96,true
+FV_D34_P1,true,true,96,0,0,0,96,true
+FV_D41_R1,true,true,96,0,0,0,96,true
+FV_D41_P1,true,true,96,0,0,0,96,true
+FV_D38_R1,true,true,96,0,0,0,96,true
+FV_D38_P1,true,true,96,0,0,0,96,true
+FV_D26_R1,true,true,96,0,0,0,96,true
+FV_D26_P1,true,true,96,0,0,0,96,true
+FV_D09_R1,true,true,96,0,0,0,96,true
+FV_D09_P1,true,true,96,0,0,0,96,true
+FV_D29_R1,true,true,96,0,0,0,96,true
+FV_D29_P1,true,true,96,0,0,0,96,true

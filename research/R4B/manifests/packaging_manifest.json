@@ -1,0 +1,101 @@
+{
+  "desktop": [
+    "outputs/export/PRIV12_R4B_PI_HANDOFF.zip",
+    "outputs/export/PRIV12_R4B_REPLAY_CROPS_CENTER_A.zip",
+    "outputs/export/PRIV12_R4B_REPLAY_CROPS_CENTER_B.zip",
+    "outputs/export/PRIV12_R4B_REPLAY_CROPS_DELIVERY.zip",
+    "outputs/export/PRIV12_R4B_REPLAY_CROPS_ORIGIN_A.zip",
+    "outputs/export/PRIV12_R4B_REPLAY_CROPS_ORIGIN_B.zip",
+    "outputs/export/PRIV12_R4B_REPRESENTATIVE_BITSTREAMS.zip",
+    "outputs/export/PRIV12_R4B_W2_SLICES_CENTER.zip",
+    "outputs/export/PRIV12_R4B_W2_SLICES_ORIGIN_DELIVERY.zip"
+  ],
+  "frozen_implementation_sha256": "4917b082fce0b91f0f44f5520d4d5e33045596044e385273310d32edf70cc050",
+  "in_archive_summary_does_not_contain_final_archive_hash": true,
+  "pipeline_handoff_before_split": {
+    "bytes": 686247546,
+    "replaced_after_slice_split": true,
+    "sha256": "f0db8764c9c456280c9ed3abf5da1d0d37dfe14d904ee0fdf19b94e71652189e"
+  },
+  "primary": {
+    "bytes": 261369728,
+    "members": 587,
+    "path": "PRIV12_R4B_PI_HANDOFF.zip",
+    "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+    "verified": true
+  },
+  "replay_crop_split_for_500mb_limit": {
+    "limit_bytes": 500000000,
+    "parts": [
+      {
+        "bytes": 457213566,
+        "name": "PRIV12_R4B_REPLAY_CROPS_CENTER_A.zip",
+        "recordings": [
+          "M02_A_R1",
+          "M02_B_P1",
+          "M03_A_R1"
+        ],
+        "replaces": "PRIV12_R4B_REPLAY_CROPS_CENTER.zip",
+        "sha256": "82790a6999a0a3b190efedf2093930de3116cef9d223be1251b4bb1930d37ded"
+      },
+      {
+        "bytes": 304830832,
+        "name": "PRIV12_R4B_REPLAY_CROPS_CENTER_B.zip",
+        "recordings": [
+          "M03_B_P1",
+          "M05_A_P1"
+        ],
+        "replaces": "PRIV12_R4B_REPLAY_CROPS_CENTER.zip",
+        "sha256": "eaaf3e300a98631d9e4a8f70eeaa6c1719180da799c78fa4c01f0047884b3a45"
+      },
+      {
+        "bytes": 460149252,
+        "name": "PRIV12_R4B_REPLAY_CROPS_ORIGIN_A.zip",
+        "recordings": [
+          "M02_A_R1",
+          "M02_B_P1",
+          "M03_A_R1"
+        ],
+        "replaces": "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip",
+        "sha256": "d0f27a08bab120e6abae9f0490b52cf64a84e2a310db74bc65c6748fdcb60ffa"
+      },
+      {
+        "bytes": 306787956,
+        "name": "PRIV12_R4B_REPLAY_CROPS_ORIGIN_B.zip",
+        "recordings": [
+          "M03_B_P1",
+          "M05_A_P1"
+        ],
+        "replaces": "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip",
+        "sha256": "a4512f1446b24fe722ab401e83fa9d114d161e8d6161468b9060eca1a12cfaec"
+      }
+    ],
+    "replaced": {
+      "PRIV12_R4B_REPLAY_CROPS_CENTER.zip": {
+        "bytes": 761978460,
+        "sha256": "5c56f631bde000e7df7c731f72e64729341d20424c6568310f739c698b74e76b"
+      },
+      "PRIV12_R4B_REPLAY_CROPS_ORIGIN.zip": {
+        "bytes": 766871270,
+        "sha256": "4584f81ac9a96d3143f64322ec4cc2ae28f3fa16a73f5fb4581b64b1b0324a4c"
+      }
+    }
+  },
+  "w2_slice_supplements": [
+    {
+      "bytes": 173165526,
+      "members": 322,
+      "path": "PRIV12_R4B_W2_SLICES_CENTER.zip",
+      "sha256": "a718a8a0cd4a65cb621e887994779c95b0c2d0b01566692ad0f628c4556627ae",
+      "verified": true
+    },
+    {
+      "bytes": 314725980,
+      "members": 322,
+      "path": "PRIV12_R4B_W2_SLICES_ORIGIN_DELIVERY.zip",
+      "sha256": "993bb223f9d75de2428d4bee4507bf7abc2f6cd5b1d949d6672ee67ad5a951b0",
+      "verified": true
+    }
+  ],
+  "workspace_only_because_above_450_mib": []
+}

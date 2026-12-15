@@ -1,0 +1,30 @@
+{
+  "nyquist_boundary": "Historical signed_shift returns index when index <= length//2. Index == length//2 is therefore not a wrap-around. The PI count of 404 equals rows with an index >= length//2.",
+  "orientation": "correlation_surface is real(ifft2(fft2(left) * conj(fft2(right)))) after mean centering. A raw FFT index is the array location of that surface. signed_shift(index, length) equals index when index <= length // 2, otherwise index - length. The ordinary-peak displacement stored by pce_parts is the negation of signed_shift.",
+  "stages": [
+    {
+      "common_rows": 1024,
+      "common_rows_at_or_beyond_nyquist": 404,
+      "common_rows_matching_raw_index": 1024,
+      "common_rows_with_index_outside_nonnegative_signed_range": 396,
+      "ordinary_peak_pairs_agreeing_with_pce_parts_inverse": {
+        "agreements": 256,
+        "checked_pairs": 256
+      },
+      "rows": 2304,
+      "stage": "R6E"
+    },
+    {
+      "common_rows": 576,
+      "common_rows_at_or_beyond_nyquist": 264,
+      "common_rows_matching_raw_index": 576,
+      "common_rows_with_index_outside_nonnegative_signed_range": 256,
+      "ordinary_peak_pairs_agreeing_with_pce_parts_inverse": {
+        "agreements": 144,
+        "checked_pairs": 144
+      },
+      "rows": 1440,
+      "stage": "R6CD-R"
+    }
+  ]
+}

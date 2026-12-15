@@ -1,0 +1,8 @@
+{
+  "isolation_mode": "sandbox-exec_denied_private_directory",
+  "loader_private_path_rejected": true,
+  "os_private_read_rejected": true,
+  "rows": 432,
+  "sha256": "aa2e77e49a212edee970cf8de30f7a7e336664a7276d1296404ddd322f28148a",
+  "utc": "2026-12-15T03:31:55Z"
+}

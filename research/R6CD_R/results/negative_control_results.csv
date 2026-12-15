@@ -1,0 +1,13 @@
+recording_id,profile,byte_equal,grain_max_abs,grain_sum_square,grain_present_frames,capture_class,status
+FV_D04_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D04_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D10_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D10_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D19_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D19_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D23_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D23_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D15_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D15_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D39_R1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS
+FV_D39_P1,AOM-E0,true,0,0,0,independently_encoded_grain_absent_not_native_capture,PASS

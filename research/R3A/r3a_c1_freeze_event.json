@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-06T18:58:11.602695+00:00",
+  "defect": "ffmpeg 8 cannot mux an output whose name ends in .mp4.part. The first E0 encode of M02_A_R1 failed before a bitstream was written. The temporary output is now named .partial.mp4 and atomically renamed to .mp4. Encoder settings are unchanged.",
+  "development_scientific_scores_observed": false,
+  "evaluation_outcomes_observed": false,
+  "event": "correction_freeze_C1",
+  "file_count": 33,
+  "implementation_zip_bytes": 592186,
+  "implementation_zip_sha256": "be50f0b7aa4c1437c0a4cb487a4944ad2cee41824582cd8dac0b0db1240b958e",
+  "list_sha256": "e28ce19f9ecbbd2774ad7924f69df85d843d02951f1a2290e1a68b5b944585ad",
+  "not_the_original_preoutcome_implementation": true,
+  "observed_before_correction": "32 canonical S640 arrays were extracted. No bitstream, decoder output, fingerprint, or score existed. Evaluation and development scientific scores had not been observed.",
+  "original_event": "preoutcome_freeze",
+  "original_implementation_zip_sha256": "f53b900751ca099a8f6cc7bb7d5a9fca699cc31da2a04d2d538d646500c1ba31",
+  "original_list_sha256": "a90dbf06e8e9dc2dfe378127fecaca6b072b57113a53a33c464e07758378496b",
+  "scientific_outcomes_observed_before_correction": false,
+  "stage": "R3A"
+}

@@ -1,0 +1,38 @@
+{
+  "accepted": true,
+  "distinct_hashes": true,
+  "flat_download_attempted": false,
+  "flat_expected_bytes": 146904493,
+  "flat_partial_bytes": 91184774,
+  "reasons": [],
+  "selection_order_ok": true,
+  "videos": {
+    "move_evaluation": {
+      "bytes": 138704714,
+      "frame_count": 2145,
+      "path": "datasets/VISION/native/r6b0/D20/videos/outdoor/D20_V_outdoor_move_0002.mov",
+      "readable": true,
+      "relative_path": "videos/outdoor/D20_V_outdoor_move_0002.mov",
+      "role": "move_evaluation",
+      "sha256": "e61cf695c66f12ec011d0b82a9556f41bf3b4bc71a5400bb4448a7b94a46bec6"
+    },
+    "still_calibration": {
+      "bytes": 84762312,
+      "frame_count": 2143,
+      "path": "datasets/VISION/native/r6b0/D20/videos/outdoor/D20_V_outdoor_still_0002.mov",
+      "readable": true,
+      "relative_path": "videos/outdoor/D20_V_outdoor_still_0002.mov",
+      "role": "still_calibration",
+      "sha256": "c4c62fb6aaf677d38b3ea48e96f9a543cc83fc222ebe1f7aed33d312feb84978"
+    },
+    "still_evaluation": {
+      "bytes": 64886097,
+      "frame_count": 2108,
+      "path": "datasets/VISION/native/r6b0/D20/videos/indoor/D20_V_indoor_still_0002.mov",
+      "readable": true,
+      "relative_path": "videos/indoor/D20_V_indoor_still_0002.mov",
+      "role": "still_evaluation",
+      "sha256": "a4b0f327f830ff01308b0b94a8c0fc6d9be2adced91d47e0142ea5026de77ba5"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+record,evidence_class,inside_freeze,sha256,mtime_not_after_freeze_file,bytes,note,line
+configs/PI_AUTHORIZED_PROTOCOL.md,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/cohort.py,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/__init__.py,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/common.py,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/pipeline.py,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/evaluate.py,cryptographically_frozen_before_outcomes,True,,,,,
+src/r6e/closure.py,cryptographically_frozen_before_outcomes,True,,,,,
+manifests/encoder_identity.json,cryptographically_frozen_before_outcomes,True,,,,,
+results/historical_device_exposure_ledger.csv,supported_by_contemporaneous_records,False,,True,3171,,
+results/eligible_source_manifest.csv,supported_by_contemporaneous_records,False,,True,120931,,
+results/registered_source_manifest.csv,supported_by_contemporaneous_records,False,,True,11009,,
+results/canonical_input_manifest.csv,supported_by_contemporaneous_records,False,,True,14631,,
+results/cohort_rank.json,supported_by_contemporaneous_records,False,,True,1486,,
+manifests/encoder_identity.json,supported_by_contemporaneous_records,False,,True,947,,
+comparison_manifests_template_identities_imported_dependencies_executable_manifest,not_independently_established,False,,,,These records are absent from the eight-payload freeze.,
+r6e_execution_log_freeze_line,supported_by_contemporaneous_records,False,,,,,2026-12-13T20:34:32.419327+00:00 froze R6E f7b6d02e58e1f431a1147d641c20fff476149c45b0e9948bc273825e670636cc

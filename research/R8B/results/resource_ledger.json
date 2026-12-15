@@ -1,0 +1,62 @@
+[
+  {
+    "seconds": 30933,
+    "stage": "historical_acquisition_elapsed",
+    "utc": "2026-12-15T02:36:17Z"
+  },
+  {
+    "seconds": 0,
+    "stage": "historical_acquisition_note_seconds_from_2026-12-14T11:06:10Z_to_2026-12-14T19:41:43Z",
+    "utc": "2026-12-15T02:36:17Z"
+  },
+  {
+    "seconds": 1.0481236249979702,
+    "stage": "additional_source_acquisition",
+    "utc": "2026-12-15T02:36:18Z"
+  },
+  {
+    "seconds": 9.698849208994943,
+    "stage": "canonicalization",
+    "utc": "2026-12-15T02:36:28Z"
+  },
+  {
+    "seconds": 1.5152017079963116,
+    "stage": "additional_source_acquisition",
+    "utc": "2026-12-15T02:44:37Z"
+  },
+  {
+    "seconds": 0.9959697499944014,
+    "stage": "additional_source_acquisition",
+    "utc": "2026-12-15T02:50:32Z"
+  },
+  {
+    "seconds": 979.5435462919995,
+    "stage": "encoding",
+    "utc": "2026-12-15T03:31:47Z"
+  },
+  {
+    "seconds": 51.65066141800344,
+    "stage": "decoding",
+    "utc": "2026-12-15T03:31:47Z"
+  },
+  {
+    "seconds": 1401.76670383499,
+    "stage": "fingerprints",
+    "utc": "2026-12-15T03:31:47Z"
+  },
+  {
+    "seconds": 2474.3596948749982,
+    "stage": "media_wall_clock",
+    "utc": "2026-12-15T03:31:47Z"
+  },
+  {
+    "seconds": 50.29385325000476,
+    "stage": "numerical_evaluation",
+    "utc": "2026-12-15T03:32:37Z"
+  },
+  {
+    "seconds": 127.83505008299835,
+    "stage": "integrity_and_packaging",
+    "utc": "2026-12-15T03:34:45Z"
+  }
+]

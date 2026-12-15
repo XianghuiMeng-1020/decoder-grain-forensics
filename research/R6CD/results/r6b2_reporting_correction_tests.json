@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "ccev_flags_on_all_joint": 276,
+    "ccev_flags_on_empirical_available_subset": 154,
+    "empirical_160_of_283_is_not_detection_accuracy": true,
+    "empirical_available_on_joint": 160,
+    "empirical_sign_only_flags_on_available_subset": 160,
+    "joint_decoder_dependent_crossings": 283,
+    "support_conditions_differ": "CCEV requires both-side codec support above 0.05 and above its controls. The sign-only empirical flag requires only a positive joint estimate.",
+    "symmetric_ccev_on_available_subset": 154,
+    "symmetric_empirical_alignments_defined": 160,
+    "symmetric_empirical_on_available_subset": 154
+  },
+  "checks": [
+    {
+      "name": "gg_coordinates_resolved",
+      "status": "PASS"
+    },
+    {
+      "name": "matched_denominator_excludes_unavailable",
+      "status": "PASS"
+    },
+    {
+      "name": "native_support_and_capture_class",
+      "status": "PASS"
+    },
+    {
+      "name": "original_outputs_unchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "peak_baseline_reproduction",
+      "status": "PASS"
+    }
+  ],
+  "complete": {
+    "base_persistent_ccev_marked_records": 2,
+    "base_persistent_pairs": [
+      "FV_D10_R1|FV_D10_P1",
+      "FV_D10_R1|FV_D39_P1",
+      "FV_D23_R1|FV_D39_P1"
+    ],
+    "base_persistent_peak_records": 6,
+    "base_persistent_source_pairs": 3,
+    "both_native_fingerprints_lack_codec_template_support": true,
+    "e0_capture_classes": {
+      "UNAVAILABLE": 100,
+      "equality_verified_alias_of_grain_disabled_encode": 492
+    },
+    "fixed_labels": {
+      "JOINT_DECODER_DEPENDENT_CROSSING": 283,
+      "NO_REGISTERED_CROSSING": 309
+    },
+    "native_fixed_high_score_device_tokens": [
+      "M03",
+      "M05",
+      "M07"
+    ],
+    "native_fixed_high_score_records": 13,
+    "native_fixed_high_score_source_pairs": 7,
+    "native_records_are_not_independent_cameras": true,
+    "peak_baseline_status": {
+      "DEFINED": 592
+    },
+    "rows": 592
+  },
+  "coordinate": {
+    "coordinate_disagreements": 508,
+    "gg_peak_pce_mismatches": 0,
+    "missing_lookup": 0,
+    "part_a_is_post_observation_correction": true,
+    "records": 592
+  },
+  "independent_confirmation": false,
+  "post_observation_correction": true,
+  "tests": {
+    "base_persistent_source_pairs": 3,
+    "ccev_on_matched_empirical_subset": 154,
+    "coordinate_disagreements": 508,
+    "coordinate_records": 592,
+    "empirical_available_joint": 160,
+    "empirical_sign_only_on_matched_subset": 160,
+    "gg_peak_pce_mismatches": 0,
+    "immutable": true,
+    "inference_records": 3600,
+    "native_both_unsupported": true,
+    "peak_defined": 592,
+    "peak_primary_max_abs": 0.0
+  }
+}

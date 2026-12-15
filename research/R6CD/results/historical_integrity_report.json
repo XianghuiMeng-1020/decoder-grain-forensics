@@ -1,0 +1,69 @@
+{
+  "absent": [
+    "R6B1_records"
+  ],
+  "archives": [
+    {
+      "bytes": 19634654,
+      "expected": "155a94be2f8b8518f8d0a447f70ed8db0bfbbf5c6f8181e8624ab7f7b4966ac6",
+      "matches": true,
+      "name": "R6B2_handoff",
+      "path": "PRIV12_R6B2_PI_HANDOFF.zip",
+      "sha256": "155a94be2f8b8518f8d0a447f70ed8db0bfbbf5c6f8181e8624ab7f7b4966ac6",
+      "status": "PASS"
+    },
+    {
+      "bytes": 164261,
+      "expected": "2038bd309f04b0f600cd04a7eeaea60465f2d4034fba5a1796c004c762ec1f59",
+      "matches": true,
+      "name": "R6B2_freeze",
+      "path": "research/R6B2/r6b2_frozen_implementation.zip",
+      "sha256": "2038bd309f04b0f600cd04a7eeaea60465f2d4034fba5a1796c004c762ec1f59",
+      "status": "PASS"
+    },
+    {
+      "name": "R6B1_records",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_01_records.zip",
+      "sha256": "6b5e0af7a7fd903d27c806d25555c8545ddf675aab1ace7caf52da0c62d35993",
+      "status": "ABSENT"
+    },
+    {
+      "bytes": 47799318,
+      "expected": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f",
+      "matches": true,
+      "name": "R6A2_handoff",
+      "path": "PRIV12_R6A2_PI_HANDOFF.zip",
+      "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f",
+      "status": "PASS"
+    },
+    {
+      "bytes": 252431782,
+      "expected": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a",
+      "matches": true,
+      "name": "R5_handoff",
+      "path": "PRIV12_R5_PI_HANDOFF.zip",
+      "sha256": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a",
+      "status": "PASS"
+    },
+    {
+      "bytes": 261369728,
+      "expected": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+      "matches": true,
+      "name": "R4B_handoff",
+      "path": "PRIV12_R4B_PI_HANDOFF.zip",
+      "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+      "status": "PASS"
+    },
+    {
+      "bytes": 102455196,
+      "expected": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "matches": true,
+      "name": "R1B_handoff",
+      "path": "PRIV12_R1B_PI_HANDOFF.zip",
+      "sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "status": "PASS"
+    }
+  ],
+  "mismatches": [],
+  "note": "Absent historical split archives were not regenerated."
+}

@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-10T22:57:09.192661+00:00",
+  "download_wall_seconds": 1446.3118684169895,
+  "elapsed_compute_seconds": 47.011249417002546,
+  "error": "D20 selected 40 flat images in the modal display geometry; 50 are required. Remaining videos for this device were not requested.",
+  "handoff": {
+    "bytes": 81288255,
+    "desktop": "outputs/export/PRIV12_R6B0_PI_HANDOFF.zip",
+    "path": "PRIV12_R6B0_PI_HANDOFF.zip",
+    "sha256": "5d795524fc4e77bbd353ec34fb11ac2fb1dde3730629659ca925a10c5a87eaf2"
+  },
+  "preserved_score_rows": 288,
+  "publication_readiness_awarded": false,
+  "status": "R6B0_RESOURCE_BLOCKED"
+}

@@ -1,0 +1,115 @@
+{
+  "archives": [
+    {
+      "bytes": 34613751,
+      "exists": true,
+      "expected_bytes": 34613751,
+      "expected_sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+      "match": true,
+      "name": "R4AR_handoff",
+      "relative": "PRIV12_R4AR_PI_HANDOFF.zip",
+      "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be"
+    },
+    {
+      "bytes": 872224,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899",
+      "match": true,
+      "name": "R4AR_freeze",
+      "relative": "research/R4AR/r4ar_frozen_implementation.zip",
+      "sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899"
+    },
+    {
+      "bytes": 57124258,
+      "exists": true,
+      "expected_bytes": 57124258,
+      "expected_sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+      "match": true,
+      "name": "R4A_handoff",
+      "relative": "PRIV12_R4A_PI_HANDOFF.zip",
+      "sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661"
+    },
+    {
+      "bytes": 395867915,
+      "exists": true,
+      "expected_bytes": 395867915,
+      "expected_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+      "match": true,
+      "name": "R3A_handoff",
+      "relative": "PRIV12_R3A_PI_HANDOFF.zip",
+      "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+    },
+    {
+      "bytes": 247943035,
+      "exists": true,
+      "expected_bytes": 247943035,
+      "expected_sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2",
+      "match": true,
+      "name": "R3A_canonical_replay",
+      "relative": "PRIV12_R3A_REPLAY_CANONICAL.zip",
+      "sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2"
+    },
+    {
+      "bytes": 110364384,
+      "exists": true,
+      "expected_bytes": 110364384,
+      "expected_sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3",
+      "match": true,
+      "name": "R3A_w2_slices",
+      "relative": "PRIV12_R3A_REPLAY_W2_SLICES.zip",
+      "sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3"
+    }
+  ],
+  "archives_match": true,
+  "boolean_status": {
+    "corrected_reading_passes": true,
+    "corrected_rule": "bool True and the string true both mean unchanged; bool False and the string false do not",
+    "csv_string_true_count": 145,
+    "historical_bug_documented": true,
+    "historical_in_memory_comparison": "True == 'true' evaluates false, so the frozen pipeline emits a partial status",
+    "r4ar_source_modified": false,
+    "rows": 145
+  },
+  "continue_to_r4b": true,
+  "either_summary_overwritten": false,
+  "r4a_summary": {
+    "only_in_workspace": [
+      "package.correction_freeze_sha256",
+      "package.crossing_surfaces_unchanged.bytes",
+      "package.crossing_surfaces_unchanged.path",
+      "package.crossing_surfaces_unchanged.sha256",
+      "package.desktop",
+      "package.handoff.bytes",
+      "package.handoff.members",
+      "package.handoff.path",
+      "package.handoff.sha256",
+      "package.handoff.verified",
+      "package.original_freeze_sha256",
+      "package.previous_handoff_sha256",
+      "package.replay_unchanged.bytes",
+      "package.replay_unchanged.path",
+      "package.replay_unchanged.sha256"
+    ],
+    "only_in_zip": [],
+    "preserved_copy": "research/R4B/witnesses/r4a_summary_from_sealed_handoff.json",
+    "provenance": "research/R4A/src/r4a/pipeline.py writes research/R4A/results/r4a_summary.json before _package(), then assigns summary['package'] and writes the same file again. The sealed ZIP contains the pre-package summary. The workspace file contains the post-package summary. The extra workspace fields are package metadata.",
+    "sealed_zip_left_in_place": true,
+    "shared_difference_fields": [],
+    "shared_value_differences": 0,
+    "workspace_file_left_in_place": true,
+    "workspace_relative": "research/R4A/results/r4a_summary.json",
+    "workspace_sha256": "a7f326c531d118eb49e567b8d015c1ecfbad07aab069b733e1fa6a5e058190c1",
+    "workspace_sha256_expected": "a7f326c531d118eb49e567b8d015c1ecfbad07aab069b733e1fa6a5e058190c1",
+    "workspace_sha_match": true,
+    "zip_member": "research/R4A/results/r4a_summary.json",
+    "zip_sha256": "58f71b500b2912dd10e4f9ad9fad39ef7c2f5481379926c7e653f9da1932e563",
+    "zip_sha256_expected": "58f71b500b2912dd10e4f9ad9fad39ef7c2f5481379926c7e653f9da1932e563",
+    "zip_sha_match": true
+  },
+  "scientific_results_altered": false,
+  "scientific_tables": {
+    "compared_csv_count": 17,
+    "mismatches": []
+  }
+}

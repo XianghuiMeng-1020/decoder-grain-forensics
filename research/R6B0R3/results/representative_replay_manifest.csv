@@ -1,0 +1,4 @@
+probe,frame_index,references,scales,status,detail
+D02 still_evaluation,3,"D02,D06","0.751,0.705",PRESERVED,Independent PI replay already matched the historical NCC values at the registered scales. The residual array is copied. The full multi-scale experiment was not repeated.
+D05 still_evaluation,1,"D05,D14",registered_grid,COMPUTED_BEFORE_EVALUATION_TABLE,research/R6B0R3/replay/D05_still_evaluation_frame1.json
+D20 still_evaluation,1,D20,registered_grid,COMPUTED_BEFORE_EVALUATION_TABLE,research/R6B0R3/replay/D20_still_evaluation_frame1.json

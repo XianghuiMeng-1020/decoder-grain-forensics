@@ -1,0 +1,55 @@
+{
+  "detail": {
+    "archives": [
+      {
+        "bytes": 395867915,
+        "name": "PRIV12_R3A_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 34613751,
+        "name": "PRIV12_R4AR_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 261369728,
+        "name": "PRIV12_R4B_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 252431782,
+        "name": "PRIV12_R5_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 66056587,
+        "name": "PRIV12_R6A_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 47799318,
+        "name": "PRIV12_R6A2_PI_HANDOFF.zip",
+        "passed": true
+      },
+      {
+        "bytes": 429289464,
+        "name": "PRIV12_R6A2_TEMPLATE_BANK_FULL.zip",
+        "passed": true
+      },
+      {
+        "bytes": 123890752,
+        "name": "PRIV12_R6A2_TEMPLATE_BANK_PRECROP.zip",
+        "passed": true
+      },
+      {
+        "bytes": 334496,
+        "name": "research/R6A2/r6a2_frozen_implementation.zip",
+        "passed": true
+      }
+    ],
+    "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+    "prompt_commit_not_used": "91e1585a39287e26f9e770a71cf9124c35d9248d"
+  },
+  "name": "historical_archive_integrity",
+  "passed": true
+}

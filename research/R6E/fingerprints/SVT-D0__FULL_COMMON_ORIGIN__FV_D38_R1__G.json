@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D38",
+    "model_id": "Xiaomi_Redmi5Plus",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D38_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_COMMON_ORIGIN__FV_D38_R1__G.npy",
+    "representation": "G",
+    "sha256": "ff10851290e5dc0503b162f30bdf24f83bb9feb609041eae78097caf92d87798",
+    "source_sha256": "51be7cdf5ca7827e16117651232d5ebb1a410d40b2545efd9bcd41394ce636b0"
+  },
+  "source_sha256": "51be7cdf5ca7827e16117651232d5ebb1a410d40b2545efd9bcd41394ce636b0"
+}

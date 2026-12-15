@@ -1,0 +1,67 @@
+{
+  "cfea_modified": false,
+  "correctness_tests_failed": 0,
+  "correctness_tests_passed": 18,
+  "desktop_handoff": "outputs/export/PRIV12_R6A_PI_HANDOFF.zip",
+  "development_cohort": [
+    "M02_A",
+    "M02_B"
+  ],
+  "elapsed_seconds": 11.20930290222168,
+  "evaluation_outcomes_observed_at_freeze": false,
+  "gate_counts": {
+    "e0_witnesses_reported_separately": 1,
+    "grain_off_witnesses": 1,
+    "grain_on_witnesses": 6,
+    "median_directional_energy_fraction": 0.4873314749101847,
+    "native_witnesses": 0,
+    "positive_alignment": 6,
+    "q_g_above_q_b": 6,
+    "valid_changes": 6
+  },
+  "gates": {
+    "A": {
+      "pass": true
+    },
+    "B": {
+      "pass": true
+    },
+    "C": {
+      "pass": true
+    },
+    "D": {
+      "pass": true
+    },
+    "E": {
+      "pass": true
+    },
+    "F": {
+      "pass": true
+    }
+  },
+  "handoff_bytes": 66056587,
+  "handoff_sha256": "e90aaa2448e350fae1a1df18b1048ff239088cff135fd232e5ddd596f483b01f",
+  "independent_confirmation": false,
+  "manuscript_readiness_awarded": false,
+  "preoutcome_freeze_bytes": 1521937,
+  "preoutcome_freeze_sha256": "5b3aee1d5aac2768321743b865dc92d35ba3cb7a88cb667c86ca9028da9d1c0a",
+  "primary_banks": 6,
+  "project": "PRIV-12",
+  "recordings": 8,
+  "scientific_limitations": [
+    "This pilot uses previously observed M02 development recordings and is not independent confirmation.",
+    "A positive template match is not proof of AV1 encoding history, camera identity, or complete decoder contamination.",
+    "A negative match is not proof that a video is uncontaminated.",
+    "The template is a codec-conditioned candidate direction, not an estimate of the exact target grain.",
+    "Wrong-schedule ranks are a fixed specificity diagnostic and are not calibrated p-values.",
+    "directional_energy_fraction is the squared projection of the centered fingerprint change onto the template, not the fraction of camera evidence explained.",
+    "J_template is not claimed to equal J_true, and the projected component is not a recovered camera fingerprint.",
+    "Template subtraction is not implemented as a mitigation method.",
+    "Passing the feasibility gates does not establish attribution accuracy or manuscript readiness.",
+    "No new Strong-GO is awarded by this pilot."
+  ],
+  "stage": "R6A",
+  "status": "R6A_FEASIBILITY_PASS_PENDING_PI_AUDIT",
+  "strong_go_awarded": false,
+  "templates": 16
+}

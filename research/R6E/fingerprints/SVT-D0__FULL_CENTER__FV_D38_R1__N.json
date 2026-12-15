@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "native_displayed_crop",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D38",
+    "model_id": "Xiaomi_Redmi5Plus",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D38_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D38_R1__N.npy",
+    "representation": "N",
+    "sha256": "0719d8fe50300d550c3d32feb72a3db04cc6eb9c182725bf627624e30c2a4d5f",
+    "source_sha256": "9c982862a98909b791bd5171f84f2c4c754009ab4e71794d57097a520846db5f"
+  },
+  "source_sha256": "9c982862a98909b791bd5171f84f2c4c754009ab4e71794d57097a520846db5f"
+}

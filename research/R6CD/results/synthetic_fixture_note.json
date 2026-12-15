@@ -1,0 +1,8 @@
+{
+  "ar_coeff_lag": 0,
+  "dav1d_version": "1.5.5",
+  "interpretation": "The fixture isolates spatial support on a constant neutral carrier. It does not establish the same behavior for every content-dependent grain model.",
+  "neutral_luma": 128,
+  "post_freeze_key_correction": "registered_params nests the values under effective_parameters. The prospective freeze raised KeyError before any fixture row was written. Fingerprint and CCEV code was not changed.",
+  "y_scaling0": 64
+}

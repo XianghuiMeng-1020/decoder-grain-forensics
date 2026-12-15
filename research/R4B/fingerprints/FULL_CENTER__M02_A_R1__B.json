@@ -1,0 +1,21 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "development",
+    "condition": "FULL_CENTER",
+    "device_id": "A",
+    "device_key": "M02_A",
+    "independent_extraction": true,
+    "model_id": "M02",
+    "range_mode": "limited",
+    "recording_id": "M02_A_R1",
+    "relative_path": "research/R4B/fingerprints/FULL_CENTER__M02_A_R1__B.npy",
+    "representation": "B",
+    "role": "R1",
+    "sha256": "0f250d5ebbdb77ad43e2e6f2fa48838212869581225d931d892401299073bf28",
+    "shape": "384x640",
+    "source_sha256": "d0710a105abd5d2d16ac96a662923b76665a8843403c598ba3f78e25c322ece7",
+    "w2_sha256": "30af4398539b5455a1ba748cfe10691597c092351c3072c98a5ec5a2d70c9cfe"
+  },
+  "source_sha256": "d0710a105abd5d2d16ac96a662923b76665a8843403c598ba3f78e25c322ece7"
+}

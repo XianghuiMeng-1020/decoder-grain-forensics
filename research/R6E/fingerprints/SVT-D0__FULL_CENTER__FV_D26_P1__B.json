@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_disabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D26",
+    "model_id": "Huawei_Nova5T",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D26_P1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D26_P1__B.npy",
+    "representation": "B",
+    "sha256": "0d34bfece1c1cb519de0e15c2d29d2c0323723558a95a81609111236eb06db22",
+    "source_sha256": "e1026a737719de939b13532b91f6d9da61bbdfda6d4feed64fa60834f8d516ed"
+  },
+  "source_sha256": "e1026a737719de939b13532b91f6d9da61bbdfda6d4feed64fa60834f8d516ed"
+}

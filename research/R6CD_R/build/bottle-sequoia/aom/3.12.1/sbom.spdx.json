@@ -1,0 +1,44 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "spdxVersion": "SPDX-2.3",
+  "name": "SBOM-SPDX-aom-3.12.1",
+  "creationInfo": {
+    "created": "2025-04-11T20:37:49Z",
+    "creators": [
+      "Tool: https://github.com/Homebrew/brew"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://formulae.brew.sh/spdx/aom-3.12.1.json",
+  "documentDescribes": [
+    "SPDXRef-Archive-aom-src"
+  ],
+  "files": [],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Archive-aom-src",
+      "name": "aom",
+      "versionInfo": "3.12.1",
+      "filesAnalyzed": false,
+      "licenseDeclared": "NOASSERTION",
+      "builtDate": "2025-04-11 20:37:49 UTC",
+      "licenseConcluded": "BSD-2-Clause",
+      "downloadLocation": "https://aomedia.googlesource.com/aom.git",
+      "copyrightText": "NOASSERTION",
+      "externalRefs": [],
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": ""
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-File-aom",
+      "relationshipType": "PACKAGE_OF",
+      "relatedSpdxElement": "SPDXRef-Archive-aom-src"
+    }
+  ]
+}

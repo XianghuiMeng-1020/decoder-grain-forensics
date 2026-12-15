@@ -1,0 +1,18 @@
+{
+  "autorotated_display_height": 1920,
+  "autorotated_display_width": 1080,
+  "cause": "The coded frame is 1920x1080 with a -90 degree display matrix. ffmpeg autorotate, which is the registered decoder, yields a 1080x1920 displayed frame. The saved fingerprint shape (1920, 1080) is that displayed array in height-by-width order. The historical geometry manifest recorded the coded width and height. This is a coordinate-label difference plus a legitimate displayed-orientation difference from D02. The fingerprint was not rotated again.",
+  "displaymatrix": "\n00000000:            0       65536           0\n00000001:       -65536           0           0\n00000002:     70778880           0  1073741824\n",
+  "expected_sha256": "74ee627ff03f6ca0788bea7f160b2adbcfa4e5e89eebd73c1dee60544de6fee8",
+  "fingerprint_matches_autorotated_array": true,
+  "historical_fingerprint_shape": [
+    1920,
+    1080
+  ],
+  "recomputed": false,
+  "rotation": -90,
+  "sha256": "74ee627ff03f6ca0788bea7f160b2adbcfa4e5e89eebd73c1dee60544de6fee8",
+  "source": "videos/flat/D06_V_flat_move_0001.mov",
+  "stored_height": 1080,
+  "stored_width": 1920
+}

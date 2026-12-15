@@ -1,0 +1,9 @@
+{
+  "g_records": 32,
+  "g_template_supported": 31,
+  "identity_failures": 0,
+  "note": "Different-device pairs share physical devices. Leave-one-device-out is the sensitivity analysis. These counts are not a population prevalence or a calibrated false-positive rate.",
+  "recordings": 16,
+  "seed_multiset_agreements": 16,
+  "seed_order_agreements": 16
+}

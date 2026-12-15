@@ -1,0 +1,10 @@
+{
+  "bytes": 193974,
+  "exists": true,
+  "expected_bytes": 193974,
+  "expected_sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5",
+  "match": true,
+  "members": 22,
+  "path": "research/R6B0/r6b0_frozen_implementation_pre_development_scores.zip",
+  "sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5"
+}

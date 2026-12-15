@@ -1,0 +1,63 @@
+{
+  "all_match": true,
+  "archives": [
+    {
+      "archive": "P0",
+      "bytes": 221546926,
+      "expected_sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+      "match": true,
+      "path": "historical/PI_audited_archives/PRIV12_P0_PI_HANDOFF.zip",
+      "sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1"
+    },
+    {
+      "archive": "R0_R1A",
+      "bytes": 18166249,
+      "expected_sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+      "match": true,
+      "path": "PRIV12_R0_R1A_PI_HANDOFF.zip",
+      "sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34"
+    },
+    {
+      "archive": "R1B",
+      "bytes": 102455196,
+      "expected_sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "match": true,
+      "path": "PRIV12_R1B_PI_HANDOFF.zip",
+      "sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280"
+    },
+    {
+      "archive": "R2A",
+      "bytes": 224324089,
+      "expected_sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566",
+      "match": true,
+      "path": "PRIV12_R2A_PI_HANDOFF.zip",
+      "sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566"
+    },
+    {
+      "archive": "R2B_full",
+      "bytes": 3283423185,
+      "expected_sha256": "f40c61df00cdf08b0e9de3270e66f19cbdd4e2e905e2ab0307c89241f2131690",
+      "match": true,
+      "path": "PRIV12_R2B_PI_HANDOFF.zip",
+      "sha256": "f40c61df00cdf08b0e9de3270e66f19cbdd4e2e905e2ab0307c89241f2131690"
+    },
+    {
+      "archive": "R2B_review",
+      "bytes": 222256062,
+      "expected_sha256": "5e73c36938c5b14ca87a179c886268e37ac7dff4b924991cb47f180f94b65519",
+      "match": true,
+      "path": "PRIV12_R2B_PI_REVIEW.zip",
+      "sha256": "5e73c36938c5b14ca87a179c886268e37ac7dff4b924991cb47f180f94b65519"
+    },
+    {
+      "archive": "R2BR",
+      "bytes": 361447,
+      "expected_sha256": "5f4bd788a4975e39fd9aee90138986407cf35ca1f71476469c9818f2a4abcb6d",
+      "match": true,
+      "path": "PRIV12_R2BR_PI_HANDOFF.zip",
+      "sha256": "5f4bd788a4975e39fd9aee90138986407cf35ca1f71476469c9818f2a4abcb6d"
+    }
+  ],
+  "r2br_bytes": 361447,
+  "r2br_bytes_match": true
+}

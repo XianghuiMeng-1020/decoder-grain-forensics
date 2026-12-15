@@ -1,0 +1,55 @@
+{
+  "development_handoff": {
+    "bytes": 81288255,
+    "exists": true,
+    "expected_bytes": 81288255,
+    "expected_sha256": "5d795524fc4e77bbd353ec34fb11ac2fb1dde3730629659ca925a10c5a87eaf2",
+    "match": true,
+    "members": null,
+    "path": "PRIV12_R6B0_PI_HANDOFF.zip",
+    "sha256": "5d795524fc4e77bbd353ec34fb11ac2fb1dde3730629659ca925a10c5a87eaf2"
+  },
+  "original_snapshot_note": "The pre-development freeze zip was located and hashed. No retrospective snapshot was substituted for it.",
+  "preliminary_handoff": {
+    "bytes": 10307,
+    "exists": true,
+    "expected_bytes": 10307,
+    "expected_sha256": "5af963b433a263bd4c2181e7f7c2460b887d765ec4a7010db1deb5770cb99aa2",
+    "match": true,
+    "members": null,
+    "path": "research/R6B0/logs/PRIV12_R6B0_PI_HANDOFF_aborted_loader.zip",
+    "sha256": "5af963b433a263bd4c2181e7f7c2460b887d765ec4a7010db1deb5770cb99aa2"
+  },
+  "prnu_commit": "research/R2A/third_party/prnu-python/prnu/__init__.py",
+  "prnu_commit_expected": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "r6a2_freeze": {
+    "bytes": 334496,
+    "exists": true,
+    "expected_bytes": 334496,
+    "expected_sha256": "adc01fbf5779c42c68f814d12c37b6423aeb7d404fb317b7af4e02cd98e29673",
+    "match": true,
+    "members": null,
+    "path": "research/R6A2/r6a2_frozen_implementation.zip",
+    "sha256": "adc01fbf5779c42c68f814d12c37b6423aeb7d404fb317b7af4e02cd98e29673"
+  },
+  "r6a2_handoff": {
+    "bytes": 47799318,
+    "exists": true,
+    "expected_bytes": 47799318,
+    "expected_sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f",
+    "match": true,
+    "members": null,
+    "path": "PRIV12_R6A2_PI_HANDOFF.zip",
+    "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+  },
+  "r6b0_freeze": {
+    "bytes": 193974,
+    "exists": true,
+    "expected_bytes": 193974,
+    "expected_sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5",
+    "match": true,
+    "members": 22,
+    "path": "research/R6B0/r6b0_frozen_implementation_pre_development_scores.zip",
+    "sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5"
+  }
+}

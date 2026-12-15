@@ -1,0 +1,289 @@
+study,aggregation,profile,family,matrix_scope,relation,n_cells,classifier_ranking,method,quantity,median,count_at_least_100,extra
+R3A,primary,,factorial,includes_development,genuine,4,false,B0,observed_GG_fixed_PCE,2835.3256254224179,4,
+R3A,primary,,factorial,includes_development,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,0.07719703665836096,0,
+R3A,primary,,factorial,includes_development,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,0.26442555182260258,0,
+R3A,primary,,factorial,includes_development,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,0.060171166877697024,0,mandatory strong baseline
+R3A,primary,,factorial,includes_development,genuine,4,false,B4,GG_minus_BB,2835.3011524789731,,scalar difference only
+R3A,primary,,factorial,includes_development,genuine,4,false,M1,median_signed_joint_component,2070.3661070557414,,median_joint_ratio=0.9971470383410361
+R3A,primary,,factorial,includes_development,genuine,4,false,M2,median_A_peak_and_A_background,3567.2525808216178,,median_A_background=-731.9514283426448
+R3A,primary,,factorial,includes_development,genuine,4,false,M3,peak_reselection_and_availability,-26.474579014122313,4,label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 4}
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,B0,observed_GG_fixed_PCE,2648.3245159019289,4,
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,B1,probe_grain_off_GB_fixed_PCE,0.4530531866677725,0,
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,B2,reference_grain_off_BG_fixed_PCE,0.44126337429561696,0,
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,B3,both_grain_off_BB_fixed_PCE,0.71193886995995792,0,mandatory strong baseline
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,B4,GG_minus_BB,2647.0437152949798,,scalar difference only
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,M1,median_signed_joint_component,2010.5486276628935,,median_joint_ratio=0.9894783104516022
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,M2,median_A_peak_and_A_background,3265.6873803086728,,median_A_background=-618.6436650136927
+R3A,primary,,factorial,includes_development,same_model_impostor,4,false,M3,peak_reselection_and_availability,-25.961242571022268,4,label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 4}
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,B0,observed_GG_fixed_PCE,1947.0152783363678,42,
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,B1,probe_grain_off_GB_fixed_PCE,-0.0087565871119515797,0,
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,B2,reference_grain_off_BG_fixed_PCE,-0.024431892090801724,0,
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,B3,both_grain_off_BB_fixed_PCE,-0.027802197399044708,0,mandatory strong baseline
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,B4,GG_minus_BB,1946.162988187722,,scalar difference only
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,M1,median_signed_joint_component,2320.3874242160546,,median_joint_ratio=1.0015013500097503
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,M2,median_A_peak_and_A_background,2335.0098858154597,,median_A_background=-430.56392345418215
+R3A,primary,,factorial,includes_development,different_model_impostor,48,false,M3,peak_reselection_and_availability,-23.935476956066914,48,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 42, 'NO_REGISTERED_CROSSING': 6}"
+R3A,primary,,factorial,includes_development,different_device,52,false,B0,observed_GG_fixed_PCE,2132.7643956152269,46,
+R3A,primary,,factorial,includes_development,different_device,52,false,B1,probe_grain_off_GB_fixed_PCE,0.0032064119773464643,0,
+R3A,primary,,factorial,includes_development,different_device,52,false,B2,reference_grain_off_BG_fixed_PCE,0.00088018593550800517,0,
+R3A,primary,,factorial,includes_development,different_device,52,false,B3,both_grain_off_BB_fixed_PCE,-0.018562754323797379,0,mandatory strong baseline
+R3A,primary,,factorial,includes_development,different_device,52,false,B4,GG_minus_BB,2130.3967585701275,,scalar difference only
+R3A,primary,,factorial,includes_development,different_device,52,false,M1,median_signed_joint_component,2307.5570802336747,,median_joint_ratio=0.9998210554304907
+R3A,primary,,factorial,includes_development,different_device,52,false,M2,median_A_peak_and_A_background,2576.7536008750772,,median_A_background=-446.35684230494917
+R3A,primary,,factorial,includes_development,different_device,52,false,M3,peak_reselection_and_availability,-24.453558789705887,52,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 46, 'NO_REGISTERED_CROSSING': 6}"
+R3A,primary,,factorial,evaluation_only,genuine,12,false,B0,observed_GG_fixed_PCE,2380.3395278385251,10,
+R3A,primary,,factorial,evaluation_only,genuine,12,false,B1,probe_grain_off_GB_fixed_PCE,2.4343531246658774,0,
+R3A,primary,,factorial,evaluation_only,genuine,12,false,B2,reference_grain_off_BG_fixed_PCE,3.0085751970828305,0,
+R3A,primary,,factorial,evaluation_only,genuine,12,false,B3,both_grain_off_BB_fixed_PCE,3.2060553836480299,0,mandatory strong baseline
+R3A,primary,,factorial,evaluation_only,genuine,12,false,B4,GG_minus_BB,2374.0395794645219,,scalar difference only
+R3A,primary,,factorial,evaluation_only,genuine,12,false,M1,median_signed_joint_component,2351.693562759122,,median_joint_ratio=0.9532722715681873
+R3A,primary,,factorial,evaluation_only,genuine,12,false,M2,median_A_peak_and_A_background,3240.2788929360649,,median_A_background=-934.8983177503399
+R3A,primary,,factorial,evaluation_only,genuine,12,false,M3,peak_reselection_and_availability,-13.563175655103596,10,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 10, 'NO_REGISTERED_CROSSING': 2}"
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,B0,observed_GG_fixed_PCE,652.95251763134775,11,
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,B1,probe_grain_off_GB_fixed_PCE,0.16620016053275202,0,
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,B2,reference_grain_off_BG_fixed_PCE,-0.39278529804375856,0,
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,B3,both_grain_off_BB_fixed_PCE,0.070789375396405091,0,mandatory strong baseline
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,B4,GG_minus_BB,653.03748610435025,,scalar difference only
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,M1,median_signed_joint_component,2081.7943031308428,,median_joint_ratio=0.9982689508705223
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,M2,median_A_peak_and_A_background,726.92508621612239,,median_A_background=-110.40038600991096
+R3A,primary,,factorial,evaluation_only,same_model_impostor,12,false,M3,peak_reselection_and_availability,-26.383890610927637,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 11, 'NO_REGISTERED_CROSSING': 1}"
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,B0,observed_GG_fixed_PCE,796.53005191980105,39,
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,B1,probe_grain_off_GB_fixed_PCE,0.084369651848026112,0,
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,B2,reference_grain_off_BG_fixed_PCE,0.0027414895531156823,0,
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,B3,both_grain_off_BB_fixed_PCE,0.052839683332220611,0,mandatory strong baseline
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,B4,GG_minus_BB,793.81549220626243,,scalar difference only
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,M1,median_signed_joint_component,2044.2445438166847,,median_joint_ratio=0.9976281632751254
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,M2,median_A_peak_and_A_background,1225.6344786793675,,median_A_background=-222.21813855691016
+R3A,primary,,factorial,evaluation_only,different_model_impostor,48,false,M3,peak_reselection_and_availability,-22.959045429307309,47,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 39, 'NO_REGISTERED_CROSSING': 9}"
+R3A,primary,,factorial,evaluation_only,different_device,60,false,B0,observed_GG_fixed_PCE,796.53005191980105,50,
+R3A,primary,,factorial,evaluation_only,different_device,60,false,B1,probe_grain_off_GB_fixed_PCE,0.10221144778584498,0,
+R3A,primary,,factorial,evaluation_only,different_device,60,false,B2,reference_grain_off_BG_fixed_PCE,0.0027414895531156823,0,
+R3A,primary,,factorial,evaluation_only,different_device,60,false,B3,both_grain_off_BB_fixed_PCE,0.052839683332220611,0,mandatory strong baseline
+R3A,primary,,factorial,evaluation_only,different_device,60,false,B4,GG_minus_BB,793.81549220626243,,scalar difference only
+R3A,primary,,factorial,evaluation_only,different_device,60,false,M1,median_signed_joint_component,2044.2445438166847,,median_joint_ratio=0.9976281632751254
+R3A,primary,,factorial,evaluation_only,different_device,60,false,M2,median_A_peak_and_A_background,976.32900758542291,,median_A_background=-181.29406845651548
+R3A,primary,,factorial,evaluation_only,different_device,60,false,M3,peak_reselection_and_availability,-23.090125790290312,59,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 50, 'NO_REGISTERED_CROSSING': 10}"
+R3A,secondary,,factorial,includes_development,genuine,4,false,B0,observed_GG_fixed_PCE,3998.4031247396042,4,
+R3A,secondary,,factorial,includes_development,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.35912810800974743,0,
+R3A,secondary,,factorial,includes_development,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,-0.021175279526513505,0,
+R3A,secondary,,factorial,includes_development,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,-0.44255305941349987,0,mandatory strong baseline
+R3A,secondary,,factorial,includes_development,genuine,4,false,B4,GG_minus_BB,3998.8456777990177,,scalar difference only
+R3A,secondary,,factorial,includes_development,genuine,4,false,M1,median_signed_joint_component,3652.4496118107409,,median_joint_ratio=0.9985700544905523
+R3A,secondary,,factorial,includes_development,genuine,4,false,M2,median_A_peak_and_A_background,5240.2045993453094,,median_A_background=-1241.3589215462912
+R3A,secondary,,factorial,includes_development,genuine,4,false,M3,peak_reselection_and_availability,-23.286095677395192,4,label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 4}
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,B0,observed_GG_fixed_PCE,3680.9234074191904,4,
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,B1,probe_grain_off_GB_fixed_PCE,1.030019830144949,0,
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,B2,reference_grain_off_BG_fixed_PCE,0.48985844048570187,0,
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,B3,both_grain_off_BB_fixed_PCE,1.0077477579674501,0,mandatory strong baseline
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,B4,GG_minus_BB,3678.8778920365794,,scalar difference only
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,M1,median_signed_joint_component,3747.7535597155565,,median_joint_ratio=0.9878092370577752
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,M2,median_A_peak_and_A_background,5944.3340657892668,,median_A_background=-1797.2721231585717
+R3A,secondary,,factorial,includes_development,same_model_impostor,4,false,M3,peak_reselection_and_availability,-22.003839699678185,4,label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 4}
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,B0,observed_GG_fixed_PCE,2034.04126038808,44,
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,B1,probe_grain_off_GB_fixed_PCE,0.036769122618248121,0,
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,B2,reference_grain_off_BG_fixed_PCE,-0.0030217455617361213,0,
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,B3,both_grain_off_BB_fixed_PCE,0.02709280898828435,0,mandatory strong baseline
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,B4,GG_minus_BB,2033.5227781893163,,scalar difference only
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,M1,median_signed_joint_component,4050.2850768908584,,median_joint_ratio=0.9981070344514622
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,M2,median_A_peak_and_A_background,2482.8992945489463,,median_A_background=-446.96901041137073
+R3A,secondary,,factorial,includes_development,different_model_impostor,48,false,M3,peak_reselection_and_availability,-24.164633149342791,48,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 44, 'NO_REGISTERED_CROSSING': 4}"
+R3A,secondary,,factorial,includes_development,different_device,52,false,B0,observed_GG_fixed_PCE,2089.1044415523606,48,
+R3A,secondary,,factorial,includes_development,different_device,52,false,B1,probe_grain_off_GB_fixed_PCE,0.13040224729548575,0,
+R3A,secondary,,factorial,includes_development,different_device,52,false,B2,reference_grain_off_BG_fixed_PCE,0.0052526587288492079,0,
+R3A,secondary,,factorial,includes_development,different_device,52,false,B3,both_grain_off_BB_fixed_PCE,0.052528104357721275,0,mandatory strong baseline
+R3A,secondary,,factorial,includes_development,different_device,52,false,B4,GG_minus_BB,2088.0180434174385,,scalar difference only
+R3A,secondary,,factorial,includes_development,different_device,52,false,M1,median_signed_joint_component,4050.2850768908584,,median_joint_ratio=0.9976359937976296
+R3A,secondary,,factorial,includes_development,different_device,52,false,M2,median_A_peak_and_A_background,2573.0180125409024,,median_A_background=-473.1342829842679
+R3A,secondary,,factorial,includes_development,different_device,52,false,M3,peak_reselection_and_availability,-23.79018007179975,52,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 48, 'NO_REGISTERED_CROSSING': 4}"
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,B0,observed_GG_fixed_PCE,2108.6221230288484,10,
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,B1,probe_grain_off_GB_fixed_PCE,1.6769049753763241,0,
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,B2,reference_grain_off_BG_fixed_PCE,3.8434670082081683,0,
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,B3,both_grain_off_BB_fixed_PCE,3.8565353289611801,0,mandatory strong baseline
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,B4,GG_minus_BB,2101.0125352768182,,scalar difference only
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,M1,median_signed_joint_component,5451.9169832033622,,median_joint_ratio=0.9521227691889684
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,M2,median_A_peak_and_A_background,3003.2880662850594,,median_A_background=-902.2755310082409
+R3A,secondary,,factorial,evaluation_only,genuine,12,false,M3,peak_reselection_and_availability,-18.203696524972656,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 10, 'NO_REGISTERED_CROSSING': 2}"
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,B0,observed_GG_fixed_PCE,827.84497898361246,10,
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,B1,probe_grain_off_GB_fixed_PCE,-0.26089363267116095,0,
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,B2,reference_grain_off_BG_fixed_PCE,-0.042394277447319301,0,
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,B3,both_grain_off_BB_fixed_PCE,-0.081567585417326394,0,mandatory strong baseline
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,B4,GG_minus_BB,827.38162886578607,,scalar difference only
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,M1,median_signed_joint_component,4371.2806472376406,,median_joint_ratio=1.0160859642673075
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,M2,median_A_peak_and_A_background,1036.5839444684334,,median_A_background=-208.09438951372414
+R3A,secondary,,factorial,evaluation_only,same_model_impostor,12,false,M3,peak_reselection_and_availability,-24.304923660119819,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 10, 'NO_REGISTERED_CROSSING': 2}"
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,B0,observed_GG_fixed_PCE,741.52987597399942,40,
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,B1,probe_grain_off_GB_fixed_PCE,-0.028328590518502589,0,
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,B2,reference_grain_off_BG_fixed_PCE,0.034668059478018452,0,
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,B3,both_grain_off_BB_fixed_PCE,0.087374579073623213,0,mandatory strong baseline
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,B4,GG_minus_BB,741.39866015367932,,scalar difference only
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,M1,median_signed_joint_component,3759.1401889363487,,median_joint_ratio=1.0005098865413327
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,M2,median_A_peak_and_A_background,808.9300438940852,,median_A_background=-158.07625966659987
+R3A,secondary,,factorial,evaluation_only,different_model_impostor,48,false,M3,peak_reselection_and_availability,-22.525090894990111,46,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 40, 'NO_REGISTERED_CROSSING': 8}"
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,B0,observed_GG_fixed_PCE,741.52987597399942,50,
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,B1,probe_grain_off_GB_fixed_PCE,-0.055242597903235352,0,
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,B2,reference_grain_off_BG_fixed_PCE,0.0099541282477427894,0,
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,B3,both_grain_off_BB_fixed_PCE,0.028305022011610666,0,mandatory strong baseline
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,B4,GG_minus_BB,741.39866015367932,,scalar difference only
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,M1,median_signed_joint_component,3830.0741227150702,,median_joint_ratio=1.003099069787368
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,M2,median_A_peak_and_A_background,808.9300438940852,,median_A_background=-174.40458473649295
+R3A,secondary,,factorial,evaluation_only,different_device,60,false,M3,peak_reselection_and_availability,-22.848368334983615,58,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 50, 'NO_REGISTERED_CROSSING': 10}"
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,2427.5313881145053,3,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.10292622688333845,0,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,0.49852163796038762,0,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,0.72227987211115374,0,mandatory strong baseline
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,2426.8091082423944,,scalar difference only
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,5530.1032616017255,,median_joint_ratio=1.0069255900024108
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,3238.1048920349913,,median_A_background=-811.2957837925969
+R2B,n48,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-18.914849246998564,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B0,observed_GG_fixed_PCE,3274.2352801580819,9,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B1,probe_grain_off_GB_fixed_PCE,0.086632953011041167,0,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B2,reference_grain_off_BG_fixed_PCE,-0.0058864648700040906,0,
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B3,both_grain_off_BB_fixed_PCE,0.092870189544161041,0,mandatory strong baseline
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B4,GG_minus_BB,3274.802543404292,,scalar difference only
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M1,median_signed_joint_component,5716.1275022662594,,median_joint_ratio=0.9945040651362456
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M2,median_A_peak_and_A_background,4650.5488579914791,,median_A_background=-1044.9234976401528
+R2B,n48,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M3,peak_reselection_and_availability,-19.991953115296258,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 9, 'NO_REGISTERED_CROSSING': 3}"
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,2499.4018764222701,3,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,0.11757458475412794,0,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,1.6239751028058078,0,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,1.3328993355210752,0,mandatory strong baseline
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,2496.087383204771,,scalar difference only
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,5487.0889638358476,,median_joint_ratio=0.9995668360390901
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,3427.698145422044,,median_A_background=-931.6107622172733
+R2B,n48,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-17.312293509274269,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B0,observed_GG_fixed_PCE,2791.9923948165087,9,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B1,probe_grain_off_GB_fixed_PCE,-0.010465235132026017,0,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B2,reference_grain_off_BG_fixed_PCE,0.14045253891240966,0,
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B3,both_grain_off_BB_fixed_PCE,0.12605426994611962,0,mandatory strong baseline
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B4,GG_minus_BB,2791.4120653827449,,scalar difference only
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M1,median_signed_joint_component,5660.8128709378925,,median_joint_ratio=1.0010398018800652
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M2,median_A_peak_and_A_background,3622.0172081346091,,median_A_background=-648.5262071253778
+R2B,n48,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M3,peak_reselection_and_availability,-20.560207879229814,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 9, 'NO_REGISTERED_CROSSING': 3}"
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,1968.9710575491054,3,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,0.67881766894185236,0,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,0.29190639648290989,0,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,0.31293702283205582,0,mandatory strong baseline
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,1968.6581205262733,,scalar difference only
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,3272.358155536665,,median_joint_ratio=0.9810664544258425
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,2640.4264750361272,,median_A_background=-671.7683545098538
+R2B,n96,E1-Q28-D0,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-19.218402986238033,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B0,observed_GG_fixed_PCE,2277.0004932684028,9,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B1,probe_grain_off_GB_fixed_PCE,0.30996725689992199,0,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B2,reference_grain_off_BG_fixed_PCE,0.033970725542690074,0,
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B3,both_grain_off_BB_fixed_PCE,0.071171696346279914,0,mandatory strong baseline
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,B4,GG_minus_BB,2276.7581297215347,,scalar difference only
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M1,median_signed_joint_component,3271.2115934935246,,median_joint_ratio=0.9870306485628371
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M2,median_A_peak_and_A_background,3013.6973703892559,,median_A_background=-556.1046991712149
+R2B,n96,E1-Q28-D0,factorial,historical_registered,different_device,12,false,M3,peak_reselection_and_availability,-18.506504448321373,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 9, 'NO_REGISTERED_CROSSING': 3}"
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,2042.9756877920031,3,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,1.2475780466002422,0,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,1.5781138589890729,0,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,2.1288440465069627,0,mandatory strong baseline
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,2041.833667746977,,scalar difference only
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,3248.9542093903656,,median_joint_ratio=0.9791761540362266
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,2767.883391020333,,median_A_background=-726.0497232733562
+R2B,n96,E1-Q18-D0,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-18.740969971777893,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B0,observed_GG_fixed_PCE,2006.9772152030607,9,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B1,probe_grain_off_GB_fixed_PCE,0.044512527088994065,0,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B2,reference_grain_off_BG_fixed_PCE,0.077134625772064494,0,
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B3,both_grain_off_BB_fixed_PCE,0.040296612918697287,0,mandatory strong baseline
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,B4,GG_minus_BB,2007.2907434169347,,scalar difference only
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M1,median_signed_joint_component,3242.6039610634748,,median_joint_ratio=0.9983194007119267
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M2,median_A_peak_and_A_background,2719.7204913711057,,median_A_background=-483.54749171458684
+R2B,n96,E1-Q18-D0,factorial,historical_registered,different_device,12,false,M3,peak_reselection_and_availability,-20.821401857114274,12,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 9, 'NO_REGISTERED_CROSSING': 3}"
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,1341.6475681780175,3,
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,0.46969066290780281,0,
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,-0.54746059330691954,0,
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,-0.58549566336967807,0,mandatory strong baseline
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,1342.1649132352277,,scalar difference only
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,3447.0995759056823,,median_joint_ratio=0.9803772903725598
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,3217.3894810717902,,median_A_background=-1875.224567836563
+R2A,n8,aom,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-18.21999761993629,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,1078.8658046673029,16,
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,0.062137808807479003,0,
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.0013345320333340636,0,
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.013832863780131155,0,mandatory strong baseline
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,1080.6227421089288,,scalar difference only
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,4019.9773950557128,,median_joint_ratio=0.989202630168996
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,1916.3027996127062,,median_A_background=-835.7220423105202
+R2A,n8,aom,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-21.010398985446223,20,"label_counts_100={'NO_REGISTERED_CROSSING': 4, 'JOINT_DECODER_DEPENDENT_CROSSING': 16}"
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,1321.1424213367043,3,
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.099928800866905573,0,
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,-1.657533569735699,0,
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,-0.84491401935886423,0,mandatory strong baseline
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,1321.5864992943236,,scalar difference only
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,3762.2423542203878,,median_joint_ratio=1.0200846364030134
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,3054.9040838027349,,median_A_background=-1733.3175845084115
+R2A,n8,svt,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-18.997679472061101,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,1489.0700917481995,15,
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,0.15780594171493706,0,
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.49030866399547002,0,
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.76518848493150626,0,mandatory strong baseline
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,1489.4841183038625,,scalar difference only
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,4641.7990014617117,,median_joint_ratio=0.981631040079563
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,3386.9225087312561,,median_A_background=-1897.4383904273936
+R2A,n8,svt,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-19.573115836738559,20,"label_counts_100={'NO_REGISTERED_CROSSING': 5, 'JOINT_DECODER_DEPENDENT_CROSSING': 15}"
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,910.83117281522266,3,
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.079521831932440223,0,
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,0.35732541063349227,0,
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,0.27689870936165251,0,mandatory strong baseline
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,910.55427410586094,,scalar difference only
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,2577.3123591805311,,median_joint_ratio=1.0113642214641403
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,1463.5378300921943,,median_A_background=-552.9835559863332
+R2A,n24,aom,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-18.662115354954519,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,803.70726196020314,15,
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,-0.2276298216584656,0,
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.031406199284938201,0,
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.013814383307436378,0,mandatory strong baseline
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,801.43683527691667,,scalar difference only
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,2519.5366374048199,,median_joint_ratio=1.0157113772690596
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,1274.8606749603687,,median_A_background=-427.0232821130925
+R2A,n24,aom,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-20.09611001428776,20,"label_counts_100={'NO_REGISTERED_CROSSING': 5, 'JOINT_DECODER_DEPENDENT_CROSSING': 15}"
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,900.00030398137528,3,
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.25616511802962361,0,
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,0.083640365699750738,0,
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,0.31880235696257209,0,mandatory strong baseline
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,899.46872538730281,,scalar difference only
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,2764.1044130866126,,median_joint_ratio=1.0273253341370414
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,1543.2215106426697,,median_A_background=-643.7527852553668
+R2A,n24,svt,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-19.869180427727606,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,1122.9357626618803,15,
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,-0.63882300732226438,0,
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.01473444461779857,0,
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.075866870996318198,0,mandatory strong baseline
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,1122.9471553903727,,scalar difference only
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,3125.9705248714508,,median_joint_ratio=1.0279401717940218
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,2065.1941977895626,,median_A_background=-876.1922471585945
+R2A,n24,svt,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-17.725014330204303,20,"label_counts_100={'NO_REGISTERED_CROSSING': 5, 'JOINT_DECODER_DEPENDENT_CROSSING': 15}"
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,578.54618574249514,3,
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.60371080346551698,0,
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,-0.52637341062004162,0,
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,-0.4443225310058867,0,mandatory strong baseline
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,579.63434793001022,,scalar difference only
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,1666.041107728254,,median_joint_ratio=1.0331604516434085
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,769.19250957420991,,median_A_background=-189.55816164419986
+R2A,n48,aom,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-19.81841946458043,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,737.18439859550836,15,
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,-0.021232475618032386,0,
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.03867213939653432,0,
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.056489274632148381,0,mandatory strong baseline
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,739.1821020104378,,scalar difference only
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,1649.7546175737525,,median_joint_ratio=1.0109430197013491
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,1076.9178303731858,,median_A_background=-330.28117946699535
+R2A,n48,aom,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-20.045744225852488,20,"label_counts_100={'NO_REGISTERED_CROSSING': 5, 'JOINT_DECODER_DEPENDENT_CROSSING': 15}"
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,B0,observed_GG_fixed_PCE,525.75449268051295,3,
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,B1,probe_grain_off_GB_fixed_PCE,-0.18193613546488949,0,
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,B2,reference_grain_off_BG_fixed_PCE,-0.39561885043357625,0,
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,B3,both_grain_off_BB_fixed_PCE,-0.43035449651009944,0,mandatory strong baseline
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,B4,GG_minus_BB,526.43836957953511,,scalar difference only
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,M1,median_signed_joint_component,1938.1042562757279,,median_joint_ratio=1.0504805860412498
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,M2,median_A_peak_and_A_background,663.07667535846235,,median_A_background=-136.63830577892716
+R2A,n48,svt,factorial,historical_registered,genuine,4,false,M3,peak_reselection_and_availability,-17.648417354956379,4,"label_counts_100={'JOINT_DECODER_DEPENDENT_CROSSING': 3, 'NO_REGISTERED_CROSSING': 1}"
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,B0,observed_GG_fixed_PCE,745.36212921612753,15,
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,B1,probe_grain_off_GB_fixed_PCE,-0.015209169612573308,0,
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,B2,reference_grain_off_BG_fixed_PCE,-0.021619573377839464,0,
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,B3,both_grain_off_BB_fixed_PCE,-0.12676237905526982,0,mandatory strong baseline
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,B4,GG_minus_BB,745.53826110356204,,scalar difference only
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,M1,median_signed_joint_component,2010.8278336414553,,median_joint_ratio=1.004736242222076
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,M2,median_A_peak_and_A_background,1030.050408233267,,median_A_background=-365.2428788922905
+R2A,n48,svt,factorial,historical_registered,different_device,20,false,M3,peak_reselection_and_availability,-18.284482997204726,19,"label_counts_100={'NO_REGISTERED_CROSSING': 5, 'JOINT_DECODER_DEPENDENT_CROSSING': 15}"

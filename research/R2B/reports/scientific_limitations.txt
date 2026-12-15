@@ -1,0 +1,16 @@
+R2B separates native evidence availability, encoder-associated loss, and decoder-generated common evidence.
+A weak native or encoded baseline is a scientific outcome, not by itself an implementation failure.
+Diagnostic PCE crossings at 30, 60, and 100 are not population false-positive rates and were not calibrated on this cohort.
+The four devices were selected because both native recordings existed. D04 was not excluded.
+D02 and D06 outdoor downloads were not resumed.
+Displayed-coordinate crops do not establish sensor alignment.
+D01 uses its explicit full-range metadata. D04, D07, and D08 had no range or matrix metadata; the pre-registered fallback is limited-range BT.601.
+Denoise-disabled encoding is an official mode, not a demonstration that sensor noise is preserved.
+Contrasts between separately encoded streams are total configuration changes, not isolated mathematical components.
+The factorial interaction is a score contrast, not an additive decomposition of noise energy.
+F1 frame scores and F2 fingerprint scores are separate workflows.
+Delta_W is not assumed to equal W(G).
+The historical R2A freeze covered the protocol YAML only. No retrospective implementation freeze was created.
+The PI audit did not fully independently reproduce the historical wavelet pipeline because PyWavelets was unavailable.
+This stage does not award publication readiness and does not begin a mitigation method or R3.
+Stage status: R2B_COMPLETE_PENDING_PI_AUDIT

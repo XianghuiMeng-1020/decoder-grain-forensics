@@ -1,0 +1,65 @@
+{
+  "all_match": true,
+  "archives": [
+    {
+      "bytes": 34613751,
+      "exists": true,
+      "expected_bytes": 34613751,
+      "expected_sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+      "match": true,
+      "name": "R4AR_handoff",
+      "relative": "PRIV12_R4AR_PI_HANDOFF.zip",
+      "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be"
+    },
+    {
+      "bytes": 872224,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899",
+      "match": true,
+      "name": "R4AR_freeze",
+      "relative": "research/R4AR/r4ar_frozen_implementation.zip",
+      "sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899"
+    },
+    {
+      "bytes": 57124258,
+      "exists": true,
+      "expected_bytes": 57124258,
+      "expected_sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+      "match": true,
+      "name": "R4A_handoff",
+      "relative": "PRIV12_R4A_PI_HANDOFF.zip",
+      "sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661"
+    },
+    {
+      "bytes": 395867915,
+      "exists": true,
+      "expected_bytes": 395867915,
+      "expected_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+      "match": true,
+      "name": "R3A_handoff",
+      "relative": "PRIV12_R3A_PI_HANDOFF.zip",
+      "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+    },
+    {
+      "bytes": 247943035,
+      "exists": true,
+      "expected_bytes": 247943035,
+      "expected_sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2",
+      "match": true,
+      "name": "R3A_canonical_replay",
+      "relative": "PRIV12_R3A_REPLAY_CANONICAL.zip",
+      "sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2"
+    },
+    {
+      "bytes": 110364384,
+      "exists": true,
+      "expected_bytes": 110364384,
+      "expected_sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3",
+      "match": true,
+      "name": "R3A_w2_slices",
+      "relative": "PRIV12_R3A_REPLAY_W2_SLICES.zip",
+      "sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "ccev_w2_extended_to_a_new_variant": false,
+  "files": {
+    "observed_ccev_inference_results.csv": "c095c64d1777a3b39c450525e8892ebb38e2a8ba993c7809d91487b8effbab45",
+    "observed_w2_projection.csv": "3ae42b5d1625f1c3da2a67309011468b49a9628fec234aefda69e5f638615642"
+  },
+  "hypothesis": "existing_unweighted_recurrence_aggregate",
+  "private_counterfactual_written": false,
+  "private_seed_validation_written": false,
+  "target_seed_list_used": false
+}

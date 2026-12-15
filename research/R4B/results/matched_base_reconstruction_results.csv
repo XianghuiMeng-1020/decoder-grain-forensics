@@ -1,0 +1,17 @@
+recording_id,byte_equal,max_abs,sum_square,sum_abs,unequal_samples,frame_hash_mismatches
+M02_A_R1,true,0,0,0,0,0
+M02_A_P1,true,0,0,0,0,0
+M02_B_R1,true,0,0,0,0,0
+M02_B_P1,true,0,0,0,0,0
+M03_A_R1,true,0,0,0,0,0
+M03_A_P1,true,0,0,0,0,0
+M03_B_R1,true,0,0,0,0,0
+M03_B_P1,true,0,0,0,0,0
+M05_A_R1,true,0,0,0,0,0
+M05_A_P1,true,0,0,0,0,0
+M05_B_R1,true,0,0,0,0,0
+M05_B_P1,true,0,0,0,0,0
+M07_A_R1,true,0,0,0,0,0
+M07_A_P1,true,0,0,0,0,0
+M07_B_R1,true,0,0,0,0,0
+M07_B_P1,true,0,0,0,0,0

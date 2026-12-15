@@ -1,0 +1,19 @@
+{
+  "evaluation_outcomes_observed_at_freeze": false,
+  "event": "r2b_preoutcome_freeze",
+  "file_count": 45,
+  "freeze_list_sha256": "755e3da55d12fcd6d0ebb1ed33d7add71ba2a3a15fa35b97d2cf4c182bb9dd3b",
+  "note": "D01 may be used for implementation checks. This event is written before D04, D07, and D08 fingerprint scores.",
+  "observed_outcome_files": [],
+  "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "protocol_sha256": "029a5091a54a51071a7204b31ace605bd5878c56743b232eff533f9c469d4e98",
+  "timestamp_utc": "2026-12-05T16:03:59.571005+00:00",
+  "versions": {
+    "matplotlib": "3.10.8",
+    "numpy": "2.3.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.13.4 (main, Jun  3 2025, 15:34:24) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "pywt": "1.8.0",
+    "scipy": "1.17.0"
+  }
+}

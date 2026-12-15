@@ -1,0 +1,217 @@
+{
+  "all_passed": true,
+  "failed_count": 0,
+  "passed_count": 35,
+  "tests": [
+    {
+      "detail": "rint half-to-even",
+      "id": "14_spatial_resample_synthetic",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "mode B ignores an unread probe base",
+      "id": "23_input_level_masking",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "partial row omits BB",
+      "id": "24_no_hidden_leakage",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "zero background stays undefined",
+      "id": "27_undefined_score",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "registered persistence labels",
+      "id": "boundary_labels",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "displayed geometry, not crop dimensions",
+      "id": "geometry_basis",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "decoder_frame",
+      "id": "range_conflict_follows_decoded_frame",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "True",
+      "id": "1_historical_integrity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "https://lesc.dinfo.unifi.it/FloreView/FloreView_Dataset.txt",
+      "id": "2_official_provenance",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "3_deterministic_selection",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "6",
+      "id": "4_reference_probe_independence",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "5_distinct_captures",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "['FV_D04', 'FV_D04', 'FV_D10', 'FV_D10', 'FV_D19', 'FV_D19', 'FV_D23', 'FV_D23', 'FV_D15', 'FV_D15', 'FV_D39', 'FV_D39']",
+      "id": "6_namespace",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "1152",
+      "id": "7_frame_identities",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "8_full_resolution_geometry",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "9_color_range",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "24",
+      "id": "10_encoder_configuration",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "24",
+      "id": "11_decoder_bitstream_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "12_e0_controls",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "13_matched_base_recorded",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "12",
+      "id": "14_spatial_transforms",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "24",
+      "id": "15_h264_configuration",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "24",
+      "id": "16_delivery_frames",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+      "id": "17_prnu_fidelity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "168",
+      "id": "18_fingerprint_manifest",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "121",
+      "id": "19_signed_pce_exclusion",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "0",
+      "id": "20_component_identities",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "288",
+      "id": "21_peak_background",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "144",
+      "id": "22_peak_reselection",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "{'full': 36, 'genuine': 6, 'same': 6, 'different': 24}",
+      "id": "25_denominators",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "{'same': 6, 'different': 24}",
+      "id": "26_same_model_denominators",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "5cf1210c2e912a52901ae5d4d23685b2f2ecd41e0601cee01b8eca60bc78711f",
+      "id": "28_freeze_integrity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "['fingerprint_scores.csv', 'correlation_component_results.csv', 'availability_results.csv', 'assessment_labels.csv', 'processing_boundary_results.csv', 'confirmation_hypothesis_results.json']",
+      "id": "30_scientific_outputs",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "(30, 60, 100)",
+      "id": "thresholds",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "{'passed': True, 'recording': 'FV_D04_R1', 'range_mode': 'limited', 'path': 'research/R5/fingerprints/FULL_CENTER__FV_D04_R1__B.npy'}",
+      "id": "29_representative_replay",
+      "kind": "integration",
+      "passed": true
+    }
+  ]
+}

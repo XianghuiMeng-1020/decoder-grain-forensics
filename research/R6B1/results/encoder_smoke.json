@@ -1,0 +1,25 @@
+{
+  "profiles": [
+    {
+      "film_grain_line": null,
+      "frames": 8,
+      "id": "E0-Q18"
+    },
+    {
+      "film_grain_line": "Svt[info]: SVT [config]: film grain synth / denoising / level / adaptive blocksize \t: 1 / 0 / 8 / True",
+      "frames": 8,
+      "id": "E1-Q18-D0"
+    },
+    {
+      "film_grain_line": null,
+      "frames": 8,
+      "id": "E0-Q10"
+    },
+    {
+      "film_grain_line": "Svt[info]: SVT [config]: film grain synth / denoising / level / adaptive blocksize \t: 1 / 0 / 8 / True",
+      "frames": 8,
+      "id": "E1-Q10-D0"
+    }
+  ],
+  "svt_version_line": "Svt[info]: SVT [version]:\tSVT-AV1 Encoder Lib v4.3.0"
+}

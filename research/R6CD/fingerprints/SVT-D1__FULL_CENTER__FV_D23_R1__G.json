@@ -1,0 +1,20 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D23",
+    "independent_extraction": true,
+    "model_id": "Google_Pixel3a",
+    "profile": "SVT-D1",
+    "recording_id": "FV_D23_R1",
+    "relative_path": "research/R6CD/fingerprints/SVT-D1__FULL_CENTER__FV_D23_R1__G.npy",
+    "representation": "G",
+    "reused_historical_fingerprint": false,
+    "role": "R1",
+    "sha256": "e8629d6b6d525bdbf6f1192c0749d0e3bc356cecd240b1fd756740cb61e3ac87",
+    "shape": "384x640",
+    "source_sha256": "bd0ecd9c2a378247111217531e50cb3ffa2118b87d1bd8af6f0800a0f36d90a0"
+  },
+  "source_sha256": "bd0ecd9c2a378247111217531e50cb3ffa2118b87d1bd8af6f0800a0f36d90a0"
+}

@@ -1,0 +1,9 @@
+{
+  "bytes": 66056587,
+  "crc_ok": true,
+  "desktop_handoff": "outputs/export/PRIV12_R6A_PI_HANDOFF.zip",
+  "handoff": "PRIV12_R6A_PI_HANDOFF.zip",
+  "members_excluding_checksum_file": 78,
+  "scientific_summary_inside_zip_has_no_handoff_hash": true,
+  "sha256": "e90aaa2448e350fae1a1df18b1048ff239088cff135fd232e5ddd596f483b01f"
+}

@@ -1,0 +1,25 @@
+{
+  "h0_bank_modified": false,
+  "rows": [
+    {
+      "empirical_baseline": "UNAVAILABLE",
+      "empirical_reason": "No full-frame empirical template is registered. Historical donors are not resized.",
+      "h0_primary_id": "U_1920x1080_full_center_primary_s1",
+      "h0_primary_sha256": "33234c63c3fe6de3bda42e727eb6119e921ba96a6fa51cfcf3f88ce23a1ecc06",
+      "h128_matches_historical_wrong_0128": true,
+      "h128_primary_id": "U_1920x1080_full_center_wrong_0128_s1",
+      "h128_primary_sha256": "c90977476ddaf032a9e225a46e9b91c0649cd2bc43d3b9af32cb1481d40586ff",
+      "support": "FULL_CENTER"
+    },
+    {
+      "empirical_baseline": "UNAVAILABLE",
+      "empirical_reason": "No full-frame empirical template is registered. Historical donors are not resized.",
+      "h0_primary_id": "U_1920x1080_full_common_origin_primary_s1",
+      "h0_primary_sha256": "3a993bcd2c617bb1856305a7ed688ef412d9b1ecb035ef6d37050d5667e063f9",
+      "h128_matches_historical_wrong_0128": true,
+      "h128_primary_id": "U_1920x1080_full_common_origin_wrong_0128_s1",
+      "h128_primary_sha256": "fe7e2b6ae4f41974085d94376cdb8cd8189e8474a87b9b342038eff1d9ca7238",
+      "support": "FULL_COMMON_ORIGIN"
+    }
+  ]
+}

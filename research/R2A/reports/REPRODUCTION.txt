@@ -1,0 +1,11 @@
+R2A reproduction
+
+1. Use the project virtualenv Python.
+2. Confirm manifests/r2a_frozen_protocol.yaml matches manifests/r2a_freeze_sha256.txt.
+3. Do not change wavelet, PCE, crop, encoder, threshold, or tie settings.
+4. Run:
+   PYTHONPATH=research/R2A/src python research/R2A/src/run_r2a.py
+5. Tests:
+   PYTHONPATH=research/R2A/src python -m pytest research/R2A/tests/test_r2a.py
+6. Archived bitstreams are the unchanged R1B files. Outdoor probes, if present, are the lexicographic native outdoor-still files named in the freeze.
+7. NumPy 2 compatibility is limited to prnu/functions.py inten_scale. The unmodified source is prnu/functions.py.upstream.

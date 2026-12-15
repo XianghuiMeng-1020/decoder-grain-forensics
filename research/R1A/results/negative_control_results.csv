@@ -1,0 +1,7 @@
+device,film_grain_present_frames,applied_equals_base,differing_luma_pixels,max_abs_luma_difference,historical_off_match,historical_on_match,historical_on_equals_off,clipping_status
+D01,0,True,0,0,True,True,True,unavailable
+D02,0,True,0,0,True,True,True,unavailable
+D04,0,True,0,0,True,True,True,unavailable
+D06,0,True,0,0,True,True,True,unavailable
+D07,0,True,0,0,True,True,True,unavailable
+D08,0,True,0,0,True,True,True,unavailable

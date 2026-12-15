@@ -1,0 +1,7 @@
+device,frames,sham_equals_i1,first_alternative_replay_equals_i3,base_stable_after_intervention,fresh_session_matches,nonseed_checked_during_synthesis
+D01,16,True,True,True,True,True
+D02,16,True,True,True,True,True
+D04,16,True,True,True,True,True
+D06,16,True,True,True,True,True
+D07,16,True,True,True,True,True
+D08,16,True,True,True,True,True

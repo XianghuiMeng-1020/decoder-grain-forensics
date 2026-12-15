@@ -1,0 +1,76 @@
+kind,detail,score,preserved
+native_impostor_threshold_crossing,D02 reference vs D06 still_evaluation,0.011260079359747937,true
+weak_native_genuine,D05 move_evaluation,0.007466285277946022,true
+e0_decoder_control,D02_still_calibration,0.0,true
+e0_decoder_control,D02_still_calibration,0.0,true
+matched_base,D02_still_calibration Q18,true,true
+matched_base,D02_still_calibration Q10,true,true
+e0_decoder_control,D02_still_evaluation,0.0,true
+e0_decoder_control,D02_still_evaluation,0.0,true
+matched_base,D02_still_evaluation Q18,true,true
+matched_base,D02_still_evaluation Q10,true,true
+e0_decoder_control,D02_move_evaluation,0.0,true
+e0_decoder_control,D02_move_evaluation,0.0,true
+matched_base,D02_move_evaluation Q18,true,true
+matched_base,D02_move_evaluation Q10,true,true
+e0_decoder_control,D06_still_calibration,0.0,true
+e0_decoder_control,D06_still_calibration,0.0,true
+matched_base,D06_still_calibration Q18,true,true
+matched_base,D06_still_calibration Q10,true,true
+e0_decoder_control,D06_still_evaluation,0.0,true
+e0_decoder_control,D06_still_evaluation,0.0,true
+matched_base,D06_still_evaluation Q18,true,true
+matched_base,D06_still_evaluation Q10,true,true
+e0_decoder_control,D06_move_evaluation,0.0,true
+e0_decoder_control,D06_move_evaluation,0.0,true
+matched_base,D06_move_evaluation Q18,true,true
+matched_base,D06_move_evaluation Q10,true,true
+e0_decoder_control,D05_still_calibration,0.0,true
+e0_decoder_control,D05_still_calibration,0.0,true
+matched_base,D05_still_calibration Q18,true,true
+matched_base,D05_still_calibration Q10,true,true
+e0_decoder_control,D05_still_evaluation,0.0,true
+e0_decoder_control,D05_still_evaluation,0.0,true
+matched_base,D05_still_evaluation Q18,true,true
+matched_base,D05_still_evaluation Q10,true,true
+e0_decoder_control,D05_move_evaluation,0.0,true
+e0_decoder_control,D05_move_evaluation,0.0,true
+matched_base,D05_move_evaluation Q18,true,true
+matched_base,D05_move_evaluation Q10,true,true
+e0_decoder_control,D14_still_calibration,0.0,true
+e0_decoder_control,D14_still_calibration,0.0,true
+matched_base,D14_still_calibration Q18,true,true
+matched_base,D14_still_calibration Q10,true,true
+e0_decoder_control,D14_still_evaluation,0.0,true
+e0_decoder_control,D14_still_evaluation,0.0,true
+matched_base,D14_still_evaluation Q18,true,true
+matched_base,D14_still_evaluation Q10,true,true
+e0_decoder_control,D14_move_evaluation,0.0,true
+e0_decoder_control,D14_move_evaluation,0.0,true
+matched_base,D14_move_evaluation Q18,true,true
+matched_base,D14_move_evaluation Q10,true,true
+e0_decoder_control,D15_still_calibration,0.0,true
+e0_decoder_control,D15_still_calibration,0.0,true
+matched_base,D15_still_calibration Q18,true,true
+matched_base,D15_still_calibration Q10,true,true
+e0_decoder_control,D15_still_evaluation,0.0,true
+e0_decoder_control,D15_still_evaluation,0.0,true
+matched_base,D15_still_evaluation Q18,true,true
+matched_base,D15_still_evaluation Q10,true,true
+e0_decoder_control,D15_move_evaluation,0.0,true
+e0_decoder_control,D15_move_evaluation,0.0,true
+matched_base,D15_move_evaluation Q18,true,true
+matched_base,D15_move_evaluation Q10,true,true
+e0_decoder_control,D20_still_calibration,0.0,true
+e0_decoder_control,D20_still_calibration,0.0,true
+matched_base,D20_still_calibration Q18,true,true
+matched_base,D20_still_calibration Q10,true,true
+e0_decoder_control,D20_still_evaluation,0.0,true
+e0_decoder_control,D20_still_evaluation,0.0,true
+matched_base,D20_still_evaluation Q18,true,true
+matched_base,D20_still_evaluation Q10,true,true
+e0_decoder_control,D20_move_evaluation,0.0,true
+e0_decoder_control,D20_move_evaluation,0.0,true
+matched_base,D20_move_evaluation Q18,true,true
+matched_base,D20_move_evaluation Q10,true,true
+ccev,CCEV and its 0.05 rule were not modified. R6A2 negative findings remain authoritative.,,true

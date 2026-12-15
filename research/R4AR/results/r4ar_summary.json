@@ -1,0 +1,236 @@
+{
+  "anchors": {
+    "anchor_GG_minus_BG": 21138.319180832208,
+    "anchor_GG_minus_GB": 21137.3193561116,
+    "anchor_stored": {
+      "S_BB": -0.09068313132427341,
+      "S_BG": -0.8484943632585155,
+      "S_GB": 0.15133035735054712,
+      "S_GG": 21137.47068646895,
+      "x": 0,
+      "y": 0
+    },
+    "evaluation_cells": 60,
+    "pi_medians": {
+      "GG_minus_BB": 793.8154922062624,
+      "GG_minus_BG": 795.21993660254,
+      "GG_minus_GB": 793.9990716666983,
+      "previous_BG_minus_BB": -0.047038115033082153,
+      "previous_GB_minus_BB": -0.19462834920905392
+    },
+    "recomputed_median_GG_minus_BG": 795.2199366025397,
+    "recomputed_median_GG_minus_GB": 793.9990716666982,
+    "stored_median_GG_minus_BB": 793.8154922062624,
+    "stored_median_GG_minus_BG": 795.2199366025397,
+    "stored_median_GG_minus_GB": 793.9990716666982,
+    "stored_previous_mask_BG_minus_BB": -0.047038115033082056,
+    "stored_previous_mask_GB_minus_BB": -0.19462834920905442
+  },
+  "comparisons": 900,
+  "correctness_failed": [],
+  "environment": {
+    "independent_pi_execution": false,
+    "levels": 4,
+    "local_replay_executed": true,
+    "numpy": "2.3.5",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+    "python": "3.13.4 (main, Jun  3 2025, 15:34:24) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "pywavelets": "1.8.0",
+    "pywavelets_linux_wheels": {
+      "distribution": "PyWavelets",
+      "executed_in_the_local_scientific_environment": false,
+      "license": "MIT",
+      "project_url": "https://pypi.org/project/PyWavelets/1.8.0/",
+      "provenance": "Official PyPI bdist_wheel files. Digests were compared with the PyPI JSON digests and with a local SHA-256 of the downloaded bytes.",
+      "substitutes_the_local_wavelet_implementation": false,
+      "version": "1.8.0",
+      "wheels": [
+        {
+          "bytes": 4454604,
+          "filename": "pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "installed_or_executed_locally": false,
+          "platform": "manylinux_2_17_x86_64",
+          "python": "cp313",
+          "relative_path": "research/R4AR/wheels/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+          "sha256": "aa0607a9c085b8285bc0d04e33d461a6c80f8c325389221ffb1a45141861138e",
+          "url": "https://files.pythonhosted.org/packages/bf/1a/bfca9eab23bd7b27843b0ce95c47796033a7b2c93048315f5fc5d6ac6428/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl"
+        },
+        {
+          "bytes": 4412669,
+          "filename": "pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "installed_or_executed_locally": false,
+          "platform": "manylinux_2_17_aarch64",
+          "python": "cp313",
+          "relative_path": "research/R4AR/wheels/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+          "sha256": "426ff3799446cb4da1db04c2084e6e58edfe24225596805665fd39c14f53dece",
+          "url": "https://files.pythonhosted.org/packages/da/55/87b4ad6128b2e85985908e958e856e0b680cdcc03cc490e2cc995164b13a/pywavelets-1.8.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl"
+        }
+      ]
+    },
+    "scipy": "1.17.0",
+    "sigma": 5.0,
+    "wavelet": "db4"
+  },
+  "evaluation_primary_fixed_h0_threshold_100": {
+    "A": {
+      "JOINT_DECODER_DEPENDENT_CROSSING": 50,
+      "NO_REGISTERED_CROSSING": 10
+    },
+    "B": {
+      "PARTIAL_DECODER_DEPENDENT_CROSSING": 50,
+      "PARTIAL_NO_REGISTERED_CROSSING": 10
+    },
+    "C": {
+      "PARTIAL_DECODER_DEPENDENT_CROSSING": 50,
+      "PARTIAL_NO_REGISTERED_CROSSING": 10
+    },
+    "D": {
+      "INSUFFICIENT_COUNTERFACTUAL_EVIDENCE": 60
+    }
+  },
+  "freeze": {
+    "bytes": 872224,
+    "outcomes_observed_at_freeze": false,
+    "sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899"
+  },
+  "historical_identity_failures": [],
+  "historical_r4a_outcomes_already_observed": true,
+  "interpretation": {
+    "A_exact_decomposition_numerically_valid": true,
+    "B_single_sided_reveals_observed_score_dependence": {
+      "evaluation_different_device_threshold_100_mode_B": {
+        "PARTIAL_DECODER_DEPENDENT_CROSSING": 50,
+        "PARTIAL_NO_REGISTERED_CROSSING": 10
+      },
+      "evaluation_different_device_threshold_100_mode_C": {
+        "PARTIAL_DECODER_DEPENDENT_CROSSING": 50,
+        "PARTIAL_NO_REGISTERED_CROSSING": 10
+      }
+    },
+    "C_full_information_adds_component_attribution": "Mode A retains the four correlation components. Modes B and C report only the observable one-sided intervention and do not identify the joint component.",
+    "D_full_cfea_beyond_reporting_bb": "Reporting BB shows the grain-off score. Full CFEA additionally separates the joint term and the peak versus background contributions. A one-sided intervention can remove a crossing without providing that separation.",
+    "E_improved_forensic_decision_supported": false,
+    "mode_A_labels_at_100": {
+      "JOINT_DECODER_DEPENDENT_CROSSING": 50,
+      "NO_REGISTERED_CROSSING": 10
+    },
+    "replay_reproduced_historical_arrays": true
+  },
+  "label_mismatches": 0,
+  "limitations": [
+    "Diagnostic thresholds are not calibrated forensic operating points.",
+    "A single-sided removal does not identify the joint decoder component.",
+    "BB evidence does not prove a common acquisition device.",
+    "The inspected R3A cohort is not an untouched confirmation of CFEA.",
+    "Four-component correlation algebra is not claimed as a new theorem.",
+    "CFEA is not established here as a better source classifier.",
+    "Pairwise cells are nested in a small number of devices and recordings.",
+    "The previous R4A masking results remain a different information scenario."
+  ],
+  "not_independent_confirmation": true,
+  "not_the_original_prospective_r4a_protocol": true,
+  "original_outputs_overwritten": false,
+  "packages": {
+    "canonical": {
+      "bytes": 247943035,
+      "members": 9,
+      "path": "PRIV12_R3A_REPLAY_CANONICAL.zip",
+      "sha256": "662e63a3b7cb50049cee96e4c6329a1063e6ccc8d7787f88ef5b37fbeb86f3b2",
+      "verified": true
+    },
+    "complete_w2": [
+      {
+        "bytes": 283331738,
+        "members": 5,
+        "path": "PRIV12_R3A_REPLAY_W2_M03_A_R1.zip",
+        "sha256": "1eb52d0486573122278f1d2cb83fc27ff7902b0f7318b656b24271569fee5743",
+        "verified": true
+      },
+      {
+        "bytes": 283331738,
+        "members": 5,
+        "path": "PRIV12_R3A_REPLAY_W2_M03_A_R2.zip",
+        "sha256": "f34c0fd004b33b78d40e0cd112c0c98e1d654cca61a2a32f4dfc1f8b45b74643",
+        "verified": true
+      },
+      {
+        "bytes": 283331738,
+        "members": 5,
+        "path": "PRIV12_R3A_REPLAY_W2_M03_B_P1.zip",
+        "sha256": "dfe3445251edbd5001d953afff6be95f8f635a5121cc15b6a906541d7efecf17",
+        "verified": true
+      }
+    ],
+    "desktop": [
+      "outputs/export/PRIV12_R4AR_PI_HANDOFF.zip",
+      "outputs/export/PRIV12_R3A_REPLAY_CANONICAL.zip",
+      "outputs/export/PRIV12_R3A_REPLAY_W2_SLICES.zip",
+      "outputs/export/PRIV12_R3A_REPLAY_W2_M03_A_R1.zip",
+      "outputs/export/PRIV12_R3A_REPLAY_W2_M03_A_R2.zip",
+      "outputs/export/PRIV12_R3A_REPLAY_W2_M03_B_P1.zip"
+    ],
+    "desktop_handoff": "outputs/export/PRIV12_R4AR_PI_HANDOFF.zip",
+    "handoff": {
+      "bytes": 34613751,
+      "members": 51,
+      "path": "PRIV12_R4AR_PI_HANDOFF.zip",
+      "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+      "verified": true
+    },
+    "handoff_digest_recorded_outside_archive": true,
+    "slices": {
+      "bytes": 110364384,
+      "members": 114,
+      "path": "PRIV12_R3A_REPLAY_W2_SLICES.zip",
+      "sha256": "8271ac94933aaf67dd0ec797c1d35838b526dba46cd9fc5381b102bc8a35b0a3",
+      "verified": true
+    }
+  },
+  "partial_vs_stored_failures": 0,
+  "pywavelets_linux_wheels_executed": false,
+  "replay_arrays_equal": true,
+  "replay_scores": [
+    {
+      "original_fixed_pce": 0.25355205822437205,
+      "probe": "M03_B_P1_N_probe96",
+      "reference": "M03_A_N_ref192",
+      "regenerated_fixed_pce": 0.25355205822437205,
+      "representation": "N",
+      "score_difference": 0.0
+    },
+    {
+      "original_fixed_pce": -0.09068313132427341,
+      "probe": "M03_B_P1_B_probe96",
+      "reference": "M03_A_B_ref192",
+      "regenerated_fixed_pce": -0.09068313132427341,
+      "representation": "B",
+      "score_difference": 0.0
+    },
+    {
+      "original_fixed_pce": 21137.47068646895,
+      "probe": "M03_B_P1_G_probe96",
+      "reference": "M03_A_G_ref192",
+      "regenerated_fixed_pce": 21137.47068646895,
+      "representation": "G",
+      "score_difference": 0.0
+    }
+  ],
+  "stage": "R4AR",
+  "status": "R4AR_COMPLETE_PENDING_PI_AUDIT",
+  "status_reporting_correction": {
+    "authority": "research/R4AR/results/original_r4a_immutability.csv",
+    "correctness_failed": 0,
+    "correctness_passed": 35,
+    "delivered_status": "R4AR_COMPLETE_PENDING_PI_AUDIT",
+    "frozen_implementation_sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899",
+    "frozen_source_edited": false,
+    "immutability_rows": 145,
+    "immutability_unchanged_true": 145,
+    "original_r4a_files_rewritten": false,
+    "pipeline_emitted_status": "R4AR_PARTIAL_PENDING_PI_DECISION",
+    "reason": "pipeline.py compared the in-memory boolean unchanged with the string 'true'. Boolean True is not equal to that string, so the status became partial and original_outputs_overwritten became true.",
+    "science_rerun": false
+  },
+  "surface_identity_failures": 0
+}

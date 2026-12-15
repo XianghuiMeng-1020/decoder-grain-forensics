@@ -1,0 +1,7 @@
+device,role,available,compatible,sha256,url
+D01,outdoor_probe,True,True,9ed4bec41456d4918a122f95c584d2fe8ab32a95756ecd66aa9150799f093784,https://lesc.dinfo.unifi.it/VISION/dataset/D01_Samsung_GalaxyS3Mini/videos/outdoor/D01_V_outdoor_still_0001.mp4
+D02,outdoor_probe,False,False,,https://lesc.dinfo.unifi.it/VISION/dataset/D02_Apple_iPhone4s/videos/outdoor/D02_V_outdoor_still_0001.mov
+D04,outdoor_probe,True,True,31a47d4443dd287f7b11135ec0b4bf5fbef8fbfd6ab31022ca0e83a43a9e0e94,https://lesc.dinfo.unifi.it/VISION/dataset/D04_LG_D290/videos/outdoor/D04_V_outdoor_still_0001.mp4
+D06,outdoor_probe,False,False,,https://lesc.dinfo.unifi.it/VISION/dataset/D06_Apple_iPhone6/videos/outdoor/D06_V_outdoor_still_0001.mov
+D07,outdoor_probe,True,True,7fcc6c3e11de4b9bbb6bf10b5de1fe40a3cca1d79ed8709503c8e04f5def1ea7,https://lesc.dinfo.unifi.it/VISION/dataset/D07_Lenovo_P70A/videos/outdoor/D07_V_outdoor_still_0001.3gp
+D08,outdoor_probe,True,True,d3cbdc49411ebfe9adf15e65ab25404fbfaa2e8d7e8bb236f816260eb6c721f3,https://lesc.dinfo.unifi.it/VISION/dataset/D08_Samsung_GalaxyTab3/videos/outdoor/D08_V_outdoor_still_0001.mp4

@@ -1,0 +1,145 @@
+{
+  "failed": [],
+  "tests": [
+    {
+      "detail": "hash order and geometry rule match the registration",
+      "name": "05_deterministic_hash_selection",
+      "passed": true
+    },
+    {
+      "detail": "M02 is development; M03, M05, and M07 are evaluation",
+      "name": "06_development_evaluation_disjoint",
+      "passed": true
+    },
+    {
+      "detail": "center crop origin 640,348",
+      "name": "07_canonical_crop_geometry",
+      "passed": true
+    },
+    {
+      "detail": "full range stays unscaled; container yuvj/tv conflict follows the decoded full-range tag",
+      "name": "09_color_range_conversion",
+      "passed": true
+    },
+    {
+      "detail": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+      "name": "10_upstream_prnu_fidelity",
+      "passed": true
+    },
+    {
+      "detail": "score_pair left both inputs unchanged",
+      "name": "11_fingerprint_immutability",
+      "passed": true
+    },
+    {
+      "detail": "known roll recovered",
+      "name": "12_known_shift_recovery",
+      "passed": true
+    },
+    {
+      "detail": "121",
+      "name": "13_circular_exclusion_cardinality",
+      "passed": true
+    },
+    {
+      "detail": "1634.575168130341",
+      "name": "14_signed_pce",
+      "passed": true
+    },
+    {
+      "detail": "zero-variance NCC is undefined",
+      "name": "15_undefined_score",
+      "passed": true
+    },
+    {
+      "detail": "E0 and E1 commands differ by the registered grain settings",
+      "name": "16_encoder_parameter_integrity",
+      "passed": true
+    },
+    {
+      "detail": "reconstruction error is not the E0 pass rule",
+      "name": "18_e0_negative_control_semantics",
+      "passed": true
+    },
+    {
+      "detail": "combined running sum differs from the average of normalized fingerprints",
+      "name": "20_multi_recording_enrollment",
+      "passed": true
+    },
+    {
+      "detail": "128/16/112 and 72/12/60",
+      "name": "22_genuine_impostor_accounting",
+      "passed": true
+    },
+    {
+      "detail": "12 same-model different-device evaluation cells",
+      "name": "23_same_model_impostor_accounting",
+      "passed": true
+    },
+    {
+      "detail": "score contrasts match GG-GB-BG+BB",
+      "name": "24_decoder_factorial",
+      "passed": true
+    },
+    {
+      "detail": "unique rank, PCE 100, and ratio 2",
+      "name": "25_qualification_and_rank",
+      "passed": true
+    },
+    {
+      "detail": "exact equality is a tie and does not qualify",
+      "name": "26_tie_handling",
+      "passed": true
+    },
+    {
+      "detail": "historical archives match the registered hashes",
+      "name": "01_historical_archive_integrity",
+      "passed": true
+    },
+    {
+      "detail": "eval-A is device A and eval-B is device B",
+      "name": "02_official_device_labels",
+      "passed": true
+    },
+    {
+      "detail": "32 distinct recordings",
+      "name": "03_distinct_reference_probe_identities",
+      "passed": true
+    },
+    {
+      "detail": "duplicate byte groups retained in the inventory: 0",
+      "name": "04_duplicate_source_detection",
+      "passed": true
+    },
+    {
+      "detail": "96 frames begin at native index 16",
+      "name": "08_frame_count_and_alignment",
+      "passed": true
+    },
+    {
+      "detail": "64 same-bitstream pairs; 32/32 E0 controls passed",
+      "name": "17_same_bitstream_decoder_intervention",
+      "passed": true
+    },
+    {
+      "detail": "32/32 packed reconstructions are byte-identical",
+      "name": "19_matched_base_reconstruction",
+      "passed": true
+    },
+    {
+      "detail": "each device has four distinct files and separate probes",
+      "name": "21_probe_independence",
+      "passed": true
+    },
+    {
+      "detail": "f53b900751ca099a8f6cc7bb7d5a9fca699cc31da2a04d2d538d646500c1ba31",
+      "name": "27_prospective_freeze_integrity",
+      "passed": true
+    },
+    {
+      "detail": "representative replay score matches the recorded NN cell",
+      "name": "28_deterministic_representative_replay",
+      "passed": true
+    }
+  ]
+}

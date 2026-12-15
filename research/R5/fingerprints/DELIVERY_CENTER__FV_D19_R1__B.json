@@ -1,0 +1,19 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "confirmation",
+    "condition": "DELIVERY_CENTER",
+    "device_key": "FV_D19",
+    "independent_extraction": true,
+    "model_id": "Google_Pixel3a",
+    "range_mode": "limited",
+    "recording_id": "FV_D19_R1",
+    "relative_path": "research/R5/fingerprints/DELIVERY_CENTER__FV_D19_R1__B.npy",
+    "representation": "B",
+    "role": "R1",
+    "sha256": "40b111a00d97c3ce29fcff838428f64a48f46562b0ef3564b6d1a1f75c87141f",
+    "shape": "384x640",
+    "source_sha256": "596c917cbe077c3a5c0da131ce6c4a4a21bafa53eea405070ed57d64856d7ef2"
+  },
+  "source_sha256": "596c917cbe077c3a5c0da131ce6c4a4a21bafa53eea405070ed57d64856d7ef2"
+}

@@ -1,0 +1,265 @@
+{
+  "B0": {
+    "base_persistent_count": 0,
+    "false_support_base_persistent": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "false_support_mixed": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "insufficient_base_persistent": true,
+    "insufficient_mixed": true,
+    "mixed_count": 0,
+    "positive_count": 283,
+    "positive_coverage": {
+      "denominator": 283,
+      "fraction": 1.0,
+      "hits": 283
+    }
+  },
+  "B1_empirical": {
+    "base_persistent_count": 0,
+    "false_support_base_persistent": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "false_support_mixed": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "insufficient_base_persistent": true,
+    "insufficient_mixed": true,
+    "mixed_count": 0,
+    "positive_count": 283,
+    "positive_coverage": {
+      "denominator": 283,
+      "fraction": 0.5653710247349824,
+      "hits": 160
+    }
+  },
+  "B2_wrong_128": {
+    "base_persistent_count": 0,
+    "false_support_base_persistent": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "false_support_mixed": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "insufficient_base_persistent": true,
+    "insufficient_mixed": true,
+    "mixed_count": 0,
+    "positive_count": 283,
+    "positive_coverage": {
+      "denominator": 283,
+      "fraction": 0.5406360424028268,
+      "hits": 153
+    }
+  },
+  "B3_phase_61201": {
+    "base_persistent_count": 0,
+    "false_support_base_persistent": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "false_support_mixed": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "insufficient_base_persistent": true,
+    "insufficient_mixed": true,
+    "mixed_count": 0,
+    "positive_count": 283,
+    "positive_coverage": {
+      "denominator": 283,
+      "fraction": 0.5406360424028268,
+      "hits": 153
+    }
+  },
+  "CCEV": {
+    "base_persistent_count": 0,
+    "false_support_base_persistent": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "false_support_mixed": {
+      "denominator": 0,
+      "fraction": null,
+      "hits": 0
+    },
+    "insufficient_base_persistent": true,
+    "insufficient_mixed": true,
+    "mixed_count": 0,
+    "positive_count": 283,
+    "positive_coverage": {
+      "denominator": 283,
+      "fraction": 0.9752650176678446,
+      "hits": 276
+    }
+  },
+  "categories": {
+    "alias_e0_not_counted_as_independent": 492,
+    "fixed_labels": {
+      "JOINT_DECODER_DEPENDENT_CROSSING": 283,
+      "NO_REGISTERED_CROSSING": 309
+    },
+    "high_score_grain_disabled_fixed": 0,
+    "high_score_independent_e0_fixed": 0,
+    "high_score_native_fixed": 13,
+    "insufficient_note": "A category with fewer than five independent cases is reported as a limitation and is not enlarged by duplication.",
+    "peak_labels": {
+      "BASE_PERSISTENT_CROSSING": 6,
+      "DECODER_DEPENDENT_CROSSING": 1,
+      "JOINT_DECODER_DEPENDENT_CROSSING": 285,
+      "NO_REGISTERED_CROSSING": 300
+    }
+  },
+  "coordinate": "fixed_H0",
+  "datasets": {
+    "R3A": 128,
+    "R4B": 320,
+    "R5": 144
+  },
+  "delivery_witness": {
+    "catalog": [
+      {
+        "E0_fixed": null,
+        "E0_peak": null,
+        "NN_fixed": null,
+        "NN_peak": null,
+        "S_BB": -0.004384085056202592,
+        "S_BG": 0.2162680255264283,
+        "S_GB": -0.1637703615339266,
+        "S_GG": 0.04130060345019656,
+        "cohort": "C",
+        "condition": "DELIVERY_CENTER",
+        "dataset": "R5",
+        "e0_alias_probe": false,
+        "e0_alias_reference": false,
+        "e0_independent_recording": true,
+        "genuine": "false",
+        "matrix_scope": "confirmation_cohort",
+        "probe_bank_id": "FV_D39_P1|DELIVERY_CENTER",
+        "recomputed_label": "NO_REGISTERED_CROSSING",
+        "reference_bank_id": "FV_D10_R1|DELIVERY_CENTER",
+        "relation": "different_model_impostor",
+        "same_model": "false",
+        "stored_label": "NO_REGISTERED_CROSSING",
+        "support_probe": "TEMPLATE_SUPPORT_NOT_ESTABLISHED",
+        "support_reference": "TEMPLATE_SUPPORT_NOT_ESTABLISHED",
+        "support_threshold": 0.05
+      }
+    ],
+    "fixed": [
+      {
+        "cohort": "C",
+        "condition": "DELIVERY_CENTER",
+        "coordinate": "fixed_H0",
+        "dataset": "R5",
+        "flag_B0": false,
+        "flag_B1_empirical": false,
+        "flag_B2_wrong_128": false,
+        "flag_B3_phase_61201": false,
+        "flag_CCEV": false,
+        "genuine": "false",
+        "joint": 2.3709511302113375,
+        "label": "NO_REGISTERED_CROSSING",
+        "matrix_scope": "confirmation_cohort",
+        "pce": 0.04130060345019656,
+        "probe_bank_id": "FV_D39_P1|DELIVERY_CENTER",
+        "reference_bank_id": "FV_D10_R1|DELIVERY_CENTER",
+        "relation": "different_model_impostor",
+        "same_model": "false"
+      }
+    ],
+    "peak": [
+      {
+        "baseline_peak_status": "NOT_IN_HISTORICAL_MATRIX",
+        "cohort": "C",
+        "condition": "DELIVERY_CENTER",
+        "coordinate": "observed_peak",
+        "dataset": "R5",
+        "flag_B0": true,
+        "flag_B1_empirical": "",
+        "flag_B2_wrong_128": "",
+        "flag_B3_phase_61201": "",
+        "flag_CCEV": false,
+        "genuine": "false",
+        "joint": -0.006884657951966251,
+        "label": "BASE_PERSISTENT_CROSSING",
+        "matrix_scope": "confirmation_cohort",
+        "pce": 101.22302508958246,
+        "peak_x": 280.0,
+        "peak_y": 73.0,
+        "probe_bank_id": "FV_D39_P1|DELIVERY_CENTER",
+        "reference_bank_id": "FV_D10_R1|DELIVERY_CENTER",
+        "relation": "different_model_impostor",
+        "same_model": "false",
+        "stored_pce_peak": 101.22302508958246
+      }
+    ]
+  },
+  "e0_alias_groups": 492,
+  "e0_independent_groups": 100,
+  "groups": 592,
+  "peak": {
+    "B0": {
+      "base_persistent_count": 6,
+      "false_support_base_persistent": {
+        "denominator": 6,
+        "fraction": 1.0,
+        "hits": 6
+      },
+      "false_support_mixed": {
+        "denominator": 1,
+        "fraction": 1.0,
+        "hits": 1
+      },
+      "insufficient_base_persistent": false,
+      "insufficient_mixed": true,
+      "mixed_count": 1,
+      "positive_count": 285,
+      "positive_coverage": {
+        "denominator": 285,
+        "fraction": 1.0,
+        "hits": 285
+      }
+    },
+    "CCEV": {
+      "base_persistent_count": 6,
+      "false_support_base_persistent": {
+        "denominator": 6,
+        "fraction": 0.3333333333333333,
+        "hits": 2
+      },
+      "false_support_mixed": {
+        "denominator": 1,
+        "fraction": 0.0,
+        "hits": 0
+      },
+      "insufficient_base_persistent": false,
+      "insufficient_mixed": true,
+      "mixed_count": 1,
+      "positive_count": 285,
+      "positive_coverage": {
+        "denominator": 285,
+        "fraction": 0.9754385964912281,
+        "hits": 278
+      }
+    },
+    "coordinate": "observed_peak"
+  },
+  "stored_flag_mismatches": 0
+}

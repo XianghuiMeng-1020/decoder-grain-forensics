@@ -1,0 +1,61 @@
+{
+  "stage": "OBSERVED",
+  "files": [
+    {
+      "path": "research/R8A/results/observed_rows.csv",
+      "sha256": "9ae2e7763cfde3189b93127625ead4bfb44f9ff05f16a0c02e7c41a18f2faed9",
+      "bytes": 76804084
+    },
+    {
+      "path": "research/R8A/results/primary_tsa_observed.csv",
+      "sha256": "7a479535b0f3d610d8d49a7eacad65463e8aec31c299bbd5bd0c2aa17f764e1e",
+      "bytes": 2398327
+    },
+    {
+      "path": "research/R8A/results/wrong_schedule_tsa.csv",
+      "sha256": "7314bd551b315fa79fc15cc69ae5ae50fc00153891fa4221b797023ef33a78db",
+      "bytes": 36521953
+    },
+    {
+      "path": "research/R8A/results/phase_control_tsa.csv",
+      "sha256": "c278e03bfbacb64ae8492d96b0491b44d8c57920efc86114e83289b1b20c4fcd",
+      "bytes": 36919803
+    },
+    {
+      "path": "research/R8A/results/empirical_availability.csv",
+      "sha256": "c4f150cf6e42a6e5f855138529a569e0995d89c07f04732094d9e3bb4af843d9",
+      "bytes": 965975
+    },
+    {
+      "path": "research/R8A/results/decomposition_checks.csv",
+      "sha256": "685ecf5d73635c7b990b803670b15405a900b9305841f52c7158906c6a8a6a06",
+      "bytes": 5066978
+    },
+    {
+      "path": "research/R8A/results/observed_interface_audit.json",
+      "sha256": "c2ad5568cd6f04b72ff4897cc3da63e241256c4a7d80603e678ffe228c4893c9",
+      "bytes": 603
+    },
+    {
+      "path": "research/R8A/results/pair_manifest.csv",
+      "sha256": "719dfcf13ff02a3c0e69eea058414df345143cb14496ef213ca3a05dcd1cda36",
+      "bytes": 276982
+    }
+  ],
+  "permitted_inputs": [
+    "grain-on fingerprint arrays",
+    "registered geometry",
+    "frozen primary templates",
+    "frozen wrong-schedule templates",
+    "frozen phase templates",
+    "empirical template only where donor rules allow"
+  ],
+  "excluded_inputs": [
+    "base fingerprints",
+    "native fingerprints during the diagnostic",
+    "counterfactual labels",
+    "true fingerprint differences",
+    "seed lists",
+    "camera identity as a predictor"
+  ]
+}

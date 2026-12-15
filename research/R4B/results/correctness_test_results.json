@@ -1,0 +1,199 @@
+{
+  "all_passed": true,
+  "failed_count": 0,
+  "passed_count": 32,
+  "tests": [
+    {
+      "detail": "True and the string true are unchanged",
+      "id": "3_boolean_status",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "rint half-to-even 2x2 mean",
+      "id": "17_deterministic_resampling",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "mode B rejects and ignores an unread probe base",
+      "id": "25_input_level_masking",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "public partial row omits BB",
+      "id": "26_no_hidden_leakage",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "zero background stays undefined",
+      "id": "28_undefined_score",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "pre-registered delivery labels",
+      "id": "persistence_rule",
+      "kind": "synthetic",
+      "passed": true
+    },
+    {
+      "detail": "True",
+      "id": "1_historical_archive_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "['package.correction_freeze_sha256', 'package.crossing_surfaces_unchanged.bytes', 'package.crossing_surfaces_unchanged.path', 'package.crossing_surfaces_unchanged.sha256', 'package.desktop', 'package.handoff.bytes', 'package.handoff.members', 'package.handoff.path', 'package.handoff.sha256', 'package.handoff.verified', 'package.original_freeze_sha256', 'package.previous_handoff_sha256', 'package.replay_unchanged.bytes', 'package.replay_unchanged.path', 'package.replay_unchanged.sha256']",
+      "id": "2_administrative_provenance",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "16",
+      "id": "4_native_source_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "['M02_A', 'M02_B', 'M03_A', 'M03_B', 'M05_A', 'M05_B', 'M07_A', 'M07_B']",
+      "id": "5_enrollment_probe_independence",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "1536",
+      "id": "6_frame_identities",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "displayed sizes",
+      "id": "7_full_resolution_geometry",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "16",
+      "id": "8_historical_crop_byte_equivalence",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "range modes",
+      "id": "9_color_range",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "resized false",
+      "id": "10_no_resize_before_encode",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "32",
+      "id": "11_encoder_profile",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "32",
+      "id": "12_decoder_output_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "16",
+      "id": "13_e0_negative_controls",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "16",
+      "id": "14_matched_base_recorded",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "{'min': -0.3333333432674408, 'max': 0.3229166567325592}",
+      "id": "15_signed_decoder_difference",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "16",
+      "id": "16_crop_coordinates",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "32",
+      "id": "18_h264_valid",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "shared settings",
+      "id": "19_matched_delivery_configuration",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "32",
+      "id": "20_delivery_frame_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+      "id": "21_prnu_fidelity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "0",
+      "id": "22_cfea_surface_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "640",
+      "id": "23_peak_background_identity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "320",
+      "id": "24_peak_reselection",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "{'full': 64, 'eval': 36}",
+      "id": "27_denominators",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "4917b082fce0b91f0f44f5520d4d5e33045596044e385273310d32edf70cc050",
+      "id": "29_freeze_integrity",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "M02_A_R1 FULL_CENTER B",
+      "id": "30_representative_replay",
+      "kind": "integration",
+      "passed": true
+    },
+    {
+      "detail": "(30, 60, 100)",
+      "id": "thresholds_registered",
+      "kind": "integration",
+      "passed": true
+    }
+  ]
+}

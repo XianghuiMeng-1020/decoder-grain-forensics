@@ -1,0 +1,168 @@
+{
+  "executed": 27,
+  "passed": 27,
+  "tests": [
+    {
+      "detail": "historical archives and the R6A freeze match the registered hashes",
+      "executed": true,
+      "name": "historical_archive_identities",
+      "passed": true
+    },
+    {
+      "detail": "rehashed 552 fingerprint files",
+      "executed": true,
+      "name": "input_fingerprint_hashes",
+      "passed": true
+    },
+    {
+      "detail": "32 R6A templates were copied byte-for-byte",
+      "executed": true,
+      "name": "original_r6a_template_identity",
+      "passed": true
+    },
+    {
+      "detail": "representative fixtures are not target fingerprints",
+      "executed": true,
+      "name": "synthetic_fixture_independence",
+      "passed": true
+    },
+    {
+      "detail": "raw synthetic frames use codec height and width",
+      "executed": true,
+      "name": "full_resolution_template_dimensions",
+      "passed": true
+    },
+    {
+      "detail": "center and origin supports use the registered coordinates",
+      "executed": true,
+      "name": "post_synthesis_coordinate_support",
+      "passed": true
+    },
+    {
+      "detail": "2x2 averaging is applied separately to rendered and base frames",
+      "executed": true,
+      "name": "spatial_resampling",
+      "passed": true
+    },
+    {
+      "detail": "reference banks use two sessions and single recordings use one",
+      "executed": true,
+      "name": "session_organization",
+      "passed": true
+    },
+    {
+      "detail": "sixteen 96-seed blocks are pairwise disjoint",
+      "executed": true,
+      "name": "wrong_schedule_disjointness",
+      "passed": true
+    },
+    {
+      "detail": "165 phase-randomized controls match the registered construction",
+      "executed": true,
+      "name": "spectrum_matched_control_construction",
+      "passed": true
+    },
+    {
+      "detail": "templates are mean-centered and unit-norm",
+      "executed": true,
+      "name": "template_normalization",
+      "passed": true
+    },
+    {
+      "detail": "projection reproduces the published M02 scores and a unit self-score",
+      "executed": true,
+      "name": "signed_projection_calculations",
+      "passed": true
+    },
+    {
+      "detail": "joint template correlation scales for different templates",
+      "executed": true,
+      "name": "different_template_joint_correlation_identity",
+      "passed": true
+    },
+    {
+      "detail": "observed correlation equals the four projected components",
+      "executed": true,
+      "name": "complete_observed_projection_decomposition",
+      "passed": true
+    },
+    {
+      "detail": "a constant fingerprint is undefined and is not dropped",
+      "executed": true,
+      "name": "zero_norm_and_undefined_score",
+      "passed": true
+    },
+    {
+      "detail": "ties block support and a strict maximum receives rank one",
+      "executed": true,
+      "name": "rank_and_tie_handling",
+      "passed": true
+    },
+    {
+      "detail": "the scoring function has no counterfactual parameter and inference reads were arrays",
+      "executed": true,
+      "name": "inference_input_separation",
+      "passed": true
+    },
+    {
+      "detail": "grain-on score is invariant to an unread grain-off mutation",
+      "executed": true,
+      "name": "invariance_to_inaccessible_counterfactual",
+      "passed": true
+    },
+    {
+      "detail": "sealed inference tables do not contain device or genuine labels",
+      "executed": true,
+      "name": "pseudonymous_inference_records",
+      "passed": true
+    },
+    {
+      "detail": "inference hashes were sealed before private validation and did not change",
+      "executed": true,
+      "name": "inference_output_freeze_before_private",
+      "passed": true
+    },
+    {
+      "detail": "historical labels and PCE values join within the registered tolerance",
+      "executed": true,
+      "name": "historical_cfea_score_joins",
+      "passed": true
+    },
+    {
+      "detail": "registered genuine and impostor denominators are complete",
+      "executed": true,
+      "name": "complete_genuine_impostor_denominators",
+      "passed": true
+    },
+    {
+      "detail": "124 E0 aliases are excluded from the independent negative count",
+      "executed": true,
+      "name": "alias_aware_negative_controls",
+      "passed": true
+    },
+    {
+      "detail": "a missing hypothesis returns HYPOTHESIS_UNAVAILABLE",
+      "executed": true,
+      "name": "missing_hypothesis_output",
+      "passed": true
+    },
+    {
+      "detail": "gate functions reject empty groups and threshold misses",
+      "executed": true,
+      "name": "frozen_gate_calculation",
+      "passed": true
+    },
+    {
+      "detail": "the prospective freeze predates evaluation scores and discloses prior CFEA observation",
+      "executed": true,
+      "name": "prospective_implementation_freeze_integrity",
+      "passed": true
+    },
+    {
+      "detail": "the representative full-resolution frame replayed exactly",
+      "executed": true,
+      "name": "deterministic_representative_template_replay",
+      "passed": true
+    }
+  ]
+}

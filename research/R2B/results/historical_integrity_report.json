@@ -1,0 +1,49 @@
+{
+  "archives": {
+    "P0": {
+      "actual_bytes": 221546926,
+      "actual_sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+      "expected_bytes": 221546926,
+      "expected_sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+      "match": true,
+      "path": "historical/PI_audited_archives/PRIV12_P0_PI_HANDOFF.zip"
+    },
+    "R0_R1A": {
+      "actual_bytes": 18166249,
+      "actual_sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+      "expected_bytes": 18166249,
+      "expected_sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+      "match": true,
+      "path": "PRIV12_R0_R1A_PI_HANDOFF.zip"
+    },
+    "R1B": {
+      "actual_bytes": 102455196,
+      "actual_sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "expected_bytes": 102455196,
+      "expected_sha256": "fa74a98b5c6c1085f2fbc7716ef8fcdd403e5c6ff7bbdabec1814dbbe37ff280",
+      "match": true,
+      "path": "PRIV12_R1B_PI_HANDOFF.zip"
+    },
+    "R2A": {
+      "actual_bytes": 224324089,
+      "actual_sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566",
+      "expected_bytes": 224324089,
+      "expected_sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566",
+      "match": true,
+      "path": "PRIV12_R2A_PI_HANDOFF.zip"
+    }
+  },
+  "missing_or_mismatched": [],
+  "omitted_intermediate_npz": 144,
+  "omitted_intermediate_npz_matched": 144,
+  "r2a_preoutcome_freeze_limitation": "The R2A pre-outcome freeze covered the protocol YAML only. It did not freeze the complete implementation before the historical R2A results. R2B does not retrospectively create that implementation freeze.",
+  "r2a_protocol_match": true,
+  "r2a_protocol_sha256_actual": "041a9fa8d1697c0fa325c1ea87518e2d7f827958c9c2d68caab7d21ec13797d6",
+  "r2a_protocol_sha256_expected": "041a9fa8d1697c0fa325c1ea87518e2d7f827958c9c2d68caab7d21ec13797d6",
+  "r2a_wavelet_independent_reproduction": "The PI audit could not replay the full wavelet extraction because PyWavelets was unavailable. This stage does not describe that historical pipeline as fully independently reproduced.",
+  "regenerated_historical_artifacts": 0,
+  "stage_manifest_entries": 650,
+  "stage_status_counts": {
+    "match": 650
+  }
+}

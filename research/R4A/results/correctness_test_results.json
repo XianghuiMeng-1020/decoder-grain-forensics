@@ -1,0 +1,218 @@
+{
+  "all_passed": true,
+  "correction": "C1 history join; component scores not recomputed",
+  "failed_count": 0,
+  "passed_count": 42,
+  "tests": [
+    {
+      "detail": "float64 K_G - K_B without mutating inputs",
+      "id": "05_float64_differencing",
+      "passed": true
+    },
+    {
+      "detail": "max_abs=4.593547764386585e-15",
+      "id": "06_four_component_surface",
+      "passed": true
+    },
+    {
+      "detail": "C_GB and C_BG identities passed",
+      "id": "07_single_sided_identities",
+      "passed": true
+    },
+    {
+      "detail": "max_abs=4.9960036108132044e-15",
+      "id": "08_factorial_interaction",
+      "passed": true
+    },
+    {
+      "detail": "exclusion cardinality 121 and signed displacement retained",
+      "id": "09_exclusion_and_shift",
+      "passed": true
+    },
+    {
+      "detail": "negative peak S=-3612.0",
+      "id": "10_signed_pce",
+      "passed": true
+    },
+    {
+      "detail": "zero background energy is undefined and no epsilon was added",
+      "id": "11_zero_background",
+      "passed": true
+    },
+    {
+      "detail": "delta=-1.0 peak=-1.0416666666666665 background=0.04166666666666667",
+      "id": "12_peak_background_attribution",
+      "passed": true
+    },
+    {
+      "detail": "reselection=5.0",
+      "id": "13_peak_reselection",
+      "passed": true
+    },
+    {
+      "detail": "negative and cancelling components retained",
+      "id": "14_negative_and_cancelling",
+      "passed": true
+    },
+    {
+      "detail": "undefined at zero denominator; negative and above-one ratios retained",
+      "id": "15_signed_ratio_denominator",
+      "passed": true
+    },
+    {
+      "detail": "bounded magnitude ratio uses absolute values and a nonzero denominator",
+      "id": "16_magnitude_ratio",
+      "passed": true
+    },
+    {
+      "detail": "genuine and different-model impostor labels",
+      "id": "17_genuine_impostor_labels",
+      "passed": true
+    },
+    {
+      "detail": "same-model different-device cell is an impostor, not a genuine match",
+      "id": "18_same_model_impostor",
+      "passed": true
+    },
+    {
+      "detail": "labels at 30, 60, and 100, including joint as a subclass",
+      "id": "19_assessment_labels",
+      "passed": true
+    },
+    {
+      "detail": "masked counterparts stay partial or insufficient and do not become source labels",
+      "id": "20_missing_counterpart",
+      "passed": true
+    },
+    {
+      "detail": "loaded arrays unchanged after decomposition",
+      "id": "21_no_inplace_mutation",
+      "passed": true
+    },
+    {
+      "detail": "identical grain-off arrays produce a zero joint component",
+      "id": "22_e0_zero_delta",
+      "passed": true
+    },
+    {
+      "detail": "pooled frame energy and mean-pattern energy are different quantities",
+      "id": "energy_semantics",
+      "passed": true
+    },
+    {
+      "detail": "max_abs_vs_pce_scores=0.0",
+      "id": "historical_correlation_function",
+      "passed": true
+    },
+    {
+      "detail": "archives=True",
+      "id": "01_historical_archive_integrity",
+      "passed": true
+    },
+    {
+      "detail": "256/256",
+      "id": "02_fingerprint_hash_identity",
+      "passed": true
+    },
+    {
+      "detail": "64/64",
+      "id": "03_bitstream_counterpart_identity",
+      "passed": true
+    },
+    {
+      "detail": "failures=0",
+      "id": "04_shape_compatibility",
+      "passed": true
+    },
+    {
+      "detail": "failing_comparisons=0",
+      "id": "06_real_four_component_identity",
+      "passed": true
+    },
+    {
+      "detail": "failing_comparisons=0",
+      "id": "07_real_single_sided_identity",
+      "passed": true
+    },
+    {
+      "detail": "failing_comparisons=0",
+      "id": "08_real_factorial_interaction",
+      "passed": true
+    },
+    {
+      "detail": "cardinalities=['121']",
+      "id": "09_real_exclusion_cardinality",
+      "passed": true
+    },
+    {
+      "detail": "failing_comparisons=0",
+      "id": "10_real_signed_pce_matches_archive",
+      "passed": true
+    },
+    {
+      "detail": "undefined_rows=0",
+      "id": "11_real_undefined_recorded",
+      "passed": true
+    },
+    {
+      "detail": "failing_rows=0",
+      "id": "12_real_peak_background_identity",
+      "passed": true
+    },
+    {
+      "detail": "failing_rows=0",
+      "id": "13_real_reselection_identity",
+      "passed": true
+    },
+    {
+      "detail": "row=R3A__primary__E1-Q18-D0__factorial__M02_A__M02_A_P1",
+      "id": "15_real_signed_ratio",
+      "passed": true
+    },
+    {
+      "detail": "value=0.9894574102630699",
+      "id": "16_real_magnitude_ratio",
+      "passed": true
+    },
+    {
+      "detail": "primary_eval=72 genuine=12",
+      "id": "17_genuine_impostor_counts",
+      "passed": true
+    },
+    {
+      "detail": "same_model=12 different_model=48",
+      "id": "18_same_model_counts",
+      "passed": true
+    },
+    {
+      "detail": "thresholds=['100', '30', '60']",
+      "id": "19_thresholds_present",
+      "passed": true
+    },
+    {
+      "detail": "masked_rows=1392 leaked=0",
+      "id": "20_mask_does_not_report_joint",
+      "passed": true
+    },
+    {
+      "detail": "failures=0",
+      "id": "21_no_fingerprint_mutation",
+      "passed": true
+    },
+    {
+      "detail": "controls=256 nonzero=0",
+      "id": "22_r3a_e0_zero_delta",
+      "passed": true
+    },
+    {
+      "detail": "genuine witness surface recomputed from archived fingerprints",
+      "id": "23_deterministic_replay",
+      "passed": true
+    },
+    {
+      "detail": "zip=b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+      "id": "24_prospective_freeze_integrity",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "checks": [
+    {
+      "absent": [
+        "R6B1_records"
+      ],
+      "id": 1,
+      "name": "historical_archive_integrity",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "original_r6b2_immutability",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "gg_peak_coordinates",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "matched_baseline_denominators",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "negative_representation_identities",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "name": "ccev_w2_outputs_unchanged",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "native_source_hashes",
+      "status": "PASS"
+    },
+    {
+      "aom": "BLOCKED",
+      "id": 8,
+      "name": "encoder_configurations",
+      "status": "PASS",
+      "svt_d1_params_differ_only_by_denoise": true
+    },
+    {
+      "aom": "BLOCKED",
+      "grain_present_frames": [
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96,
+        96
+      ],
+      "id": 9,
+      "name": "same_bitstream_bg_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "e0_negative_controls",
+      "reason": "AOM-E0 was not encoded because libaom 3.12.1 is absent",
+      "status": "BLOCKED"
+    },
+    {
+      "aom": "BLOCKED",
+      "comparison": "SVT-D1 B crops versus retained historical SVT-D0 B crops",
+      "id": 11,
+      "name": "encoder_side_reconstruction",
+      "status": "PASS"
+    },
+    {
+      "aom": "BLOCKED",
+      "id": 12,
+      "name": "displayed_picture_metadata",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "spatial_support",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "frozen_prnu",
+      "status": "PASS"
+    },
+    {
+      "failures": 0,
+      "id": 15,
+      "name": "cfea_identities",
+      "status": "PASS"
+    },
+    {
+      "aom_schedule": "BLOCKED",
+      "id": 16,
+      "name": "observed_only_ccev_interface",
+      "status": "PASS"
+    },
+    {
+      "aom": "NOT_EXECUTED",
+      "id": 17,
+      "name": "private_seed_validation",
+      "order_agreements": 12,
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "no_target_derived_template",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "synthetic_base_equality",
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "name": "independent_synthesis_replay",
+      "status": "PASS"
+    },
+    {
+      "aom_groups": 0,
+      "aom_status": "BLOCKED",
+      "id": 21,
+      "name": "comparison_denominators",
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "name": "undefined_score_handling",
+      "status": "PASS"
+    },
+    {
+      "id": 23,
+      "name": "prospective_freeze_integrity",
+      "status": "PASS"
+    },
+    {
+      "id": 24,
+      "name": "representative_array_replay",
+      "status": "PASS"
+    },
+    {
+      "id": 25,
+      "name": "peak_baseline_reproduction",
+      "status": "PASS"
+    }
+  ]
+}

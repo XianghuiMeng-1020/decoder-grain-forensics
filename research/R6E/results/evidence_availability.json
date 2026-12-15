@@ -1,0 +1,8 @@
+{
+  "historical_r6b1_records_archive": "ABSENT unless an exact SHA-256 match is located. The unsplit handoff is a different file.",
+  "joint_contributions": "Copied from the stored CFEA component table. The previous filter looked for fixed_H0 and common_HGG, while the table stores H0, HGG and HBB.",
+  "probe_side_alignments": "Computed in R6E from retained probe fingerprints and the same frozen templates. No R6CD recording was encoded or decoded again.",
+  "r6cd_r_pce_ncc_cfea": "Verified by the PI from stored archives. R6E copies those stored numbers and does not recompute them.",
+  "reconciled_quantity_labels": "Derived from the stored score_setting. Numerical PCE and NCC columns are copied.",
+  "reference_side_alignments": "Recomputed in R6E from retained AOM-E1 fingerprints and the frozen primary template. The twelve historical reference recordings are preserved."
+}

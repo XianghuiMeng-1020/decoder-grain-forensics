@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-08T04:32:20.785405+00:00",
+  "empirical_baseline_sha256": "42fbe0f7c5415785da9fbce857d4549bd41ac51bdd0b65ee26b662f0fb8dd412",
+  "evaluation_outcomes_observed": false,
+  "historical_cfea_outcomes_already_observed": true,
+  "information_separation": "interface and phase gate, not an operating-system sandbox",
+  "new_ccev_evaluation_scores_present": false,
+  "numpy_version": "2.3.5",
+  "spectrum_control_count": 165,
+  "template_count": 179,
+  "zip_bytes": 334496,
+  "zip_members": 20,
+  "zip_sha256": "adc01fbf5779c42c68f814d12c37b6423aeb7d404fb317b7af4e02cd98e29673"
+}

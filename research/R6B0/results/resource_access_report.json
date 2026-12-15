@@ -1,0 +1,2361 @@
+{
+  "device": "D20",
+  "images": 40,
+  "modal_display_geometry_counts": {
+    "1936x2592": 40
+  },
+  "rejected": 31,
+  "requests": [
+    {
+      "content_length": "2240487",
+      "elapsed_seconds": 0.6912963750073686,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0085.jpg"
+    },
+    {
+      "content_length": "2283914",
+      "elapsed_seconds": 0.6607236669951817,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0057.jpg"
+    },
+    {
+      "content_length": "2282413",
+      "elapsed_seconds": 0.6920293750008568,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0080.jpg"
+    },
+    {
+      "content_length": "2239586",
+      "elapsed_seconds": 0.6609391660022084,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0110.jpg"
+    },
+    {
+      "content_length": "2240911",
+      "elapsed_seconds": 0.7014949590084143,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0021.jpg"
+    },
+    {
+      "content_length": "2343090",
+      "elapsed_seconds": 0.7132302919926587,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0013.jpg"
+    },
+    {
+      "content_length": "2283808",
+      "elapsed_seconds": 0.648729957989417,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0035.jpg"
+    },
+    {
+      "content_length": "2241888",
+      "elapsed_seconds": 0.7041023750061868,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0077.jpg"
+    },
+    {
+      "content_length": "2282630",
+      "elapsed_seconds": 0.636465000003227,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0007.jpg"
+    },
+    {
+      "content_length": "2369072",
+      "elapsed_seconds": 0.6563185839913785,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0052.jpg"
+    },
+    {
+      "content_length": "2242490",
+      "elapsed_seconds": 0.6541936669964343,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0011.jpg"
+    },
+    {
+      "content_length": "2344931",
+      "elapsed_seconds": 0.6392790409881854,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0078.jpg"
+    },
+    {
+      "content_length": "2282033",
+      "elapsed_seconds": 0.6375124589976622,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0060.jpg"
+    },
+    {
+      "content_length": "2283435",
+      "elapsed_seconds": 0.6879440409975359,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0099.jpg"
+    },
+    {
+      "content_length": "2240806",
+      "elapsed_seconds": 0.6455220420029946,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0082.jpg"
+    },
+    {
+      "content_length": "2280591",
+      "elapsed_seconds": 0.6289810000016587,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0074.jpg"
+    },
+    {
+      "content_length": "2240551",
+      "elapsed_seconds": 0.8071583749988349,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0012.jpg"
+    },
+    {
+      "content_length": "2243437",
+      "elapsed_seconds": 0.6388550840056268,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0072.jpg"
+    },
+    {
+      "content_length": "2282054",
+      "elapsed_seconds": 0.6457677500002319,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0010.jpg"
+    },
+    {
+      "content_length": "2346395",
+      "elapsed_seconds": 0.6255753329896834,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0111.jpg"
+    },
+    {
+      "content_length": "2345190",
+      "elapsed_seconds": 0.7193190840043826,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0098.jpg"
+    },
+    {
+      "content_length": "2283005",
+      "elapsed_seconds": 0.6274611660046503,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0014.jpg"
+    },
+    {
+      "content_length": "2282023",
+      "elapsed_seconds": 0.7070462910050992,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0042.jpg"
+    },
+    {
+      "content_length": "2365657",
+      "elapsed_seconds": 0.6326809999882244,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0005.jpg"
+    },
+    {
+      "content_length": "2240557",
+      "elapsed_seconds": 0.6350554579985328,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0053.jpg"
+    },
+    {
+      "content_length": "2282872",
+      "elapsed_seconds": 0.6510175830044318,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0086.jpg"
+    },
+    {
+      "content_length": "2281531",
+      "elapsed_seconds": 0.6667248329904396,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0047.jpg"
+    },
+    {
+      "content_length": "2241924",
+      "elapsed_seconds": 0.6508891249977751,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0051.jpg"
+    },
+    {
+      "content_length": "2281787",
+      "elapsed_seconds": 0.7032047079992481,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0093.jpg"
+    },
+    {
+      "content_length": "2346024",
+      "elapsed_seconds": 0.682439374999376,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0065.jpg"
+    },
+    {
+      "content_length": "2343489",
+      "elapsed_seconds": 0.6298403340042569,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0105.jpg"
+    },
+    {
+      "content_length": "2239662",
+      "elapsed_seconds": 0.698007625003811,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0050.jpg"
+    },
+    {
+      "content_length": "2281945",
+      "elapsed_seconds": 0.7141203749924898,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0109.jpg"
+    },
+    {
+      "content_length": "2283805",
+      "elapsed_seconds": 0.6328431250003632,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0075.jpg"
+    },
+    {
+      "content_length": "2367141",
+      "elapsed_seconds": 0.6367104999953881,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0067.jpg"
+    },
+    {
+      "content_length": "2241441",
+      "elapsed_seconds": 0.643804708000971,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0061.jpg"
+    },
+    {
+      "content_length": "2241311",
+      "elapsed_seconds": 0.6916744159971131,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0096.jpg"
+    },
+    {
+      "content_length": "2279993",
+      "elapsed_seconds": 0.7041231249895645,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0030.jpg"
+    },
+    {
+      "content_length": "2283094",
+      "elapsed_seconds": 0.651530624993029,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0033.jpg"
+    },
+    {
+      "content_length": "2266784",
+      "elapsed_seconds": 0.6951405419968069,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0101.jpg"
+    },
+    {
+      "content_length": "2241113",
+      "elapsed_seconds": 0.7092447500035632,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0095.jpg"
+    },
+    {
+      "content_length": "2242348",
+      "elapsed_seconds": 0.6235350409988314,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0028.jpg"
+    },
+    {
+      "content_length": "2343476",
+      "elapsed_seconds": 0.635729083995102,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0104.jpg"
+    },
+    {
+      "content_length": "2281173",
+      "elapsed_seconds": 0.6379344589950051,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0041.jpg"
+    },
+    {
+      "content_length": "2240681",
+      "elapsed_seconds": 0.6412841669953195,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0091.jpg"
+    },
+    {
+      "content_length": "2241792",
+      "elapsed_seconds": 0.6452684579999186,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0106.jpg"
+    },
+    {
+      "content_length": "2240645",
+      "elapsed_seconds": 0.6913655840035062,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0107.jpg"
+    },
+    {
+      "content_length": "2241828",
+      "elapsed_seconds": 0.6303571669996018,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0008.jpg"
+    },
+    {
+      "content_length": "2281752",
+      "elapsed_seconds": 0.6392786659998819,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0079.jpg"
+    },
+    {
+      "content_length": "2284268",
+      "elapsed_seconds": 0.7157134159933776,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/images/flat/D05_I_flat_0046.jpg"
+    },
+    {
+      "content_length": "151669136",
+      "elapsed_seconds": 0.7759919579984853,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/flat/D05_V_flat_panrot_0002.mov"
+    },
+    {
+      "content_length": "161157137",
+      "elapsed_seconds": 0.6722499589959625,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/outdoor/D05_V_outdoor_still_0002.mov"
+    },
+    {
+      "content_length": "94095907",
+      "elapsed_seconds": 0.6374050410086056,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/outdoor/D05_V_outdoor_still_0001.mov"
+    },
+    {
+      "content_length": "76575203",
+      "elapsed_seconds": 0.7141163330088602,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/indoor/D05_V_indoor_still_0002.mov"
+    },
+    {
+      "content_length": "147286439",
+      "elapsed_seconds": 0.6272222080006031,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D05_Apple_iPhone5c/videos/outdoor/D05_V_outdoor_move_0002.mov"
+    },
+    {
+      "content_length": "1816801",
+      "elapsed_seconds": 0.6850822920096107,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0127.jpg"
+    },
+    {
+      "content_length": "1934984",
+      "elapsed_seconds": 0.6356037090008613,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0030.jpg"
+    },
+    {
+      "content_length": "1814540",
+      "elapsed_seconds": 0.630055417001131,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0114.jpg"
+    },
+    {
+      "content_length": "1846879",
+      "elapsed_seconds": 0.6260527499980526,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0079.jpg"
+    },
+    {
+      "content_length": "1900572",
+      "elapsed_seconds": 0.6349952919990756,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0057.jpg"
+    },
+    {
+      "content_length": "1853178",
+      "elapsed_seconds": 0.6371609580091899,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0093.jpg"
+    },
+    {
+      "content_length": "1883284",
+      "elapsed_seconds": 0.707212334003998,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0108.jpg"
+    },
+    {
+      "content_length": "1841875",
+      "elapsed_seconds": 0.6327709999895887,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0067.jpg"
+    },
+    {
+      "content_length": "1881813",
+      "elapsed_seconds": 0.6791498329985188,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0071.jpg"
+    },
+    {
+      "content_length": "1842398",
+      "elapsed_seconds": 0.7076832909951918,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0082.jpg"
+    },
+    {
+      "content_length": "1800048",
+      "elapsed_seconds": 0.6282432919979328,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0011.jpg"
+    },
+    {
+      "content_length": "1894909",
+      "elapsed_seconds": 0.6575900839961832,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0112.jpg"
+    },
+    {
+      "content_length": "1891550",
+      "elapsed_seconds": 0.6309949999995297,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0054.jpg"
+    },
+    {
+      "content_length": "1777150",
+      "elapsed_seconds": 0.720802999989246,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0034.jpg"
+    },
+    {
+      "content_length": "1893996",
+      "elapsed_seconds": 0.6440770420012996,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0098.jpg"
+    },
+    {
+      "content_length": "1933673",
+      "elapsed_seconds": 0.720240416994784,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0130.jpg"
+    },
+    {
+      "content_length": "1862769",
+      "elapsed_seconds": 0.6509006670094095,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0097.jpg"
+    },
+    {
+      "content_length": "1883651",
+      "elapsed_seconds": 0.7102289579925127,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0062.jpg"
+    },
+    {
+      "content_length": "1866127",
+      "elapsed_seconds": 0.6330450829991605,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0045.jpg"
+    },
+    {
+      "content_length": "1876590",
+      "elapsed_seconds": 0.6655765829927986,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0065.jpg"
+    },
+    {
+      "content_length": "1833902",
+      "elapsed_seconds": 0.635038499996881,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0063.jpg"
+    },
+    {
+      "content_length": "1915860",
+      "elapsed_seconds": 0.6422123750089668,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0064.jpg"
+    },
+    {
+      "content_length": "1890866",
+      "elapsed_seconds": 0.6280036670068512,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0070.jpg"
+    },
+    {
+      "content_length": "1810853",
+      "elapsed_seconds": 1.5944019589951495,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0088.jpg"
+    },
+    {
+      "content_length": "1897979",
+      "elapsed_seconds": 0.6476276250032242,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0094.jpg"
+    },
+    {
+      "content_length": "1868031",
+      "elapsed_seconds": 0.6902805419958895,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0056.jpg"
+    },
+    {
+      "content_length": "1783334",
+      "elapsed_seconds": 0.6760310419922462,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0116.jpg"
+    },
+    {
+      "content_length": "1878725",
+      "elapsed_seconds": 0.6455013749946374,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0117.jpg"
+    },
+    {
+      "content_length": "1883374",
+      "elapsed_seconds": 0.6955971249990398,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0025.jpg"
+    },
+    {
+      "content_length": "1904429",
+      "elapsed_seconds": 0.6465138750063488,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0076.jpg"
+    },
+    {
+      "content_length": "1870147",
+      "elapsed_seconds": 0.677376166000613,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0037.jpg"
+    },
+    {
+      "content_length": "1894018",
+      "elapsed_seconds": 0.701999832992442,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0052.jpg"
+    },
+    {
+      "content_length": "1921419",
+      "elapsed_seconds": 0.6779534999950556,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0106.jpg"
+    },
+    {
+      "content_length": "1869177",
+      "elapsed_seconds": 0.6452720830129692,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0087.jpg"
+    },
+    {
+      "content_length": "1786688",
+      "elapsed_seconds": 0.6336445419874508,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0072.jpg"
+    },
+    {
+      "content_length": "1872705",
+      "elapsed_seconds": 0.6653555829980178,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0124.jpg"
+    },
+    {
+      "content_length": "1815689",
+      "elapsed_seconds": 0.6847240409988444,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0021.jpg"
+    },
+    {
+      "content_length": "1861832",
+      "elapsed_seconds": 0.6280913749942556,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0033.jpg"
+    },
+    {
+      "content_length": "1903587",
+      "elapsed_seconds": 0.6486368750047404,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0007.jpg"
+    },
+    {
+      "content_length": "1865619",
+      "elapsed_seconds": 0.6905399999959627,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0059.jpg"
+    },
+    {
+      "content_length": "1891492",
+      "elapsed_seconds": 0.6734149170079036,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0043.jpg"
+    },
+    {
+      "content_length": "1861875",
+      "elapsed_seconds": 0.7285537499992643,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0104.jpg"
+    },
+    {
+      "content_length": "1888976",
+      "elapsed_seconds": 0.6757107500015991,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0122.jpg"
+    },
+    {
+      "content_length": "1888551",
+      "elapsed_seconds": 0.6256502920005005,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0075.jpg"
+    },
+    {
+      "content_length": "1861387",
+      "elapsed_seconds": 0.6256490420055343,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0053.jpg"
+    },
+    {
+      "content_length": "1888357",
+      "elapsed_seconds": 0.68375237500004,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0031.jpg"
+    },
+    {
+      "content_length": "1872577",
+      "elapsed_seconds": 0.6366605840012198,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0051.jpg"
+    },
+    {
+      "content_length": "1821277",
+      "elapsed_seconds": 0.6895026249985676,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0055.jpg"
+    },
+    {
+      "content_length": "1826324",
+      "elapsed_seconds": 0.6407061249919934,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0102.jpg"
+    },
+    {
+      "content_length": "1810175",
+      "elapsed_seconds": 0.8504415420029545,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/images/flat/D14_I_flat_0014.jpg"
+    },
+    {
+      "content_length": "126325849",
+      "elapsed_seconds": 0.6554695000086213,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/flat/D14_V_flat_move_0002.mov"
+    },
+    {
+      "content_length": "159645627",
+      "elapsed_seconds": 0.7010084159992402,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/outdoor/D14_V_outdoor_still_0001.mov"
+    },
+    {
+      "content_length": "153935301",
+      "elapsed_seconds": 0.7463982920016861,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/outdoor/D14_V_outdoor_still_0002.mov"
+    },
+    {
+      "content_length": "104450789",
+      "elapsed_seconds": 0.7445764580043033,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/indoor/D14_V_indoor_still_0001.mov"
+    },
+    {
+      "content_length": "156590422",
+      "elapsed_seconds": 0.6220789159997366,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D14_Apple_iPhone5c/videos/outdoor/D14_V_outdoor_move_0002.mov"
+    },
+    {
+      "content_length": "1410695",
+      "elapsed_seconds": 0.6371710839885054,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0088.jpg"
+    },
+    {
+      "content_length": "1398490",
+      "elapsed_seconds": 0.7181722079985775,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0049.jpg"
+    },
+    {
+      "content_length": "1430340",
+      "elapsed_seconds": 0.6883020420063986,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0035.jpg"
+    },
+    {
+      "content_length": "1370682",
+      "elapsed_seconds": 0.6334774169954471,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0045.jpg"
+    },
+    {
+      "content_length": "1374932",
+      "elapsed_seconds": 0.7205698330071755,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0029.jpg"
+    },
+    {
+      "content_length": "1445343",
+      "elapsed_seconds": 0.6234237500029849,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0055.jpg"
+    },
+    {
+      "content_length": "1528941",
+      "elapsed_seconds": 0.6336644999973942,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0009.jpg"
+    },
+    {
+      "content_length": "1418260",
+      "elapsed_seconds": 0.7218508329970064,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0059.jpg"
+    },
+    {
+      "content_length": "1368024",
+      "elapsed_seconds": 0.7241661669977475,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0105.jpg"
+    },
+    {
+      "content_length": "1396076",
+      "elapsed_seconds": 0.627162083008443,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0039.jpg"
+    },
+    {
+      "content_length": "1431144",
+      "elapsed_seconds": 0.6571568329964066,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0019.jpg"
+    },
+    {
+      "content_length": "1362504",
+      "elapsed_seconds": 0.6315171250025742,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0102.jpg"
+    },
+    {
+      "content_length": "1346392",
+      "elapsed_seconds": 0.6575278750096913,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0097.jpg"
+    },
+    {
+      "content_length": "1376694",
+      "elapsed_seconds": 0.7029354160040384,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0057.jpg"
+    },
+    {
+      "content_length": "1436613",
+      "elapsed_seconds": 0.6303377910080599,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0081.jpg"
+    },
+    {
+      "content_length": "1431395",
+      "elapsed_seconds": 0.7010851249942789,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0107.jpg"
+    },
+    {
+      "content_length": "1475471",
+      "elapsed_seconds": 0.642810624995036,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0080.jpg"
+    },
+    {
+      "content_length": "1506908",
+      "elapsed_seconds": 0.6294846670061816,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0022.jpg"
+    },
+    {
+      "content_length": "1468738",
+      "elapsed_seconds": 0.6358309999923222,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0056.jpg"
+    },
+    {
+      "content_length": "1370359",
+      "elapsed_seconds": 0.6881107920053182,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0040.jpg"
+    },
+    {
+      "content_length": "1379334",
+      "elapsed_seconds": 0.6335470829944825,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0110.jpg"
+    },
+    {
+      "content_length": "1327242",
+      "elapsed_seconds": 0.920572250004625,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0072.jpg"
+    },
+    {
+      "content_length": "1397804",
+      "elapsed_seconds": 0.6372420840052655,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0062.jpg"
+    },
+    {
+      "content_length": "1381976",
+      "elapsed_seconds": 0.6416520839993609,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0051.jpg"
+    },
+    {
+      "content_length": "1375148",
+      "elapsed_seconds": 0.6758140839956468,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0026.jpg"
+    },
+    {
+      "content_length": "1444409",
+      "elapsed_seconds": 0.6470079999999143,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0043.jpg"
+    },
+    {
+      "content_length": "1450151",
+      "elapsed_seconds": 0.7075012499990407,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0053.jpg"
+    },
+    {
+      "content_length": "1383688",
+      "elapsed_seconds": 0.6332770839944715,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0098.jpg"
+    },
+    {
+      "content_length": "1331516",
+      "elapsed_seconds": 0.6372021249990212,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0104.jpg"
+    },
+    {
+      "content_length": "1398955",
+      "elapsed_seconds": 0.7456975000095554,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0002.jpg"
+    },
+    {
+      "content_length": "1383993",
+      "elapsed_seconds": 0.6688142500061076,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0108.jpg"
+    },
+    {
+      "content_length": "1341673",
+      "elapsed_seconds": 0.681743249995634,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0103.jpg"
+    },
+    {
+      "content_length": "1405287",
+      "elapsed_seconds": 0.6425007499929052,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0061.jpg"
+    },
+    {
+      "content_length": "1382724",
+      "elapsed_seconds": 0.6847348339942982,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0027.jpg"
+    },
+    {
+      "content_length": "1386318",
+      "elapsed_seconds": 0.6281791250075912,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0010.jpg"
+    },
+    {
+      "content_length": "1372184",
+      "elapsed_seconds": 0.6315461250051158,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0048.jpg"
+    },
+    {
+      "content_length": "1369306",
+      "elapsed_seconds": 0.8338741249899613,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0073.jpg"
+    },
+    {
+      "content_length": "1416345",
+      "elapsed_seconds": 0.6316095829970436,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0076.jpg"
+    },
+    {
+      "content_length": "1415684",
+      "elapsed_seconds": 0.646507625002414,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0038.jpg"
+    },
+    {
+      "content_length": "1345429",
+      "elapsed_seconds": 0.6475516250065994,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0020.jpg"
+    },
+    {
+      "content_length": "1451442",
+      "elapsed_seconds": 0.6254570419987431,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0012.jpg"
+    },
+    {
+      "content_length": "1355818",
+      "elapsed_seconds": 0.635900125009357,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0087.jpg"
+    },
+    {
+      "content_length": "1368378",
+      "elapsed_seconds": 0.6696572079963516,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0068.jpg"
+    },
+    {
+      "content_length": "1412205",
+      "elapsed_seconds": 0.638629957989906,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0021.jpg"
+    },
+    {
+      "content_length": "1378271",
+      "elapsed_seconds": 0.6896606670052279,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0014.jpg"
+    },
+    {
+      "content_length": "1394877",
+      "elapsed_seconds": 0.6941980409901589,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0005.jpg"
+    },
+    {
+      "content_length": "1352733",
+      "elapsed_seconds": 0.7018390419980278,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0090.jpg"
+    },
+    {
+      "content_length": "1298593",
+      "elapsed_seconds": 0.7072185839933809,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0089.jpg"
+    },
+    {
+      "content_length": "1405519",
+      "elapsed_seconds": 0.6502400409954134,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0092.jpg"
+    },
+    {
+      "content_length": "1387469",
+      "elapsed_seconds": 0.7494046249921666,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/images/flat/D15_I_flat_0065.jpg"
+    },
+    {
+      "content_length": "122274036",
+      "elapsed_seconds": 0.6325616249960149,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/flat/D15_V_flat_move_0001.mov"
+    },
+    {
+      "content_length": "123576874",
+      "elapsed_seconds": 0.6400179579941323,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/indoor/D15_V_indoor_still_0002.mov"
+    },
+    {
+      "content_length": "125021753",
+      "elapsed_seconds": 0.6987335839949083,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/outdoor/D15_V_outdoor_still_0001.mov"
+    },
+    {
+      "content_length": "122350740",
+      "elapsed_seconds": 0.6554285419988446,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D15_Apple_iPhone6/videos/indoor/D15_V_indoor_move_0002.mov"
+    },
+    {
+      "content_length": "1191021",
+      "elapsed_seconds": 0.7007681249961024,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0101.jpg"
+    },
+    {
+      "content_length": "1309195",
+      "elapsed_seconds": 0.713033958003507,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0080.jpg"
+    },
+    {
+      "content_length": "1124523",
+      "elapsed_seconds": 0.6382944579963805,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0078.jpg"
+    },
+    {
+      "content_length": "1229195",
+      "elapsed_seconds": 0.6488603749894537,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0024.jpg"
+    },
+    {
+      "content_length": "1172155",
+      "elapsed_seconds": 0.6875374579976778,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0003.jpg"
+    },
+    {
+      "content_length": "1186944",
+      "elapsed_seconds": 0.6564470419980353,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0045.jpg"
+    },
+    {
+      "content_length": "1195988",
+      "elapsed_seconds": 0.6305734999914421,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0098.jpg"
+    },
+    {
+      "content_length": "1157484",
+      "elapsed_seconds": 0.6450072089937748,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0094.jpg"
+    },
+    {
+      "content_length": "1173122",
+      "elapsed_seconds": 0.6428952919959556,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0049.jpg"
+    },
+    {
+      "content_length": "1157246",
+      "elapsed_seconds": 1.1317333330080146,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0006.jpg"
+    },
+    {
+      "content_length": "1168508",
+      "elapsed_seconds": 0.6425509170076111,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0083.jpg"
+    },
+    {
+      "content_length": "1121999",
+      "elapsed_seconds": 0.6550195409945445,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0009.jpg"
+    },
+    {
+      "content_length": "1205243",
+      "elapsed_seconds": 0.6923659169988241,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0106.jpg"
+    },
+    {
+      "content_length": "1225143",
+      "elapsed_seconds": 0.6544335840007989,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0089.jpg"
+    },
+    {
+      "content_length": "1174110",
+      "elapsed_seconds": 0.6440260420058621,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0029.jpg"
+    },
+    {
+      "content_length": "1254464",
+      "elapsed_seconds": 0.7580230419989675,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0043.jpg"
+    },
+    {
+      "content_length": "1232644",
+      "elapsed_seconds": 0.6630870410008356,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0063.jpg"
+    },
+    {
+      "content_length": "1313063",
+      "elapsed_seconds": 0.6389608339959523,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0112.jpg"
+    },
+    {
+      "content_length": "1177233",
+      "elapsed_seconds": 0.8692816669936292,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0088.jpg"
+    },
+    {
+      "content_length": "1194446",
+      "elapsed_seconds": 0.6343797080044169,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0103.jpg"
+    },
+    {
+      "content_length": "1207238",
+      "elapsed_seconds": 0.6577243330102647,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0096.jpg"
+    },
+    {
+      "content_length": "1281220",
+      "elapsed_seconds": 0.7141642920032609,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0022.jpg"
+    },
+    {
+      "content_length": "1122482",
+      "elapsed_seconds": 1.4868990419927286,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0031.jpg"
+    },
+    {
+      "content_length": "1201557",
+      "elapsed_seconds": 0.6342408339987742,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0075.jpg"
+    },
+    {
+      "content_length": "1151643",
+      "elapsed_seconds": 0.6486315000074683,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0021.jpg"
+    },
+    {
+      "content_length": "1301529",
+      "elapsed_seconds": 0.692022667004494,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0056.jpg"
+    },
+    {
+      "content_length": "1208186",
+      "elapsed_seconds": 0.6450723750022007,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0018.jpg"
+    },
+    {
+      "content_length": "1184764",
+      "elapsed_seconds": 0.7107955829997081,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0074.jpg"
+    },
+    {
+      "content_length": "1117659",
+      "elapsed_seconds": 0.6866609999997308,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0012.jpg"
+    },
+    {
+      "content_length": "1142811",
+      "elapsed_seconds": 0.6357358750101412,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0108.jpg"
+    },
+    {
+      "content_length": "1015269",
+      "elapsed_seconds": 0.7120526669896208,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0033.jpg"
+    },
+    {
+      "content_length": "1210451",
+      "elapsed_seconds": 0.651871125010075,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0118.jpg"
+    },
+    {
+      "content_length": "1184914",
+      "elapsed_seconds": 0.6934037080063717,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0097.jpg"
+    },
+    {
+      "content_length": "1239452",
+      "elapsed_seconds": 0.6569712089985842,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0025.jpg"
+    },
+    {
+      "content_length": "1264864",
+      "elapsed_seconds": 0.7126984169881325,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0037.jpg"
+    },
+    {
+      "content_length": "1157368",
+      "elapsed_seconds": 0.699859792002826,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0110.jpg"
+    },
+    {
+      "content_length": "1182148",
+      "elapsed_seconds": 0.6583999169961317,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0060.jpg"
+    },
+    {
+      "content_length": "1254681",
+      "elapsed_seconds": 1.6778279169957386,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0046.jpg"
+    },
+    {
+      "content_length": "1192803",
+      "elapsed_seconds": 0.7019459579896647,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0007.jpg"
+    },
+    {
+      "content_length": "1179167",
+      "elapsed_seconds": 0.8957749160035746,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0068.jpg"
+    },
+    {
+      "content_length": "1224569",
+      "elapsed_seconds": 0.6370465840009274,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0077.jpg"
+    },
+    {
+      "content_length": "1148279",
+      "elapsed_seconds": 0.6765448750084033,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0091.jpg"
+    },
+    {
+      "content_length": "1096625",
+      "elapsed_seconds": 0.7003265409875894,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0072.jpg"
+    },
+    {
+      "content_length": "1193419",
+      "elapsed_seconds": 0.6401992499886546,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0090.jpg"
+    },
+    {
+      "content_length": "1267464",
+      "elapsed_seconds": 0.6325149170006625,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0053.jpg"
+    },
+    {
+      "content_length": "1175208",
+      "elapsed_seconds": 0.6411567499890225,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0119.jpg"
+    },
+    {
+      "content_length": "1199980",
+      "elapsed_seconds": 0.6809161250130273,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0057.jpg"
+    },
+    {
+      "content_length": "1278230",
+      "elapsed_seconds": 0.9091425829974469,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0066.jpg"
+    },
+    {
+      "content_length": "1279724",
+      "elapsed_seconds": 0.7610791249899194,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0117.jpg"
+    },
+    {
+      "content_length": "1167710",
+      "elapsed_seconds": 0.6851988330017775,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0002.jpg"
+    },
+    {
+      "content_length": "1201003",
+      "elapsed_seconds": 0.8419453749957029,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0054.jpg"
+    },
+    {
+      "content_length": "1096012",
+      "elapsed_seconds": 0.6483509999961825,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0071.jpg"
+    },
+    {
+      "content_length": "1177292",
+      "elapsed_seconds": 0.6993578749970766,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0028.jpg"
+    },
+    {
+      "content_length": "1258246",
+      "elapsed_seconds": 0.635780334006995,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0032.jpg"
+    },
+    {
+      "content_length": "1160957",
+      "elapsed_seconds": 0.7064227499940898,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0015.jpg"
+    },
+    {
+      "content_length": "1253861",
+      "elapsed_seconds": 0.648191542000859,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0100.jpg"
+    },
+    {
+      "content_length": "1252004",
+      "elapsed_seconds": 0.7181150839896873,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0115.jpg"
+    },
+    {
+      "content_length": "1237825",
+      "elapsed_seconds": 0.6508067499962635,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0010.jpg"
+    },
+    {
+      "content_length": "1266726",
+      "elapsed_seconds": 0.6908188329980476,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0116.jpg"
+    },
+    {
+      "content_length": "1239842",
+      "elapsed_seconds": 0.6661241249967134,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0030.jpg"
+    },
+    {
+      "content_length": "1157098",
+      "elapsed_seconds": 0.6898092500050552,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0058.jpg"
+    },
+    {
+      "content_length": "1073436",
+      "elapsed_seconds": 0.6386636249953881,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0086.jpg"
+    },
+    {
+      "content_length": "1076142",
+      "elapsed_seconds": 0.6557598329964094,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0005.jpg"
+    },
+    {
+      "content_length": "1251395",
+      "elapsed_seconds": 0.7013065409992123,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0111.jpg"
+    },
+    {
+      "content_length": "1266392",
+      "elapsed_seconds": 0.6927726659923792,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0105.jpg"
+    },
+    {
+      "content_length": "1196571",
+      "elapsed_seconds": 1.3030839170096442,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0039.jpg"
+    },
+    {
+      "content_length": "1189856",
+      "elapsed_seconds": 0.6421864580042893,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0013.jpg"
+    },
+    {
+      "content_length": "1199152",
+      "elapsed_seconds": 0.6346960000082618,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0087.jpg"
+    },
+    {
+      "content_length": "1211715",
+      "elapsed_seconds": 0.6437184999958845,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0051.jpg"
+    },
+    {
+      "content_length": "1221374",
+      "elapsed_seconds": 0.6702744160138536,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0040.jpg"
+    },
+    {
+      "content_length": "1138805",
+      "elapsed_seconds": 0.6766687920026015,
+      "method": "HEAD",
+      "retry_after": null,
+      "returncode": 0,
+      "status": 200,
+      "stderr": "",
+      "url": "https://lesc.dinfo.unifi.it/VISION/dataset/D20_Apple_iPadMini/images/flat/D20_I_flat_0050.jpg"
+    }
+  ],
+  "videos_started": false
+}

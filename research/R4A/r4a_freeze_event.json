@@ -1,0 +1,24 @@
+{
+  "atol": 1e-08,
+  "cfea_framework_outcomes_observed": false,
+  "created_utc": "2026-12-07T06:31:20.521028+00:00",
+  "event": "preoutcome_freeze",
+  "excluded": [
+    "logs",
+    "CFEA score tables",
+    "figures",
+    "witness surfaces",
+    "packaging metadata",
+    "this event file",
+    "the hash list itself"
+  ],
+  "file_count": 22,
+  "historical_r3a_scores_previously_observed": true,
+  "implementation_zip_bytes": 814475,
+  "implementation_zip_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+  "list_sha256": "cbca3ae95439a49cf0125ac60eeeb09663f6a0aaf412653cc1af4aa64135d286",
+  "not_an_untouched_held_out_confirmation": true,
+  "protocol_sha256": "cc37c5780a157f36ef73ee658d434f52e6f14731a86044e9823de83380f53bb0",
+  "rtol": 1e-10,
+  "stage": "R4A"
+}

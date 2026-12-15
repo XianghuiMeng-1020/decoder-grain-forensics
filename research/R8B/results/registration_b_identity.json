@@ -1,0 +1,179 @@
+{
+  "decoder_library_sha256": "7e7b4a85dd1d4dd36d10c06e529ec0c6a7c36782720565b368e761dcd8ea2a81",
+  "empirical_baseline": "UNAVAILABLE",
+  "encoder_expected": "SVT-AV1 Encoder Lib v4.3.0",
+  "encoder_library_sha256": "178f6473781230a391fe2f7c998d55f09951010cc9ae0c070b0d97a2b504f149",
+  "h0_bank_modified": false,
+  "observed_private_policy": "The loader allowlist rejects any resolved path or hash that is not registered. sandbox-exec is attempted. If it is unavailable, the recorded mode is loader_allowlist_only. That mode is not a physical unmount.",
+  "primary_support": "FULL_CENTER",
+  "primary_threshold": 100,
+  "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "profile": {
+    "crf": 18,
+    "denoise": 0,
+    "family": "E1",
+    "film_grain": 8,
+    "id": "E1-Q18-D0",
+    "label": "SVT-D0"
+  },
+  "registered_command": [
+    "/opt/homebrew/bin/ffmpeg",
+    "-y",
+    "-hide_banner",
+    "-loglevel",
+    "info",
+    "-f",
+    "rawvideo",
+    "-pixel_format",
+    "yuv420p",
+    "-video_size",
+    "1920x1080",
+    "-framerate",
+    "15",
+    "-i",
+    "LONG_OR_RESET_INPUT.yuv",
+    "-an",
+    "-c:v",
+    "libsvtav1",
+    "-preset",
+    "6",
+    "-crf",
+    "18",
+    "-threads",
+    "1",
+    "-pix_fmt",
+    "yuv420p",
+    "-svtav1-params",
+    "film-grain=8:film-grain-denoise=0:keyint=-1:scd=0:lp=1",
+    "OUTPUT.mp4"
+  ],
+  "sources": [
+    {
+      "canonical_long_sha256": "2eb3be69520f31713a5ce39660a99af745a107f61436ebfb62f41195fe088bb6",
+      "canonical_reset_sha256": "aeaec5e83f304493e9afc93d118c0452eb1c101177604eadcb5e53f2185875f5",
+      "device_key": "FV_D01",
+      "long_frames": "224",
+      "recording_id": "FV_D01_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "a6a54f980882235918c11ff016d8a4a0088d8f388aaf64cd2b27ebaa49a28f42"
+    },
+    {
+      "canonical_long_sha256": "e72c6339c7bb04368a820f902eeec25eb399777710ddb82314b8e9f32187cb09",
+      "canonical_reset_sha256": "275928f113877f143d22d19c271b00880656b801e712c28a2ac03baab16fd01d",
+      "device_key": "FV_D01",
+      "long_frames": "224",
+      "recording_id": "FV_D01_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "5aa96b4262c96027adfef4850aa9acdf56898a95347f1e41196f5550514ca9a1"
+    },
+    {
+      "canonical_long_sha256": "f8769bdd042f47fabd7ee9fd48d8a81b42119c20e2c3e88c71b28fca7c16f95b",
+      "canonical_reset_sha256": "6d3a089704151a951919253e0074ae1de965a5a4f604083029a486d82973272d",
+      "device_key": "FV_D18",
+      "long_frames": "224",
+      "recording_id": "FV_D18_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "beb78db38d121e4245fdfe1124a9e79dc0bb61305d91e659ecfebcfd306122bd"
+    },
+    {
+      "canonical_long_sha256": "d824ae99baf3197aa163fadfad9f7a7eaca0ae6e7e7e59405cd3a987e540f4d5",
+      "canonical_reset_sha256": "b5dcc91a1dff315a42aa432c8be0ed1c9fbfdadcc9a596ef8ae21876df6b990f",
+      "device_key": "FV_D18",
+      "long_frames": "224",
+      "recording_id": "FV_D18_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "0b95634268024007f0fd50a25e8da4d54ead821a5b54308aa5e842d10f109b58"
+    },
+    {
+      "canonical_long_sha256": "85f245705a937727a1a8506296f845b04de1cc1133f609d629aa8be84d0d1ce0",
+      "canonical_reset_sha256": "b19473197e32a9742486bab3c581eec560ec078933f49ad3fe9bd13d5e4b0551",
+      "device_key": "FV_D31",
+      "long_frames": "224",
+      "recording_id": "FV_D31_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "4f58032526ccfbbb2fb6eeac9030a385c1a9d7319ce1d091124bd2257fcb6701"
+    },
+    {
+      "canonical_long_sha256": "188c4c9a4ea8affc3c00ba5e359eef3eeb54b6993ba18cfef5a41a57830ba16a",
+      "canonical_reset_sha256": "19b4f12a0171e38c5ee8c443df6e48c5743c2f6ad437a6a9be0894d43739088e",
+      "device_key": "FV_D31",
+      "long_frames": "224",
+      "recording_id": "FV_D31_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "6b7a17bec3df92493bb161330aa00bdb091eba6de529bead0572992802355d7e"
+    },
+    {
+      "canonical_long_sha256": "b3ff6c7ca3a3b53de9ad982d9d6fc4fe43031bf05b59e26e46eab4c674e44020",
+      "canonical_reset_sha256": "0d198669ac5b838ceff06e7bf434ecb53d9e3f0926039a58f7b521f64e31a0ed",
+      "device_key": "FV_D40",
+      "long_frames": "224",
+      "recording_id": "FV_D40_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "c9fc8699b24616af07c3366d1a8bf3cf9ace47c5191d4107b2c9147426916945"
+    },
+    {
+      "canonical_long_sha256": "61a092f4dc631fd64c1f153b87606159d61984cfbd557807bb06a278fca8d790",
+      "canonical_reset_sha256": "134fec82fd651ef4fcfb0f012ee5d2ba372f73c70db987074e6efe9cf0ffd48a",
+      "device_key": "FV_D40",
+      "long_frames": "224",
+      "recording_id": "FV_D40_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "053e9052ff73ae61a5efaf76b9fbeda36fae13b3fc5d458b1af17fe6580ef6de"
+    },
+    {
+      "canonical_long_sha256": "64fe508099366e1e179a4374a428cfe15ede24430c7f606acc7bf9b97666ae4b",
+      "canonical_reset_sha256": "fba1b59c3f36b278f6d824b72c519361d87418fa378b0491831e6f3d8cdd9ac3",
+      "device_key": "FV_D44",
+      "long_frames": "224",
+      "recording_id": "FV_D44_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "ea173fdf49a0ea8679eeae5d849844c230a494ed6d47b18ebf34d7cefeb92647"
+    },
+    {
+      "canonical_long_sha256": "cfd36e46788ee1c79c8318ce8aa92491aa2a8121c26cf119845710934896ca27",
+      "canonical_reset_sha256": "7651a4c75c5c3af4a87664f44c67e74bed0d3321adafcf13f80609eba03966b6",
+      "device_key": "FV_D44",
+      "long_frames": "224",
+      "recording_id": "FV_D44_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "b6615b2a20aac6c25a326babb005627305f390d9ea82b2cbc6f4b40978a9cfb6"
+    },
+    {
+      "canonical_long_sha256": "80598553c5ce76cdb1fd4974023f68dc20bc51dd7098693577d4656096278296",
+      "canonical_reset_sha256": "675a01553ae928faadc49da1068bcc9b386b6157ce231d748125c2deb88138c3",
+      "device_key": "FV_D46",
+      "long_frames": "224",
+      "recording_id": "FV_D46_R1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "5cca47498745083f7cfb89b033fe4a7c0c2bff9417583478b7035c5e5d61ef81"
+    },
+    {
+      "canonical_long_sha256": "3e0e8370fe32643f850aebd6ee44245e676f3a3cc614659bbe568ec93ef2092e",
+      "canonical_reset_sha256": "89a170483125e4f2d3a1c59016211b0924c92adf774f107f50e3160b604ae17f",
+      "device_key": "FV_D46",
+      "long_frames": "224",
+      "recording_id": "FV_D46_P1",
+      "reset_equals_long_suffix": "True",
+      "reset_frames": "96",
+      "sha256": "8684175fb7a7b7bdd3bfe9b6995b626b86ef2c9d08b26d9c9bd5708146b8050d"
+    }
+  ],
+  "support_threshold": 0.05,
+  "thresholds": [
+    30,
+    60,
+    100
+  ],
+  "utc": "2026-12-15T02:50:27Z"
+}

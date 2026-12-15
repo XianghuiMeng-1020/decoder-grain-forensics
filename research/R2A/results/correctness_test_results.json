@@ -1,0 +1,5 @@
+{
+  "returncode": 0,
+  "stderr": "",
+  "stdout": "....................                                                     [100%]\n=============================== warnings summary ===============================\ntests/test_r2a.py::test_upstream_matches_adapter_stages\ntests/test_r2a.py::test_fingerprint_matches_upstream_and_prefix\ntests/test_r2a.py::test_prefix_is_the_leading_count\n  .venv/lib/python3.13/site-packages/pywt/_multilevel.py:43: UserWarning: Level value of 4 is too high: all coefficients will experience boundary effects.\n    warnings.warn(\n\ntests/test_r2a.py: 1908 warnings\n  research/R2A/third_party/prnu-python/prnu/functions.py:333: DeprecationWarning: Please import `uniform_filter` from the `scipy.ndimage` namespace; the `scipy.ndimage.filters` namespace is deprecated and will be removed in SciPy 2.0.0.\n    avg_win_energy[:, :, window_idx] = filters.uniform_filter(energy,\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n20 passed, 1911 warnings in 2.20s\n"
+}

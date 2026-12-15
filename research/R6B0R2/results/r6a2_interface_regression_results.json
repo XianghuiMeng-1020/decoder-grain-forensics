@@ -1,0 +1,40 @@
+{
+  "delivery_pair": {
+    "found": 1,
+    "high_score_codec_template_support": false,
+    "historical_fixed_h0_label": "NO_REGISTERED_CROSSING",
+    "historical_ordinary_peak_label": "BASE_PERSISTENT_CROSSING",
+    "j_template_h0": 2.3709511302113375,
+    "j_template_hgg": -0.006884657951966251,
+    "pce_h0": 0.04130060345019656,
+    "pce_peak": 101.22302508958246,
+    "peak_shift_x": 280,
+    "peak_shift_y": 73,
+    "preserved_interpretation": "BASE_PERSISTENT_CROSSING at the ordinary peak; fixed H0 remains NO_REGISTERED_CROSSING. This correction does not reclassify the pair.",
+    "probe_bank_id": "FV_D39_P1|DELIVERY_CENTER",
+    "probe_token": "b6b481aec685a2b503eb433d111b3f53",
+    "reference_bank_id": "FV_D10_R1|DELIVERY_CENTER",
+    "reference_token": "eed97ac31fa9e10c4f610e7b926d64e8",
+    "support_probe": "TEMPLATE_SUPPORT_NOT_ESTABLISHED",
+    "support_reference": "TEMPLATE_SUPPORT_NOT_ESTABLISHED"
+  },
+  "historical_rows": 592,
+  "isolation": "API and argument contract only",
+  "max_abs_difference": 0.0,
+  "mismatch_count": 0,
+  "mismatches": [],
+  "operating_system_sandbox": false,
+  "passed": true,
+  "replayed_rows": 592,
+  "signature": [
+    "reference_token",
+    "probe_token",
+    "reference_fingerprint",
+    "probe_fingerprint",
+    "reference_template_bundle",
+    "probe_template_bundle",
+    "support_reference",
+    "support_probe",
+    "geometry_assumptions"
+  ]
+}

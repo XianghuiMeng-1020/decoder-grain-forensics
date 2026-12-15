@@ -1,0 +1,20 @@
+{
+  "elapsed_by_group": {
+    "R2A_n24_factorial": 1.8023673750003582,
+    "R2A_n48_factorial": 1.7940862919995197,
+    "R2A_n8_factorial": 1.817601917000502,
+    "R2B_n48_e0_control": 4.227706333000242,
+    "R2B_n48_factorial": 4.262879124999927,
+    "R2B_n96_e0_control": 4.235809750000044,
+    "R2B_n96_factorial": 4.230521708000197,
+    "R3A_primary_e0_control": 17.028161625000394,
+    "R3A_primary_factorial": 104.2796768750004,
+    "R3A_secondary_e0_control": 16.682133875000545,
+    "R3A_secondary_factorial": 17.529427458999635
+  },
+  "elapsed_seconds": 188.99523679199956,
+  "mutation_failures": [],
+  "shape_failures": [],
+  "skipped_groups": [],
+  "witness_count": 54
+}

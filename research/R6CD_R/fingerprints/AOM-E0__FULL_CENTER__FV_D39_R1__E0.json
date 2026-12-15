@@ -1,0 +1,16 @@
+{
+  "manifest_row": {
+    "capture_class": "independently_encoded_grain_absent_not_native_capture",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D39",
+    "model_id": "Motorola_MotoG5",
+    "profile": "AOM-E0",
+    "recording_id": "FV_D39_R1",
+    "relative_path": "research/R6CD_R/fingerprints/AOM-E0__FULL_CENTER__FV_D39_R1__E0.npy",
+    "representation": "E0",
+    "reused_historical_fingerprint": false,
+    "sha256": "94833adf49e76ab974dd21dd9a10c806d4c216e4eb9ddc55f9ca60b1724b4662",
+    "source_sha256": "f463ae1bac6ced3712d9357926be5ef9f969d30d8f3c53606853ad61048f68de"
+  },
+  "source_sha256": "f463ae1bac6ced3712d9357926be5ef9f969d30d8f3c53606853ad61048f68de"
+}

@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D09",
+    "model_id": "Sony_XperiaM2",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D09_P1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D09_P1__G.npy",
+    "representation": "G",
+    "sha256": "6be9b0cd843aa7c3c768d32f111643bf8243cfdde67556258454c9ae42b1ac6f",
+    "source_sha256": "550535127526af9cfe45be05deaabccfd63931848620ddefe5e50e48fcdc30ed"
+  },
+  "source_sha256": "550535127526af9cfe45be05deaabccfd63931848620ddefe5e50e48fcdc30ed"
+}

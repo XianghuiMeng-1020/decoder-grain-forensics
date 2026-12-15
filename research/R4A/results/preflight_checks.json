@@ -1,0 +1,242 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "detail": {
+        "r3a_primary_e0": 128,
+        "r3a_primary_evaluation_different_device": 60,
+        "r3a_primary_evaluation_factorial": 72,
+        "r3a_primary_factorial": 128,
+        "r3a_secondary_factorial": 128,
+        "witness_genuine": true
+      },
+      "id": "catalog_primary",
+      "passed": true
+    },
+    {
+      "detail": {
+        "r3a_primary_e0": 128,
+        "r3a_primary_evaluation_different_device": 60,
+        "r3a_primary_evaluation_factorial": 72,
+        "r3a_primary_factorial": 128,
+        "r3a_secondary_factorial": 128,
+        "witness_genuine": true
+      },
+      "id": "catalog_evaluation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "r3a_primary_e0": 128,
+        "r3a_primary_evaluation_different_device": 60,
+        "r3a_primary_evaluation_factorial": 72,
+        "r3a_primary_factorial": 128,
+        "r3a_secondary_factorial": 128,
+        "witness_genuine": true
+      },
+      "id": "catalog_e0",
+      "passed": true
+    },
+    {
+      "detail": [
+        "different_model",
+        "e0_negative_control",
+        "genuine",
+        "same_model_different_device"
+      ],
+      "id": "witness_ids",
+      "passed": true
+    },
+    {
+      "detail": "R2A and R2B factorial specs",
+      "id": "r2_present",
+      "passed": true
+    },
+    {
+      "detail": true,
+      "id": "archives",
+      "passed": true
+    },
+    {
+      "detail": 256,
+      "id": "fingerprints_256",
+      "passed": true
+    },
+    {
+      "detail": 64,
+      "id": "bitstreams_64",
+      "passed": true
+    },
+    {
+      "detail": {
+        "duplicated_into_replay_zip": "fingerprints, PRNU source, and this manifest only",
+        "expected_hash_checks": 105,
+        "expected_hash_matches": 105,
+        "hashed": 133,
+        "missing": 0,
+        "not_duplicated_reason": "Free disk space is about 6.5 GiB. Canonical, decoded, and W2 arrays remain at the hashed workspace paths and inside PRIV12_R3A_RAW_EVIDENCE.zip.",
+        "recordings": [
+          "M02_A_R1",
+          "M02_A_R2",
+          "M02_B_P1",
+          "M03_A_R1",
+          "M03_A_R2",
+          "M03_B_P1",
+          "M07_A_P2"
+        ],
+        "rows": 133
+      },
+      "id": "replay_hashes",
+      "passed": true
+    },
+    {
+      "detail": {
+        "max_abs_pooled_minus_historical_16": 0.0,
+        "max_abs_pooled_minus_historical_32": 0.0,
+        "max_abs_pooled_minus_historical_64": 0.0,
+        "max_abs_pooled_minus_historical_96": 0.0,
+        "mean_pattern_energy_16": 0.02485504150390625,
+        "mean_pattern_energy_32": 0.013014453649520873,
+        "mean_pattern_energy_64": 0.006707022090752919,
+        "mean_pattern_energy_96": 0.0045669661627875426,
+        "n": 32,
+        "pooled_frame_energy_16": 0.3978686014811198,
+        "pooled_frame_energy_32": 0.4172608057657877,
+        "pooled_frame_energy_64": 0.4307349840799967,
+        "pooled_frame_energy_96": 0.4404324849446615
+      },
+      "id": "pooled_energy_matches_historical_table",
+      "passed": true
+    },
+    {
+      "detail": "float64 K_G - K_B without mutating inputs",
+      "id": "05_float64_differencing",
+      "passed": true
+    },
+    {
+      "detail": "max_abs=4.593547764386585e-15",
+      "id": "06_four_component_surface",
+      "passed": true
+    },
+    {
+      "detail": "C_GB and C_BG identities passed",
+      "id": "07_single_sided_identities",
+      "passed": true
+    },
+    {
+      "detail": "max_abs=4.9960036108132044e-15",
+      "id": "08_factorial_interaction",
+      "passed": true
+    },
+    {
+      "detail": "exclusion cardinality 121 and signed displacement retained",
+      "id": "09_exclusion_and_shift",
+      "passed": true
+    },
+    {
+      "detail": "negative peak S=-3612.0",
+      "id": "10_signed_pce",
+      "passed": true
+    },
+    {
+      "detail": "zero background energy is undefined and no epsilon was added",
+      "id": "11_zero_background",
+      "passed": true
+    },
+    {
+      "detail": "delta=-1.0 peak=-1.0416666666666665 background=0.04166666666666667",
+      "id": "12_peak_background_attribution",
+      "passed": true
+    },
+    {
+      "detail": "reselection=5.0",
+      "id": "13_peak_reselection",
+      "passed": true
+    },
+    {
+      "detail": "negative and cancelling components retained",
+      "id": "14_negative_and_cancelling",
+      "passed": true
+    },
+    {
+      "detail": "undefined at zero denominator; negative and above-one ratios retained",
+      "id": "15_signed_ratio_denominator",
+      "passed": true
+    },
+    {
+      "detail": "bounded magnitude ratio uses absolute values and a nonzero denominator",
+      "id": "16_magnitude_ratio",
+      "passed": true
+    },
+    {
+      "detail": "genuine and different-model impostor labels",
+      "id": "17_genuine_impostor_labels",
+      "passed": true
+    },
+    {
+      "detail": "same-model different-device cell is an impostor, not a genuine match",
+      "id": "18_same_model_impostor",
+      "passed": true
+    },
+    {
+      "detail": "labels at 30, 60, and 100, including joint as a subclass",
+      "id": "19_assessment_labels",
+      "passed": true
+    },
+    {
+      "detail": "masked counterparts stay partial or insufficient and do not become source labels",
+      "id": "20_missing_counterpart",
+      "passed": true
+    },
+    {
+      "detail": "loaded arrays unchanged after decomposition",
+      "id": "21_no_inplace_mutation",
+      "passed": true
+    },
+    {
+      "detail": "identical grain-off arrays produce a zero joint component",
+      "id": "22_e0_zero_delta",
+      "passed": true
+    },
+    {
+      "detail": "pooled frame energy and mean-pattern energy are different quantities",
+      "id": "energy_semantics",
+      "passed": true
+    },
+    {
+      "detail": "max_abs_vs_pce_scores=0.0",
+      "id": "historical_correlation_function",
+      "passed": true
+    },
+    {
+      "detail": [
+        {
+          "comparison_id": "R3A__primary__E1-Q18-D0__factorial__M02_A__M02_A_P1",
+          "fixed_abs_error": 0.0,
+          "passed": true,
+          "peak_abs_error": 0.0,
+          "shift_ok": true,
+          "study": "R3A"
+        },
+        {
+          "comparison_id": "R2B__n96__E1-Q18-D0__factorial__D01__D01",
+          "fixed_abs_error": 4.547473508864641e-13,
+          "passed": true,
+          "peak_abs_error": 4.547473508864641e-13,
+          "shift_ok": true,
+          "study": "R2B"
+        },
+        {
+          "comparison_id": "R2A__n48__svt__factorial__D01__D01",
+          "fixed_abs_error": 0.0,
+          "passed": true,
+          "peak_abs_error": 0.0,
+          "shift_ok": true,
+          "study": "R2A"
+        }
+      ],
+      "id": "loader_checksum",
+      "passed": true
+    }
+  ]
+}

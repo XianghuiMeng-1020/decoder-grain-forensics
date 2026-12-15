@@ -1,0 +1,26 @@
+{
+  "R6E": {
+    "pairs": 128,
+    "replayable": 128,
+    "partial": 0,
+    "historical_only": 0
+  },
+  "R6CD": {
+    "pairs": 72,
+    "replayable": 72,
+    "partial": 0,
+    "historical_only": 0
+  },
+  "R6CD-R": {
+    "pairs": 72,
+    "replayable": 72,
+    "partial": 0,
+    "historical_only": 0
+  },
+  "R6B2": {
+    "pairs": 592,
+    "replayable": 592,
+    "partial": 0,
+    "historical_only": 0
+  }
+}

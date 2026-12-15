@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "native_displayed_crop",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D34",
+    "model_id": "Google_Pixel5",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D34_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_COMMON_ORIGIN__FV_D34_R1__N.npy",
+    "representation": "N",
+    "sha256": "44b3fd770a3fb5764e15a5bed31f335c5b4b08e9ece63683bdccc451f13c2123",
+    "source_sha256": "cad65393cdf85920cc13341de30c52beae642f1eb5338d722acdaf8156449dd9"
+  },
+  "source_sha256": "cad65393cdf85920cc13341de30c52beae642f1eb5338d722acdaf8156449dd9"
+}

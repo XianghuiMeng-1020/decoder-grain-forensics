@@ -1,0 +1,1 @@
+041a9fa8d1697c0fa325c1ea87518e2d7f827958c9c2d68caab7d21ec13797d6  research/R2A/manifests/r2a_frozen_protocol.yaml

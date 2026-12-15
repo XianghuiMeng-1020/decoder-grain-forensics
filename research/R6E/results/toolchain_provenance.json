@@ -1,0 +1,8 @@
+{
+  "aomenc_identity": "recovered_historical_executable",
+  "aomenc_sha256": "7be4172894a1845cb4eba7a9ac6d9c6c33fe10c3acc0167e2a4b37936109b692",
+  "historical_cellar_libaom_sha256": "e02a56bc3c8f8acced36d6e1f6d2ac2a4c50f08c9528bb10c510c0295e4c8559",
+  "statement": "The recovered aomenc executable matches the audited Cellar hash. The local libaom dylib was install-name rewritten and re-signed, so it is not byte-identical to the historical Cellar library.",
+  "working_libaom_byte_identical_to_historical_cellar": false,
+  "working_libaom_sha256": "73b94258672a62e9ddacc3601a9e8640a6e09d362710711b8f79e13db90b24c0"
+}

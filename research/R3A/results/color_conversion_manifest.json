@@ -1,0 +1,488 @@
+{
+  "duplicate_canonical_sequences": [],
+  "recordings": [
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_A_R1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_A_R2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_A_P1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_A_P2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_B_R1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_B_R2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_B_P1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M02_B_P2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_A_R1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_A_R2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_A_P1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_A_P2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_B_R1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_B_R2"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_B_P1"
+    },
+    {
+      "color_range": "",
+      "color_space": "",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "absent_metadata_fallback_bt601_limited",
+      "recording_id": "M03_B_P2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_A_R1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_A_R2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_A_P1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_A_P2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_B_R1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_B_R2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_B_P1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "true",
+      "decoder_color_range": "pc",
+      "decoder_color_space": "smpte170m",
+      "pix_fmt": "yuvj420p",
+      "range_metadata_source": "decoder_frame",
+      "range_mode": "full",
+      "range_name": "explicit_full_range_bt601",
+      "recording_id": "M05_B_P2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_A_R1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_A_R2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_A_P1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_A_P2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_B_R1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_B_R2"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_B_P1"
+    },
+    {
+      "color_range": "tv",
+      "color_space": "bt709",
+      "container_range_conflict": "false",
+      "decoder_color_range": "",
+      "decoder_color_space": "",
+      "pix_fmt": "yuv420p",
+      "range_metadata_source": "container_stream",
+      "range_mode": "limited",
+      "range_name": "explicit_limited_range_bt601",
+      "recording_id": "M07_B_P2"
+    }
+  ],
+  "rule": "explicit full range is not scaled as limited; absent metadata uses documented BT.601 limited fallback; a container yuvj-plus-limited conflict uses the decoded picture color range and does not switch the registered BT.601 coefficients",
+  "synthetic_patch_report": {
+    "cases": [
+      {
+        "actual_rgb": [
+          0,
+          0,
+          0
+        ],
+        "expected_rgb": [
+          0,
+          0,
+          0
+        ],
+        "mode": "limited",
+        "name": "limited_black",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          255,
+          255,
+          255
+        ],
+        "expected_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mode": "limited",
+        "name": "limited_white",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          0,
+          0,
+          0
+        ],
+        "expected_rgb": [
+          0,
+          0,
+          0
+        ],
+        "mode": "full",
+        "name": "full_black",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          255,
+          255,
+          255
+        ],
+        "expected_rgb": [
+          255,
+          255,
+          255
+        ],
+        "mode": "full",
+        "name": "full_white",
+        "pass": true
+      },
+      {
+        "actual_rgb": {
+          "full": [
+            218,
+            104,
+            15
+          ],
+          "limited": [
+            233,
+            103,
+            1
+          ]
+        },
+        "expected_rgb": "different",
+        "mode": "both",
+        "name": "colored_full_differs_from_limited",
+        "pass": true
+      },
+      {
+        "actual_rgb": [
+          128,
+          128,
+          128
+        ],
+        "expected_rgb": [
+          128,
+          128,
+          128
+        ],
+        "mode": "full",
+        "name": "full_neutral_midgray",
+        "pass": true
+      }
+    ],
+    "pass": true
+  }
+}

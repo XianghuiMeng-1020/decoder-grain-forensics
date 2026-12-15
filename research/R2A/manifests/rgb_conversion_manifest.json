@@ -1,0 +1,19 @@
+{
+  "chroma_upsampling": "nearest replication, each chroma sample fills a top-left-aligned 2x2 luma block",
+  "clipping": "clip to 0..255 after rounding",
+  "coefficients": {
+    "b_from_cb": 1.772,
+    "g_from_cb": 0.344136,
+    "g_from_cr": 0.714136,
+    "r_from_cr": 1.402,
+    "scale_c": 1.1383928571428572,
+    "scale_y": 1.1643835616438356
+  },
+  "color_matrix": "ITU-R BT.601",
+  "implementation": "research/R2A/src/color.py",
+  "input_range": "limited 8-bit YUV420p, Y nominal 16..235, chroma nominal 16..240, neutral chroma 128",
+  "name": "priv12_r2a_bt601_limited_nearest",
+  "numpy": "2.3.5",
+  "output_range": "full-range 8-bit RGB 0..255",
+  "rounding": "numpy.rint half-to-even, then cast to uint8"
+}

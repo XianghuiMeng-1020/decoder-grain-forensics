@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-07T07:21:09.411685+00:00",
+  "event": "correction_freeze_before_registered_run",
+  "file_count": 15,
+  "historical_r4a_outcomes_already_observed": true,
+  "implementation_zip_bytes": 872224,
+  "implementation_zip_sha256": "11034124ae7d96b1cc03fa71e891a3fa69d4ddfdfd7b1374e620ed8f82e68899",
+  "list_sha256": "62e9e5f9656c67c0895ab698d60eeb2d7a4a26467a0a180712f4ba2e967d9d41",
+  "not_independent_confirmation": true,
+  "not_the_original_prospective_r4a_protocol": true,
+  "original_r4a_c1_freeze_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+  "original_r4a_freeze_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+  "original_r4a_zip_sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+  "original_scientific_output_overwritten": false,
+  "pi_authorized_correction": true,
+  "r4ar_registered_correction_outcomes_observed_at_freeze": false,
+  "stage": "R4AR"
+}

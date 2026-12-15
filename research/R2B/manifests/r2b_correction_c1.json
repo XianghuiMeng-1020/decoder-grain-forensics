@@ -1,0 +1,20 @@
+{
+  "correction_id": "C1",
+  "defect": "The historical R1A grain wrapper rejects sequences longer than 64 frames. The registered R2B encoded sequences contain 96 frames. Opening D01_flat_E0-Q28.mp4 raised: frame count exceeds PRIV12_MAX_FRAMES.",
+  "discovered_after_outcomes": [
+    "native canonical extraction for D01, D04, D07, and D08 at S320 and S640",
+    "native fingerprints and W2 residuals for all eight recordings and both supports",
+    "native_fingerprint_scores.csv, native_frame_scores.csv, and native_baseline_qualification.csv",
+    "D01_flat_E0-Q28.mp4 and its encoder log; no decoder output and no encoded fingerprint had been saved"
+  ],
+  "not_changed": [
+    "spatial supports, frame banks, color rules, PRNU settings, encoder profiles, qualification rules",
+    "historical R1A priv12_grain.h, priv12_grain.c, and libpriv12grain.dylib",
+    "original r2b_frozen_protocol.yaml, r2b_preoutcome_freeze_sha256.txt, and r2b_freeze_event.json"
+  ],
+  "change": "A stage-local decoder library raises only the internal picture capacity from 64 to 128. The public grain-info layout and grain synthesis calls are unchanged. The existing D01_flat_E0-Q28 bitstream is reused rather than re-encoded.",
+  "original_freeze_list_sha256": "755e3da55d12fcd6d0ebb1ed33d7add71ba2a3a15fa35b97d2cf4c182bb9dd3b",
+  "r1a_header_sha256": "0fa045a68d16cd3da00c9acbc13c5c9d7e5dd402109db2fb8cb6ade7f622fd47",
+  "r1a_source_sha256": "b5521532f3deffbcd161c143a9abc86787e6787a1a506cf9c3aeec6f769b51f2",
+  "r1a_dylib_sha256": "980f06d2ec47f815fd73e3fcf6aaa0b90a5540c3db133996feab07bd3cd8f7a5"
+}

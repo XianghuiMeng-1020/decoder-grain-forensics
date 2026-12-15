@@ -1,0 +1,32 @@
+{
+  "branch": "REFERENCE50_PARTIAL_COHORT",
+  "d20_complete_videos": [
+    {
+      "bytes": 84762312,
+      "frames": 2143,
+      "relative_path": "videos/outdoor/D20_V_outdoor_still_0002.mov",
+      "role": "still_calibration"
+    },
+    {
+      "bytes": 64886097,
+      "frames": 2108,
+      "relative_path": "videos/indoor/D20_V_indoor_still_0002.mov",
+      "role": "still_evaluation"
+    },
+    {
+      "bytes": 138704714,
+      "frames": 2145,
+      "relative_path": "videos/outdoor/D20_V_outdoor_move_0002.mov",
+      "role": "move_evaluation"
+    }
+  ],
+  "d20_flat_enrollment": {
+    "bytes": 91184774,
+    "expected_bytes": 146904493,
+    "reason": "Two additional no-progress attempts failed with curl (6) Could not resolve host. The partial file was retained.",
+    "relative_path": "videos/flat/D20_V_flat_still_0001.mov",
+    "status": "partial"
+  },
+  "image_downloads": "research/R6B0R2/results/d20_additional_image_downloads.json",
+  "request_log": "research/R6B0R2/results/d20_video_downloads.json"
+}

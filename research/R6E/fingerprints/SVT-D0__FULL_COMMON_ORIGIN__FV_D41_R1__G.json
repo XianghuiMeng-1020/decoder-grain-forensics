@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D41",
+    "model_id": "LG_V50ThinQ",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D41_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_COMMON_ORIGIN__FV_D41_R1__G.npy",
+    "representation": "G",
+    "sha256": "101a0829edad5d97922cb666a45f6c82b894c6deb5ef0794cdd3449c320d9fd9",
+    "source_sha256": "aea3a40b2de2c0bbad24809942872cbabac08b80856c023ce3d7b1c986052edd"
+  },
+  "source_sha256": "aea3a40b2de2c0bbad24809942872cbabac08b80856c023ce3d7b1c986052edd"
+}

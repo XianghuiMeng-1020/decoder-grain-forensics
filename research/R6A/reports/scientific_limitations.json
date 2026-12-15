@@ -1,0 +1,15 @@
+{
+  "independent_confirmation": false,
+  "limitations": [
+    "This pilot uses previously observed M02 development recordings and is not independent confirmation.",
+    "A positive template match is not proof of AV1 encoding history, camera identity, or complete decoder contamination.",
+    "A negative match is not proof that a video is uncontaminated.",
+    "The template is a codec-conditioned candidate direction, not an estimate of the exact target grain.",
+    "Wrong-schedule ranks are a fixed specificity diagnostic and are not calibrated p-values.",
+    "directional_energy_fraction is the squared projection of the centered fingerprint change onto the template, not the fraction of camera evidence explained.",
+    "J_template is not claimed to equal J_true, and the projected component is not a recovered camera fingerprint.",
+    "Template subtraction is not implemented as a mitigation method.",
+    "Passing the feasibility gates does not establish attribution accuracy or manuscript readiness.",
+    "No new Strong-GO is awarded by this pilot."
+  ]
+}

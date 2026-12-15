@@ -1,0 +1,425 @@
+{
+  "evaluation_status": "NOT_EXECUTED",
+  "failed": [],
+  "mandatory_checks": [
+    {
+      "id": 1,
+      "name": "historical_archive_integrity",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "original_development_immutability",
+      "status": "PASS"
+    },
+    {
+      "detail": "pre-development freeze located, 22 members, hash matched; no retrospective snapshot was created",
+      "id": 3,
+      "name": "implementation_snapshot_recovery",
+      "status": "PASS"
+    },
+    {
+      "detail": "803-row later reconstruction, not an original pre-selection artifact",
+      "id": 4,
+      "name": "complete_source_inventory",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "deterministic_source_selection",
+      "status": "PASS"
+    },
+    {
+      "detail": "50 modal displayed images; 31 historical rejections valid",
+      "id": 6,
+      "name": "d20_image_eligibility",
+      "status": "PASS"
+    },
+    {
+      "detail": "cause A, EXIF orientations 6 and 8",
+      "id": 7,
+      "name": "displayed_orientation_correctness",
+      "status": "PASS"
+    },
+    {
+      "detail": "fingerprint not recomputed",
+      "id": 8,
+      "name": "d06_video_geometry",
+      "status": "PASS"
+    },
+    {
+      "detail": "five scored devices have four distinct recording hashes",
+      "id": 9,
+      "name": "reference_probe_independence",
+      "status": "PASS"
+    },
+    {
+      "detail": "50 eligible images on all six devices; image fingerprints estimated or preserved for the five scored devices",
+      "id": 10,
+      "name": "reference_bank_count",
+      "status": "PASS"
+    },
+    {
+      "detail": "REFERENCE50_PARTIAL_COHORT frozen before external evaluation scores",
+      "id": 11,
+      "name": "resource_branch_freeze",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "known_scale_synthetic_recovery",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "scale_direction",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "six_strip_geometry",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "direct_ncc_agreement",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "name": "known_shift_recovery",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "search_space_accounting",
+      "status": "PASS"
+    },
+    {
+      "detail": "calibration probes used native indices 0 through 9; evaluation probes were not extracted",
+      "id": 18,
+      "name": "frame_selection",
+      "status": "PASS"
+    },
+    {
+      "detail": "evaluation scoring did not start",
+      "id": 19,
+      "name": "calibration_evaluation_separation",
+      "status": "PASS"
+    },
+    {
+      "detail": "thresholds match nextafter of the largest primary-bank different-device calibration score",
+      "id": 20,
+      "name": "frozen_threshold",
+      "status": "PASS"
+    },
+    {
+      "detail": "calibration only; evaluation accounting was not executed",
+      "id": 21,
+      "name": "genuine_impostor_accounting",
+      "status": "PASS"
+    },
+    {
+      "detail": "relation labels are present on calibration rows; evaluation same-model table was not executed",
+      "id": 22,
+      "name": "same_model_accounting",
+      "status": "PASS"
+    },
+    {
+      "id": 23,
+      "name": "undefined_and_tie_handling",
+      "status": "PASS"
+    },
+    {
+      "detail": "Gate D remains NOT_ESTABLISHED because evaluation was not run",
+      "id": 24,
+      "name": "qualification_gate_calculation",
+      "status": "PASS"
+    },
+    {
+      "id": 25,
+      "name": "prospective_freeze_integrity",
+      "status": "PASS"
+    },
+    {
+      "detail": "D02 frame 3 replay exists; D05 frame 1 replay was not executed",
+      "id": 26,
+      "name": "representative_replay",
+      "status": "PASS"
+    },
+    {
+      "detail": "592-row replay max absolute difference 0.0",
+      "id": 27,
+      "name": "r6a2_minimal_interface_regression",
+      "status": "PASS"
+    }
+  ],
+  "note": "Synthetic checks are not empirical device-attribution results. Check 26 records the D02 replay only; the D05 frame-1 replay is NOT_EXECUTED.",
+  "tests": [
+    {
+      "detail": {
+        "display_height": 6,
+        "display_width": 3,
+        "exif_orientation": 6,
+        "stored_height": 3,
+        "stored_width": 6
+      },
+      "name": "native_orientation_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": -1,
+        "defined": true,
+        "evaluated_locations": 3621,
+        "frame_index": 1,
+        "scale": 0.5,
+        "score": 0.9983201300414947,
+        "undefined_blocks": 0,
+        "x": 14,
+        "y": 8
+      },
+      "name": "synthetic_known_scale_transformation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "correct_ncc": 0.9983201300414944,
+        "wrong_ncc": 0.3420105821767721
+      },
+      "name": "correct_scale_direction_interpretation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "region": [
+          3,
+          18,
+          0,
+          40
+        ]
+      },
+      "name": "admissible_reference_region_construction",
+      "passed": true
+    },
+    {
+      "detail": {
+        "heights": [
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ]
+      },
+      "name": "six_strip_geometry",
+      "passed": true
+    },
+    {
+      "detail": {
+        "direct": 0.9999999999999998,
+        "fast": 0.9999999999999998
+      },
+      "name": "ncc_against_direct_numerical_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "placement": [
+          1.0000000000000002,
+          4,
+          7
+        ]
+      },
+      "name": "known_shift_recovery",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 260,
+        "finite": 260
+      },
+      "name": "valid_search_window_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "defined": false,
+        "evaluated_locations": 0,
+        "score": null,
+        "undefined_blocks": 1
+      },
+      "name": "zero_norm_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "first_frame": [
+          0
+        ],
+        "one_frame_diagnostic": [
+          1
+        ],
+        "primary_nine": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "three_frame_prefix": [
+          1,
+          2,
+          3
+        ]
+      },
+      "name": "correct_frame_selection",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": 5,
+        "defined": true,
+        "evaluated_locations": 12,
+        "frame_index": 1,
+        "scale": 0.75,
+        "score": 0.2,
+        "x": 9,
+        "y": 9
+      },
+      "name": "correct_maximum_score_aggregation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "threshold": 0.4000000000000001
+      },
+      "name": "calibration_evaluation_separation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 0.25000000000000006,
+        "threshold": 0.25000000000000006
+      },
+      "name": "frozen_threshold_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "external": [
+          32,
+          8,
+          24
+        ],
+        "full": [
+          72,
+          12,
+          60
+        ]
+      },
+      "name": "genuine_impostor_denominator_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "Apple_iPadMini": [
+          "D20"
+        ],
+        "Apple_iPhone4s": [
+          "D02"
+        ],
+        "Apple_iPhone5c": [
+          "D05",
+          "D14"
+        ],
+        "Apple_iPhone6": [
+          "D06",
+          "D15"
+        ]
+      },
+      "name": "same_model_physical_device_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "second": {
+          "margin": -0.2,
+          "rank": 2,
+          "tie": false,
+          "unique_rank_one": false
+        },
+        "tie": {
+          "margin": 0.0,
+          "rank": 1,
+          "tie": true,
+          "unique_rank_one": false
+        },
+        "unique": {
+          "margin": 0.5,
+          "rank": 1,
+          "tie": false,
+          "unique_rank_one": true
+        }
+      },
+      "name": "correct_rank_and_tie_behavior",
+      "passed": true
+    },
+    {
+      "detail": {
+        "development": true,
+        "external": true,
+        "video": true
+      },
+      "name": "qualification_gate_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sha256": "44ff8088185882f814160792efc04fb181ab78c73daf1c7e0824c2709cd594d5"
+      },
+      "name": "reference_fingerprint_immutability",
+      "passed": true
+    },
+    {
+      "detail": {
+        "score": 0.9973289060429933
+      },
+      "name": "deterministic_representative_replay",
+      "passed": true
+    },
+    {
+      "detail": [
+        0.748,
+        0.749,
+        0.75,
+        0.751,
+        0.752,
+        0.753
+      ],
+      "name": "published_scale_grid_endpoints",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "resource_branch_rule",
+      "passed": true
+    },
+    {
+      "detail": {
+        "development_handoff": true,
+        "preliminary_handoff": true,
+        "r6a2_freeze": true,
+        "r6a2_handoff": true,
+        "r6b0_freeze": true
+      },
+      "name": "historical_archive_identity_r6b0r2",
+      "passed": true
+    }
+  ]
+}

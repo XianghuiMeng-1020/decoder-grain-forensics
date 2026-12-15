@@ -1,0 +1,39 @@
+{
+  "bb_qualified_evaluation": 0,
+  "devices": 8,
+  "different_model_gg_minus_bb_median": 793.8154922062624,
+  "e0_controls": 32,
+  "e0_controls_passed": 32,
+  "elapsed_seconds": 1090.6727216250001,
+  "enrollment_recordings": 16,
+  "evaluation_cells": 72,
+  "evaluation_genuine_cells_per_condition": 12,
+  "evaluation_impostor_cells_per_condition": 60,
+  "evaluation_probe_denominator": 12,
+  "evaluation_same_model_impostor_cells_per_condition": 12,
+  "extra": {
+    "elapsed_seconds": 1090.6727216250001
+  },
+  "failed_tests": [],
+  "generated_utc": "2026-12-06T19:16:50.777844+00:00",
+  "gg_preserves_qualified_evaluation_fixed": 0,
+  "gg_qualified_evaluation": 0,
+  "grain_ncc_equal_seed_median": 0.8396701817241814,
+  "grain_ncc_unequal_seed_median": null,
+  "matched_byte_identical": 32,
+  "matched_recordings": 32,
+  "models": 4,
+  "nn_qualified_evaluation": 5,
+  "probe_recordings": 16,
+  "residual_ncc_equal_seed_median": 0.6424248610311418,
+  "same_model_gg_minus_bb_median": 653.0374861043503,
+  "status": "R3A_COMPLETE_PENDING_PI_AUDIT",
+  "strict_degradation_witnesses_evaluation_fixed": 0,
+  "test_harness_correction": {
+    "defect": "check 27 referenced sha256_file without importing it",
+    "event": "correction_freeze_C2",
+    "pre_c2_handoff_sha256": "1798fa6057b30b4ea443a30e467ffe265ac445930d190f43e79628695c895a41",
+    "pre_c2_status": "R3A_IMPLEMENTATION_BLOCKED",
+    "scientific_tables_recomputed": false
+  }
+}

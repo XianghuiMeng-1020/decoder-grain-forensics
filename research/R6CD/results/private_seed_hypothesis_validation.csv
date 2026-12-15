@@ -1,0 +1,13 @@
+recording_id,profile,order_agreement,multiset_agreement,unique_seeds,repeated_seed_states,missing_from_recurrence,grain_present_frames,validated_after_inference_seal
+FV_D04_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D04_P1,SVT-D1,true,true,96,0,0,96,true
+FV_D10_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D10_P1,SVT-D1,true,true,96,0,0,96,true
+FV_D19_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D19_P1,SVT-D1,true,true,96,0,0,96,true
+FV_D23_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D23_P1,SVT-D1,true,true,96,0,0,96,true
+FV_D15_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D15_P1,SVT-D1,true,true,96,0,0,96,true
+FV_D39_R1,SVT-D1,true,true,96,0,0,96,true
+FV_D39_P1,SVT-D1,true,true,96,0,0,96,true

@@ -1,0 +1,265 @@
+{
+  "H1_external_decoder_associated_evidence": {
+    "FULL_CENTER": {
+      "different_device_delta_median": 16.878717008282926,
+      "different_model_delta_median": 16.878717008282926,
+      "different_model_n": 24,
+      "joint_at_100": {
+        "different_model_impostor": {
+          "joint": 8,
+          "n": 24
+        },
+        "genuine": {
+          "joint": 2,
+          "n": 6
+        },
+        "same_model_impostor": {
+          "joint": 3,
+          "n": 6
+        }
+      },
+      "n": 30,
+      "positive_deltas": 25,
+      "same_model_delta_median": 132.77886562416606,
+      "same_model_n": 6
+    },
+    "FULL_COMMON_ORIGIN": {
+      "different_device_delta_median": 141.95830883095346,
+      "different_model_delta_median": 141.95830883095346,
+      "different_model_n": 24,
+      "joint_at_100": {
+        "different_model_impostor": {
+          "joint": 12,
+          "n": 24
+        },
+        "genuine": {
+          "joint": 2,
+          "n": 6
+        },
+        "same_model_impostor": {
+          "joint": 3,
+          "n": 6
+        }
+      },
+      "n": 30,
+      "positive_deltas": 30,
+      "same_model_delta_median": 234.94327508700184,
+      "same_model_n": 6
+    }
+  },
+  "H2_dual_sided_dependence": {
+    "DELIVERY_CENTER": {
+      "median_BB": -0.002192260849040605,
+      "median_BG": 0.06959441121170877,
+      "median_GB": 0.0015987987835903701,
+      "median_GG": 0.2587856710320583
+    },
+    "FULL_CENTER": {
+      "median_BB": 0.03180562292831674,
+      "median_BG": 0.009458807667590503,
+      "median_GB": 0.015663903051349782,
+      "median_GG": 16.54675809636435
+    },
+    "FULL_CENTER_HALF": {
+      "median_BB": -0.05139197643661564,
+      "median_BG": -0.024283961327483873,
+      "median_GB": -0.01737783985450658,
+      "median_GG": -0.002005925729764271
+    },
+    "FULL_COMMON_ORIGIN": {
+      "median_BB": -0.04868389258001515,
+      "median_BG": -0.006586100182264692,
+      "median_GB": -0.056832783699214795,
+      "median_GG": 141.76755176134637
+    }
+  },
+  "H3_joint_component_ratios_for_GG_at_least_100": [
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9438509536448529,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D10",
+      "signed_cdd_over_cgg": 0.9616803819904726
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9518979422815065,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D10",
+      "signed_cdd_over_cgg": 1.0532222579678499
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9896595110787084,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 0.993420605888248
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9474107496178448,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D10",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 0.9654178235629094
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9067222356792239,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 1.1073266803579376
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9485164965210797,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D39",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 1.0468860474516533
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9489561064011202,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D23",
+      "signed_cdd_over_cgg": 1.0568473096491027
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9841117273825483,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D23",
+      "signed_cdd_over_cgg": 0.9986878877942883
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9776656509823697,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 1.0158755965571067
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9582773670252688,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 0.9847444948611058
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.867124292397966,
+      "condition": "FULL_CENTER",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 0.9174545638433097
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.8568696682988589,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D10",
+      "signed_cdd_over_cgg": 1.1751605054046703
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.984981842321719,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D10",
+      "signed_cdd_over_cgg": 0.9857178362091463
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.8814481487512318,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D10",
+      "signed_cdd_over_cgg": 0.884705367489496
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9624948720682561,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 1.0237652773054542
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9525835472738963,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 1.033711998377205
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9494894624110273,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D15",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 0.9705112686929256
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.945507036402661,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D39",
+      "reference_device": "FV_D19",
+      "signed_cdd_over_cgg": 1.0460534217653894
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9858131818368516,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D23",
+      "signed_cdd_over_cgg": 1.002576139075693
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9679709802738877,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D23",
+      "signed_cdd_over_cgg": 1.0342211601533138
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9697754158449147,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D15",
+      "signed_cdd_over_cgg": 1.016960406600927
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9617537276612553,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D15",
+      "signed_cdd_over_cgg": 0.9617537276612554
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9730650734204022,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D15",
+      "signed_cdd_over_cgg": 1.0198450978354219
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9678750911491116,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D04",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 0.970766432691506
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.9608090750705969,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D19",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 1.0400474904875863
+    },
+    {
+      "bounded_abs_cdd_over_component_sum": 0.8945923765904117,
+      "condition": "FULL_COMMON_ORIGIN",
+      "probe_device": "FV_D23",
+      "reference_device": "FV_D39",
+      "signed_cdd_over_cgg": 0.9384293004409516
+    }
+  ],
+  "H4_processing_boundaries": "see processing_boundary_results.csv",
+  "H5_availability": "modes A/B/C/D for direct AV1 and A/D for delivery; input-level masking tested separately",
+  "cells_are_not_independent_devices": true,
+  "cfea_is_not_claimed_as_a_better_classifier": true,
+  "thresholds_are_diagnostic": true
+}

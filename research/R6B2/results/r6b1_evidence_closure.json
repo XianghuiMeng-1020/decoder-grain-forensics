@@ -1,0 +1,96 @@
+{
+  "all_local_matches": true,
+  "archives": {
+    "01_records": {
+      "bytes": null,
+      "exists": false,
+      "expected": "6b5e0af7a7fd903d27c806d25555c8545ddf675aab1ace7caf52da0c62d35993",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_01_records.zip",
+      "sha256": null,
+      "uploaded_to_pi": true
+    },
+    "02_fingerprints": {
+      "bytes": null,
+      "exists": false,
+      "expected": "1b8ae7047d955b589a61b6fbaeaf23357c012fd3430ea2d4108aec01fb7acdbc",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_02_fingerprints.zip",
+      "sha256": null,
+      "uploaded_to_pi": true
+    },
+    "03_bitstreams": {
+      "bytes": null,
+      "exists": false,
+      "expected": "56c36c555cd5a1c7fe557942ab45f7f402ce33308985214b4fa26101b44f41b7",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_03_bitstreams.zip",
+      "sha256": null,
+      "uploaded_to_pi": false
+    },
+    "04_bitstreams": {
+      "bytes": null,
+      "exists": false,
+      "expected": "8ea0e29ed2e810d6b9b3c94066cd9e019a6a2cf41f3d8f288082f2d647f902a0",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_04_bitstreams.zip",
+      "sha256": null,
+      "uploaded_to_pi": true
+    },
+    "05_replay": {
+      "bytes": null,
+      "exists": false,
+      "expected": "9bd088d99f652afe6c19f8780a4fde2991e8eeb68edb8cc5355dc8c29fba39ec",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_05_replay.zip",
+      "sha256": null,
+      "uploaded_to_pi": true
+    },
+    "06_replay": {
+      "bytes": null,
+      "exists": false,
+      "expected": "809fd1a739c9a01787890d7abbd3d2f2661050e1366a04c62c73c1e6ecfbe61f",
+      "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_06_replay.zip",
+      "sha256": null,
+      "uploaded_to_pi": false
+    }
+  },
+  "audit": {
+    "coordinates_ok": 144,
+    "identity_ok": 144,
+    "max_identity_abs": 8.673617379884035e-19,
+    "records": 144,
+    "reproduced": 144
+  },
+  "audit_mismatch_count": 0,
+  "full_archive": {
+    "bytes": 1732421988,
+    "expected": "f49b0874b170da0b540f9fb89ae4e05b9a51369f8d4b02d087f3869ea5ba774a",
+    "matches": true,
+    "path": "PRIV12_R6B1_PI_HANDOFF.zip",
+    "sha256": "f49b0874b170da0b540f9fb89ae4e05b9a51369f8d4b02d087f3869ea5ba774a"
+  },
+  "historical_identity_ok": true,
+  "limitation": "The six split review zips are not on the Desktop. Their membership was recovered from the original size-ordered packing rule and the unsplit archive central directory. Payloads were not rewritten.",
+  "manifest_entries": 52887,
+  "missing_bitstreams": 38,
+  "missing_members": 87,
+  "missing_replay_arrays": 49,
+  "pi_audit_scope": "The prior PI audit did not independently re-extract every W2 residual or rerun every complete spatial search.",
+  "plan_counts": [
+    52702,
+    6,
+    38,
+    34,
+    59,
+    49
+  ],
+  "plan_matches_recorded_split": true,
+  "provenance": {
+    "current_log_differs_from_frozen_copy": true,
+    "current_log_sha256": "0736470bc2eda485dce56366155bdf00c2d935efe86e730520ea2d0497e695a9",
+    "freeze_file_sha256": "441447299fccda214c494ee31ab4189e550168a933df15723feddaebdaa0a7e2",
+    "freeze_sha256": "441447299fccda214c494ee31ab4189e550168a933df15723feddaebdaa0a7e2",
+    "frozen_log_members": {
+      "research/R6B1/logs/r6b1_execution.log": "3577b04baefb0605bb96d40f829be7b32b9b83f62bd41538f34db92cfac43185"
+    },
+    "scientific_identity": "The freeze digest identifies the implementation archived before R6B1 scores. The execution log is mutable provenance and is not that identity."
+  },
+  "received_members": 52800,
+  "split_archives_present": false
+}

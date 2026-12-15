@@ -1,0 +1,39 @@
+{
+  "R6A": {
+    "expected": "e90aaa2448e350fae1a1df18b1048ff239088cff135fd232e5ddd596f483b01f"
+  },
+  "R6A2": {
+    "expected": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+  },
+  "R6A2_zip": {
+    "exists": true,
+    "path": "PRIV12_R6A2_PI_HANDOFF.zip",
+    "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+  },
+  "R6A_zip": {
+    "exists": true,
+    "path": "PRIV12_R6A_PI_HANDOFF.zip",
+    "sha256": "e90aaa2448e350fae1a1df18b1048ff239088cff135fd232e5ddd596f483b01f"
+  },
+  "R6B0R3": {
+    "expected": "0ec337488c8346b54d79b78560a3505e3617fd464d05f8b76f654686ef99d9e0"
+  },
+  "R6B0R3_zip": {
+    "exists": false,
+    "path": "outputs/export/PRIV12_R6B0R3_PI_HANDOFF.zip",
+    "sha256": null
+  },
+  "R6B1_01": {
+    "exists": false,
+    "path": "outputs/export/PRIV12_R6B1_PI_HANDOFF_01_records.zip",
+    "sha256": null
+  },
+  "R6B1_freeze": {
+    "expected": "441447299fccda214c494ee31ab4189e550168a933df15723feddaebdaa0a7e2"
+  },
+  "R6B1_freeze_file": {
+    "exists": true,
+    "path": "research/R6B1/r6b1_frozen_implementation.zip",
+    "sha256": "441447299fccda214c494ee31ab4189e550168a933df15723feddaebdaa0a7e2"
+  }
+}

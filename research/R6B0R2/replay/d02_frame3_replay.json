@@ -1,0 +1,66 @@
+[
+  {
+    "best": {
+      "block_index": 2,
+      "defined": true,
+      "evaluated_locations": 4294728,
+      "frame_index": 3,
+      "scale": 0.751,
+      "score": 0.011077719524006583,
+      "undefined_blocks": 0,
+      "x": 682,
+      "y": 1057
+    },
+    "probe": "D02 still_evaluation frame 3",
+    "reference_artifact": "research/R6B0R2/fingerprints/references/D02_image_50.npy",
+    "reference_device": "D02",
+    "reference_sha256": "e39ac43727833ec9ad0b8a2df589ffd9e060cf8d8dc37f5402c5a36df032809f",
+    "scale_grid": [
+      0.748,
+      0.749,
+      0.75,
+      0.751,
+      0.752,
+      0.753
+    ],
+    "strip_count": 6
+  },
+  {
+    "best": {
+      "block_index": 2,
+      "defined": true,
+      "evaluated_locations": 2982084,
+      "frame_index": 3,
+      "scale": 0.705,
+      "score": 0.009402420876069364,
+      "undefined_blocks": 0,
+      "x": 168,
+      "y": 769
+    },
+    "probe": "D02 still_evaluation frame 3",
+    "reference_artifact": "research/R6B0R2/fingerprints/references/D06_image_50.npy",
+    "reference_device": "D06",
+    "reference_sha256": "1f1340726c6f01dc66fa713560bd16a3c74ca35f9caf99c1bc35058a80c01709",
+    "scale_grid": [
+      0.696,
+      0.697,
+      0.698,
+      0.699,
+      0.7,
+      0.701,
+      0.702,
+      0.703,
+      0.704,
+      0.705,
+      0.706,
+      0.707,
+      0.708,
+      0.709,
+      0.71,
+      0.711,
+      0.712,
+      0.713
+    ],
+    "strip_count": 6
+  }
+]

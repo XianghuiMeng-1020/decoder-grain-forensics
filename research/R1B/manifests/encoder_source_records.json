@@ -1,0 +1,90 @@
+{
+  "libaom_3_12_1": {
+    "files": [
+      {
+        "behavior": "after copying parameters for a shown non-show-existing grain frame, adds 3381 and replaces 0 with 7391",
+        "function": "av1_finalize_encoded_frame",
+        "lines": "1201-1215",
+        "path": "av1/encoder/encoder_utils.c",
+        "sha256": "6ca2ab27ec51ed0ddb9baf69a0d34e071b6c590c544f6993ae89e02065ba84c1"
+      },
+      {
+        "behavior": "preserves an incoming seed and sets a zero seed to 7391 after a noise estimate",
+        "function": "aom_denoise_and_model_run",
+        "lines": "1157-1159,1679-1680",
+        "path": "av1/encoder/noise_model.c",
+        "sha256": "1affa41ed6d45e261d0a55ebcca4cf6000db49000f123af64fe3f058f08e68aa"
+      },
+      {
+        "behavior": "rand path is used only for AOM_CONTENT_FILM and is not the registered profile",
+        "function": "set_grain_syn_params",
+        "lines": "3126-3130,3268",
+        "path": "av1/encoder/encoder.c",
+        "sha256": "338301d5ffe7b1f6e44fa49cb76c853dda8c631bc3d3d6f0ab0d2d407b4ac67a"
+      },
+      {
+        "behavior": "writes the 16-bit seed when apply_grain is set and does not advance it",
+        "function": "write_film_grain_params",
+        "lines": "2536",
+        "path": "av1/encoder/bitstream.c",
+        "sha256": "a7996ff795b4ba9bdf2b5647d18ac4b19524cac94f6cdae22c5b0c16c2a25933"
+      }
+    ],
+    "implementation": "libaom",
+    "license": "BSD-2-Clause and AOMedia Patent License 1.0",
+    "official_url": "https://aomedia.googlesource.com/aom/",
+    "retrieval_note": "googlesource timed out; files retrieved from the v3.12.1 tag of https://github.com/m-ab-s/aom",
+    "role": "installed encoder via aomenc; FFmpeg was built without libaom-av1",
+    "tag": "v3.12.1",
+    "version": "3.12.1"
+  },
+  "svt_2_3_0": {
+    "files": [
+      {
+        "behavior": "initializes film_grain_random_seed to 7391",
+        "function": "svt_sequence_control_set_ctor",
+        "lines": "71",
+        "path": "Source/Lib/Globals/sequence_control_set.c",
+        "sha256": "85dc0dd79a45e1e1a8195f7ef5da29a838aa6833eda3f9169cd020770f239ca0"
+      },
+      {
+        "behavior": "same copy-then-add-3381 rule as 4.0.1",
+        "function": "assign_film_grain_random_seed",
+        "lines": "305-311",
+        "path": "Source/Lib/Encoder/src/resource_coordination_process.c",
+        "sha256": "52df3564d48005812d838a3b4d05fbae7f7b4a4a38f17e5a009bb8219344bd4c"
+      }
+    ],
+    "implementation": "SVT-AV1",
+    "license": "BSD-2-Clause and AOMedia Patent License 1.0",
+    "official_url": "https://github.com/AOMediaCodec/SVT-AV1",
+    "role": "historical source inspection only; binary not built",
+    "tag": "v2.3.0",
+    "version": "2.3.0"
+  },
+  "svt_4_0_1": {
+    "commit": "4ae9272b588a05ee6e77a43e8dfdac05f54c4ff0",
+    "files": [
+      {
+        "behavior": "initializes film_grain_random_seed to 7391",
+        "function": "svt_sequence_control_set_ctor",
+        "lines": "74",
+        "path": "Source/Lib/Globals/sequence_control_set.c",
+        "sha256": "8e719474c31a32ab28f04c793d9f3cfe8d02162b87408cad45580020187d46ba"
+      },
+      {
+        "behavior": "copies the uint16 seed, then adds 3381, and replaces a wrapped 0 with 7391",
+        "function": "assign_film_grain_random_seed",
+        "lines": "279-285",
+        "path": "Source/Lib/Encoder/src/resource_coordination_process.c",
+        "sha256": "7cdd84d324d9369b631b1ab66e2fca0a55bfe5ae72e67c91e543bb0a9b52fd31"
+      }
+    ],
+    "implementation": "SVT-AV1",
+    "license": "BSD-2-Clause and AOMedia Patent License 1.0",
+    "official_url": "https://github.com/AOMediaCodec/SVT-AV1",
+    "role": "installed encoder",
+    "tag": "v4.0.1",
+    "version": "4.0.1"
+  }
+}

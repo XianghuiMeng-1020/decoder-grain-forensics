@@ -1,0 +1,10 @@
+R2B reproduction
+
+Environment: the workspace virtualenv Python, NumPy, SciPy, PyWavelets, matplotlib, ffmpeg 8.0.1 with SVT-AV1 Encoder Lib v4.0.1, and the R1A dav1d grain wrapper.
+PRNU: polimi-ispl/prnu-python commit 91e1585a39287e26f9e770b71cf9124c35d9248d, including the documented NumPy 2 inten_scale float64 patch.
+Do not change the frozen files listed in manifests/r2b_preoutcome_freeze_sha256.txt.
+Command from the workspace:
+  PYTHONPATH=research/R2B/src .venv/bin/python -m r2b.pipeline
+
+Re-running reuses an output only when its input hash and freeze hash match. It does not overwrite a completed conflicting output.
+Representative replay is executed by r2b.replay after the registered arrays exist.

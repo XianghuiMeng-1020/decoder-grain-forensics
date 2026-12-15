@@ -1,0 +1,237 @@
+{
+  "applicability_groups": [
+    {
+      "condition": "PRIMARY_PRECROP",
+      "count": 50,
+      "dataset": "R3A",
+      "flagged": 46,
+      "fraction": 0.92
+    },
+    {
+      "condition": "PRECROP_CENTER",
+      "count": 20,
+      "dataset": "R4B",
+      "flagged": 19,
+      "fraction": 0.95
+    },
+    {
+      "condition": "FULL_CENTER",
+      "count": 13,
+      "dataset": "R4B",
+      "flagged": 12,
+      "fraction": 0.9230769230769231
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "count": 24,
+      "dataset": "R4B",
+      "flagged": 24,
+      "fraction": 1.0
+    },
+    {
+      "condition": "FULL_CENTER_HALF",
+      "count": 0,
+      "dataset": "R4B",
+      "flagged": 0,
+      "fraction": null
+    },
+    {
+      "condition": "DELIVERY_CENTER",
+      "count": 0,
+      "dataset": "R4B",
+      "flagged": 0,
+      "fraction": null
+    },
+    {
+      "condition": "FULL_CENTER",
+      "count": 11,
+      "dataset": "R5",
+      "flagged": 11,
+      "fraction": 1.0
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "count": 15,
+      "dataset": "R5",
+      "flagged": 15,
+      "fraction": 1.0
+    },
+    {
+      "condition": "FULL_CENTER_HALF",
+      "count": 0,
+      "dataset": "R5",
+      "flagged": 0,
+      "fraction": null
+    },
+    {
+      "condition": "DELIVERY_CENTER",
+      "count": 0,
+      "dataset": "R5",
+      "flagged": 0,
+      "fraction": null
+    }
+  ],
+  "baseline_median_absolute_error_on_gate_d_group": {
+    "B1": 2338.3166655337836,
+    "B2": 2338.3017924928217,
+    "B3": 196.8691288168684,
+    "B4": 2338.300531777284,
+    "B5": 40.61313345410224,
+    "template": 571.9270162335395
+  },
+  "cfea_modified": false,
+  "development_devices_not_in_primary_gates": [
+    "M02_A",
+    "M02_B"
+  ],
+  "discrimination": {
+    "competing_high_score_negative_cases": 0,
+    "practical_discrimination_evidence": "insufficient",
+    "pre_registered_insufficiency_below": 5
+  },
+  "e0_alias_count": 124,
+  "e0_supported_on_primary_evaluation": 0,
+  "elapsed_seconds": 68.10138212500897,
+  "evaluation_devices": [
+    "M03_A",
+    "M03_B",
+    "M05_A",
+    "M05_B",
+    "M07_A",
+    "M07_B"
+  ],
+  "freeze_sha256": "adc01fbf5779c42c68f814d12c37b6423aeb7d404fb317b7af4e02cd98e29673",
+  "gate_c_median_energy": 0.4448538380825837,
+  "gate_c_positive": 18,
+  "gate_d_group": {
+    "count": 50,
+    "flagged": 46,
+    "found": 50,
+    "fraction": 0.92
+  },
+  "gate_d_median_relative": 0.22949708554961545,
+  "gate_e_groups": [
+    {
+      "condition": "FULL_CENTER",
+      "count": 13,
+      "dataset": "R4B",
+      "flagged": 12,
+      "found": 13,
+      "fraction": 0.9230769230769231
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "count": 24,
+      "dataset": "R4B",
+      "flagged": 24,
+      "found": 24,
+      "fraction": 1.0
+    },
+    {
+      "condition": "FULL_CENTER",
+      "count": 11,
+      "dataset": "R5",
+      "flagged": 11,
+      "found": 11,
+      "fraction": 1.0
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "count": 15,
+      "dataset": "R5",
+      "flagged": 15,
+      "found": 15,
+      "fraction": 1.0
+    }
+  ],
+  "gates": {
+    "A": {
+      "passed": true
+    },
+    "B": {
+      "passed": true
+    },
+    "C": {
+      "passed": true
+    },
+    "D": {
+      "passed": true
+    },
+    "E": {
+      "passed": true
+    },
+    "F": {
+      "passed": true
+    }
+  },
+  "grain_off_supported": 0,
+  "grain_on_supported": 16,
+  "handoff_bytes": 47799318,
+  "handoff_sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f",
+  "historical_cfea_outcomes_already_observed": true,
+  "independent_confirmation": false,
+  "independent_grain_off_recordings": 152,
+  "join_label_disagreements": 0,
+  "join_max_abs": 0.0,
+  "join_missing": 0,
+  "limitations": [
+    "Historical CFEA outcomes on these cohorts were already observed. R6A2 is technical validation, not untouched independent confirmation.",
+    "The 0.05 support threshold is a development-stage internal screening rule. It is not a calibrated forensic threshold, likelihood ratio, or population false-positive rate.",
+    "Wrong-schedule and phase-randomized controls are fixed specificity diagnostics. They are not calibrated p-values.",
+    "A supported template match is not proof of AV1 history, camera identity, or complete decoder contamination.",
+    "Failure to establish template support is not proof that a video is uncontaminated.",
+    "The projected component is an observed fingerprint component aligned with a registered codec-generated direction. It is not recovered camera noise and it is not removed from the media.",
+    "CFEA uses grain-on and grain-off counterparts that observed-only inference does not receive. A smaller template error does not make CCEV a replacement for CFEA.",
+    "The empirical development baseline uses six previously observed M02 counterfactuals. It is not the CCEV template and it is not resized onto other geometries.",
+    "FULL_CENTER_HALF applies 2x2 area averaging separately to the rendered fixture and the neutral base. Absolute PCE values from 640x384 and 320x192 are not interchangeable.",
+    "DELIVERY_CENTER reuses the upstream full-resolution center-crop template as a hypothesis about retained structure. It is an exploratory persistence diagnostic.",
+    "S1/S2 changes both codec coordinates and pictured content. It does not isolate a pure coordinate effect.",
+    "FloreView and VISION were released by the same University of Florence research group. They are separate acquisitions, not collections by different institutions.",
+    "E0 grain-disabled files that are byte-identical to grain-off files are aliases, not additional independent negative recordings.",
+    "Information separation is an interface and phase gate. It is not an adversarially secure operating-system sandbox.",
+    "No manuscript readiness is awarded by this stage."
+  ],
+  "mandatory_delivery_pair": {
+    "high_score_codec_template_support": false,
+    "historical_fixed_label": "NO_REGISTERED_CROSSING",
+    "historical_ordinary_peak_pce": {
+      "BB": "111.35902551099305",
+      "BG": "100.49251087818168",
+      "GB": "119.59786463379089",
+      "GG": "101.22302508958246"
+    },
+    "j_template_h0": 2.3709511302113375,
+    "j_template_hgg": -0.006884657951966251,
+    "label": "NO_REGISTERED_CROSSING",
+    "pce_h0": 0.04130060345019656,
+    "pce_peak": 101.22302508958246,
+    "peak_shift_x": null,
+    "peak_shift_y": null,
+    "present": true,
+    "support_probe": null,
+    "support_reference": null
+  },
+  "native_supported": 0,
+  "packages": {
+    "PRIV12_R6A2_PI_HANDOFF.zip": {
+      "bytes": 47799318,
+      "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+    },
+    "PRIV12_R6A2_TEMPLATE_BANK_FULL.zip": {
+      "bytes": 429289464,
+      "sha256": "bd3c6e40a9fd4784958904e4fd236517294697dae5e4190e206bd1ca5e07d782"
+    },
+    "PRIV12_R6A2_TEMPLATE_BANK_PRECROP.zip": {
+      "bytes": 123890752,
+      "sha256": "1f0bc13acccbcbdef8c2583ff0ccc119e132f7b8c466bd359ea04f3797319f20"
+    }
+  },
+  "primary_evaluation_banks": 18,
+  "publication_readiness_awarded": false,
+  "spearman_pce_versus_absolute_true": 0.7466506602641055,
+  "spearman_template_versus_true": 0.9863625450180071,
+  "stage": "R6A2",
+  "status": "R6A2_TECHNICAL_GATES_PASS_PENDING_PI_AUDIT",
+  "tests_executed": 27,
+  "tests_passed": 27
+}

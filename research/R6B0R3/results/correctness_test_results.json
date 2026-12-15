@@ -1,0 +1,411 @@
+{
+  "empirical_gate_d": "PASS",
+  "failed": [],
+  "mandatory_checks": [
+    {
+      "id": 1,
+      "name": "historical_archive_identities",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "original_calibration_immutability",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "gate_independence",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "d20_natural_sources",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "d20_fifty_image_bank",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "name": "source_selection_independence",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "displayed_geometry",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "reference_fingerprint_immutability",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "cache_key_completeness",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "five_device_cache_not_six_device_matrix",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "expected_comparison_accounting",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "threshold_reconstruction",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "calibration_freeze_before_evaluation",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "six_strip_geometry",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "scale_grid",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "name": "primary_frame_selection",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "full_candidate_ranking",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "external_submatrix_ranking",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "genuine_impostor_denominators",
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "name": "undefined_and_tie_handling",
+      "status": "PASS"
+    },
+    {
+      "id": 21,
+      "name": "gate_d_calculation",
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "name": "prospective_freeze_integrity",
+      "status": "PASS"
+    },
+    {
+      "id": 23,
+      "name": "representative_replay",
+      "status": "PASS"
+    },
+    {
+      "id": 24,
+      "name": "r6a2_minimal_interface",
+      "status": "PASS"
+    }
+  ],
+  "tests": [
+    {
+      "detail": {
+        "display_height": 6,
+        "display_width": 3,
+        "exif_orientation": 6,
+        "stored_height": 3,
+        "stored_width": 6
+      },
+      "name": "native_orientation_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": -1,
+        "defined": true,
+        "evaluated_locations": 3621,
+        "frame_index": 1,
+        "scale": 0.5,
+        "score": 0.9983201300414947,
+        "undefined_blocks": 0,
+        "x": 14,
+        "y": 8
+      },
+      "name": "synthetic_known_scale_transformation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "correct_ncc": 0.9983201300414944,
+        "wrong_ncc": 0.3420105821767721
+      },
+      "name": "correct_scale_direction_interpretation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "region": [
+          3,
+          18,
+          0,
+          40
+        ]
+      },
+      "name": "admissible_reference_region_construction",
+      "passed": true
+    },
+    {
+      "detail": {
+        "heights": [
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ]
+      },
+      "name": "six_strip_geometry",
+      "passed": true
+    },
+    {
+      "detail": {
+        "direct": 0.9999999999999998,
+        "fast": 0.9999999999999998
+      },
+      "name": "ncc_against_direct_numerical_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "placement": [
+          1.0000000000000002,
+          4,
+          7
+        ]
+      },
+      "name": "known_shift_recovery",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 260,
+        "finite": 260
+      },
+      "name": "valid_search_window_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "defined": false,
+        "evaluated_locations": 0,
+        "score": null,
+        "undefined_blocks": 1
+      },
+      "name": "zero_norm_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "first_frame": [
+          0
+        ],
+        "one_frame_diagnostic": [
+          1
+        ],
+        "primary_nine": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "three_frame_prefix": [
+          1,
+          2,
+          3
+        ]
+      },
+      "name": "correct_frame_selection",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": 5,
+        "defined": true,
+        "evaluated_locations": 12,
+        "frame_index": 1,
+        "scale": 0.75,
+        "score": 0.2,
+        "x": 9,
+        "y": 9
+      },
+      "name": "correct_maximum_score_aggregation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "threshold": 0.4000000000000001
+      },
+      "name": "calibration_evaluation_separation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 0.25000000000000006,
+        "threshold": 0.25000000000000006
+      },
+      "name": "frozen_threshold_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "external": [
+          32,
+          8,
+          24
+        ],
+        "full": [
+          72,
+          12,
+          60
+        ]
+      },
+      "name": "genuine_impostor_denominator_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "Apple_iPadMini": [
+          "D20"
+        ],
+        "Apple_iPhone4s": [
+          "D02"
+        ],
+        "Apple_iPhone5c": [
+          "D05",
+          "D14"
+        ],
+        "Apple_iPhone6": [
+          "D06",
+          "D15"
+        ]
+      },
+      "name": "same_model_physical_device_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "second": {
+          "margin": -0.2,
+          "rank": 2,
+          "tie": false,
+          "unique_rank_one": false
+        },
+        "tie": {
+          "margin": 0.0,
+          "rank": 1,
+          "tie": true,
+          "unique_rank_one": false
+        },
+        "unique": {
+          "margin": 0.5,
+          "rank": 1,
+          "tie": false,
+          "unique_rank_one": true
+        }
+      },
+      "name": "correct_rank_and_tie_behavior",
+      "passed": true
+    },
+    {
+      "detail": {
+        "development": true,
+        "external": true,
+        "video": true
+      },
+      "name": "qualification_gate_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sha256": "44ff8088185882f814160792efc04fb181ab78c73daf1c7e0824c2709cd594d5"
+      },
+      "name": "reference_fingerprint_immutability",
+      "passed": true
+    },
+    {
+      "detail": {
+        "score": 0.9973289060429933
+      },
+      "name": "deterministic_representative_replay",
+      "passed": true
+    },
+    {
+      "detail": [
+        0.748,
+        0.749,
+        0.75,
+        0.751,
+        0.752,
+        0.753
+      ],
+      "name": "published_scale_grid_endpoints",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "image_video_gate_independence",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "eleven_new_calibration_cells",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "five_device_cache_identity",
+      "passed": true
+    },
+    {
+      "detail": {
+        "grid": [
+          0.748,
+          0.749,
+          0.75,
+          0.751,
+          0.752,
+          0.753
+        ]
+      },
+      "name": "registered_scale_endpoints",
+      "passed": true
+    },
+    {
+      "detail": {},
+      "name": "six_strip_coverage",
+      "passed": true
+    }
+  ]
+}

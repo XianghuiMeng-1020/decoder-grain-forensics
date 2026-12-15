@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "native_displayed_crop",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D36",
+    "model_id": "Xiaomi_RedmiNote9",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D36_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D36_R1__N.npy",
+    "representation": "N",
+    "sha256": "9ee0bd98e408b5bd70abde0d811531c218cd417d3bbb90ad1aaad31d5b10b2ac",
+    "source_sha256": "13968b90fe6fd9e462b114a763494d1f17ee0546d3bd8341438fafe86cc38c11"
+  },
+  "source_sha256": "13968b90fe6fd9e462b114a763494d1f17ee0546d3bd8341438fafe86cc38c11"
+}

@@ -1,0 +1,19 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "confirmation",
+    "condition": "FULL_COMMON_ORIGIN",
+    "device_key": "FV_D19",
+    "independent_extraction": true,
+    "model_id": "Google_Pixel3a",
+    "range_mode": "full",
+    "recording_id": "FV_D19_P1",
+    "relative_path": "research/R5/fingerprints/FULL_COMMON_ORIGIN__FV_D19_P1__N.npy",
+    "representation": "N",
+    "role": "P1",
+    "sha256": "270aa9464b8d94999f51f58de7d693c4f90cb4daf52059b39828b909b086f8d8",
+    "shape": "384x640",
+    "source_sha256": "b8cc75e29f7b8b531030a1eb5d7e803a8d5ee6d703e19c6385f656d32a3de184"
+  },
+  "source_sha256": "b8cc75e29f7b8b531030a1eb5d7e803a8d5ee6d703e19c6385f656d32a3de184"
+}

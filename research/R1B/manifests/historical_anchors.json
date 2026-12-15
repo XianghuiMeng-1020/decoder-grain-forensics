@@ -1,0 +1,7 @@
+{
+  "p0_zip_bytes": 221546926,
+  "p0_zip_sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+  "r0_r1a_zip_bytes": 18166249,
+  "r0_r1a_zip_sha256": "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34",
+  "verification": "both archives matched these values before R1B encodes"
+}

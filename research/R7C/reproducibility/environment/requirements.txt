@@ -1,0 +1,6 @@
+# Working Python environment for future PI-authorized execution on macOS arm64.
+# Codec behavior and numerical parity must be checked locally before replay.
+numpy>=2.3,<3
+scipy>=1.17,<2
+pytest>=9,<10
+matplotlib>=3.10,<4

@@ -1,0 +1,2 @@
+reference_device,probe_device,defined,state,reason
+,,false,NOT_EXECUTED,D20 flat enrollment video remains partial and video-enrollment scoring was not started. This does not block image-reference qualification.

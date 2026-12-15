@@ -1,0 +1,9 @@
+{
+  "bytes": 284656,
+  "created_utc": "2026-12-12T00:12:15.782992+00:00",
+  "external_evaluation_scores_exist": false,
+  "five_device_calibration_already_observed": true,
+  "members": 27,
+  "sha256": "288b9d9f17ec2a1312f5233ba3d8d439b5facac1239d321ff64deede0d5d2040",
+  "tests_passed": 25
+}

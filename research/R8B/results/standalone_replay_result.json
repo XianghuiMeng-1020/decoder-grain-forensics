@@ -1,0 +1,18 @@
+{
+  "ccev_rows": 432,
+  "contrast_hits": {
+    "L128_MATCHED_VERSUS_L128_R0": 30,
+    "R0_MATCHED_VERSUS_R0_L128": 30
+  },
+  "contrast_rows": 60,
+  "device_rows": 12,
+  "full_center_reversals": 11,
+  "identity_atol": 1e-08,
+  "identity_failing_cells": 0,
+  "identity_rtol": 1e-10,
+  "max_abs_error": 4.959088695244418e-13,
+  "pair_rows": 4320,
+  "passed": true,
+  "pce_tolerance": 1e-06,
+  "score_tolerance": 1e-08
+}

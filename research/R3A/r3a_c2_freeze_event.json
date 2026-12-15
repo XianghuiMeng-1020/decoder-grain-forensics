@@ -1,0 +1,13 @@
+{
+  "c1_implementation_zip_sha256": "be50f0b7aa4c1437c0a4cb487a4944ad2cee41824582cd8dac0b0db1240b958e",
+  "checks_py_sha256": "336ce7ca0f183785c8e4e6e3647715a7105a2d516f8df7798572987362e14488",
+  "created_utc": "2026-12-06T19:21:03.970125+00:00",
+  "defect": "After all scores, figures, and the first handoff were sealed, check 27 raised NameError because sha256_file was used without an import. The import was added inside that function. No encoder, decoder, fingerprint, or score code changed, and the scientific tables were not recomputed.",
+  "evaluation_outcomes_observed_before_this_correction": true,
+  "event": "correction_freeze_C2",
+  "not_the_c1_implementation": true,
+  "not_the_original_preoutcome_implementation": true,
+  "original_implementation_zip_sha256": "f53b900751ca099a8f6cc7bb7d5a9fca699cc31da2a04d2d538d646500c1ba31",
+  "scientific_tables_recomputed": false,
+  "stage": "R3A"
+}

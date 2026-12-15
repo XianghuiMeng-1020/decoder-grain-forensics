@@ -1,0 +1,89 @@
+{
+  "A": {
+    "empirical_sources_limited_to_m02": true,
+    "inference_reads": 552,
+    "passed": true
+  },
+  "B": {
+    "denominator": 18,
+    "gate": "B",
+    "grain_off_supported": 0,
+    "grain_on_supported": 16,
+    "native_supported": 0,
+    "passed": true,
+    "requirement": "at least 15/18 grain-on supported, at most 2/18 native, at most 2/18 grain-off"
+  },
+  "C": {
+    "denominator": 18,
+    "gate": "C",
+    "median_directional_energy": 0.4448538380825837,
+    "passed": true,
+    "positive_alignment": 18,
+    "requirement": "at least 15/18 positive alignment and median directional energy at least 0.25",
+    "undefined": 0,
+    "valid_energy_count": 18
+  },
+  "D": {
+    "empty_group_is_not_a_pass": false,
+    "flag_fraction": 0.92,
+    "flagged": 46,
+    "gate": "D",
+    "group_count": 50,
+    "median_absolute_relative_discrepancy": 0.22949708554961545,
+    "nonzero_true_component_count": 50,
+    "passed": true,
+    "requirement": "at least 80 percent of the historical primary evaluation different-device joint crossings are flagged, and median absolute relative discrepancy is at most 0.50"
+  },
+  "E": {
+    "gate": "E",
+    "groups": [
+      {
+        "condition": "FULL_CENTER",
+        "count": 13,
+        "dataset": "R4B",
+        "empty_group_is_not_a_pass": false,
+        "flagged": 12,
+        "fraction": 0.9230769230769231,
+        "passed": true,
+        "present": true
+      },
+      {
+        "condition": "FULL_COMMON_ORIGIN",
+        "count": 24,
+        "dataset": "R4B",
+        "empty_group_is_not_a_pass": false,
+        "flagged": 24,
+        "fraction": 1.0,
+        "passed": true,
+        "present": true
+      },
+      {
+        "condition": "FULL_CENTER",
+        "count": 11,
+        "dataset": "R5",
+        "empty_group_is_not_a_pass": false,
+        "flagged": 11,
+        "fraction": 1.0,
+        "passed": true,
+        "present": true
+      },
+      {
+        "condition": "FULL_COMMON_ORIGIN",
+        "count": 15,
+        "dataset": "R5",
+        "empty_group_is_not_a_pass": false,
+        "flagged": 15,
+        "fraction": 1.0,
+        "passed": true,
+        "present": true
+      }
+    ],
+    "passed": true,
+    "requirement": "each nonempty FULL_CENTER and FULL_COMMON_ORIGIN different-device joint group reaches at least 70 percent; an empty registered group does not pass"
+  },
+  "F": {
+    "executed": 27,
+    "passed": true,
+    "passed_count": 27
+  }
+}

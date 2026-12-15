@@ -1,0 +1,5 @@
+method,information_class,available_operation,prohibited_reading
+CFEA,A_ORIGINAL_AV1_BITSTREAM_AVAILABLE,Same-bitstream grain-off decode is a direct diagnostic comparison.,A joint crossing is not a calibrated population false-positive rate.
+CCEV,B_DECODED_VISUAL_EVIDENCE_ONLY,Conditional support when the registered synthesis and geometry hypothesis applies.,Absence of template support is not proof that codec contamination is absent.
+CCEV,C_UNSUPPORTED_OR_UNKNOWN_HYPOTHESIS,The fingerprint remains unclassified under the frozen hypothesis.,No unknown-schedule solver is introduced.
+CCEV-W2,D_FIXED_LOCATION_COUNTERFACTUAL_ESTIMATION,A fixed-location projection from an observed grain-enabled fingerprint.,W2 does not reconstruct raw sensor evidence or restore a universally valid source decision.

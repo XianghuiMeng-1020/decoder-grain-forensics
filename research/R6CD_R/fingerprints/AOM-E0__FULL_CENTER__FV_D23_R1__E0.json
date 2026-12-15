@@ -1,0 +1,16 @@
+{
+  "manifest_row": {
+    "capture_class": "independently_encoded_grain_absent_not_native_capture",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D23",
+    "model_id": "Google_Pixel3a",
+    "profile": "AOM-E0",
+    "recording_id": "FV_D23_R1",
+    "relative_path": "research/R6CD_R/fingerprints/AOM-E0__FULL_CENTER__FV_D23_R1__E0.npy",
+    "representation": "E0",
+    "reused_historical_fingerprint": false,
+    "sha256": "664f43de3c1019ef468a3c1c89e96b725386510f2a554507765b4661c05279ee",
+    "source_sha256": "2e174a5981aa7bd1ef5a7e8a9a28b5c8e0e2f80bae53dbaa15cc237afb17e405"
+  },
+  "source_sha256": "2e174a5981aa7bd1ef5a7e8a9a28b5c8e0e2f80bae53dbaa15cc237afb17e405"
+}

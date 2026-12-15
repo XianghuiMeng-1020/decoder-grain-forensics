@@ -1,0 +1,3 @@
+device_id,distinct_video_hashes,image_count,flat_enrollment_scenario,still_calibration_scenario,still_evaluation_scenario,move_evaluation_scenario
+D02,true,50,flat,outdoor,indoor,indoor
+D06,true,50,flat,outdoor,indoor,outdoor

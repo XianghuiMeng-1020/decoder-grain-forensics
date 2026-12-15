@@ -1,0 +1,377 @@
+{
+  "failed": [],
+  "tests": [
+    {
+      "detail": {
+        "display_height": 6,
+        "display_width": 3,
+        "exif_orientation": 6,
+        "stored_height": 3,
+        "stored_width": 6
+      },
+      "name": "native_orientation_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": -1,
+        "defined": true,
+        "evaluated_locations": 3621,
+        "frame_index": 1,
+        "scale": 0.5,
+        "score": 0.9983201300414947,
+        "undefined_blocks": 0,
+        "x": 14,
+        "y": 8
+      },
+      "name": "synthetic_known_scale_transformation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "correct_ncc": 0.9983201300414944,
+        "wrong_ncc": 0.3420105821767721
+      },
+      "name": "correct_scale_direction_interpretation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "region": [
+          3,
+          18,
+          0,
+          40
+        ]
+      },
+      "name": "admissible_reference_region_construction",
+      "passed": true
+    },
+    {
+      "detail": {
+        "heights": [
+          17,
+          17,
+          17,
+          17,
+          16,
+          16
+        ]
+      },
+      "name": "six_strip_geometry",
+      "passed": true
+    },
+    {
+      "detail": {
+        "direct": 0.9999999999999998,
+        "fast": 0.9999999999999998
+      },
+      "name": "ncc_against_direct_numerical_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "placement": [
+          1.0000000000000002,
+          4,
+          7
+        ]
+      },
+      "name": "known_shift_recovery",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 260,
+        "finite": 260
+      },
+      "name": "valid_search_window_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "defined": false,
+        "evaluated_locations": 0,
+        "score": null,
+        "undefined_blocks": 1
+      },
+      "name": "zero_norm_handling",
+      "passed": true
+    },
+    {
+      "detail": {
+        "first_frame": [
+          0
+        ],
+        "one_frame_diagnostic": [
+          1
+        ],
+        "primary_nine": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "three_frame_prefix": [
+          1,
+          2,
+          3
+        ]
+      },
+      "name": "correct_frame_selection",
+      "passed": true
+    },
+    {
+      "detail": {
+        "block_index": 5,
+        "defined": true,
+        "evaluated_locations": 12,
+        "frame_index": 1,
+        "scale": 0.75,
+        "score": 0.2,
+        "x": 9,
+        "y": 9
+      },
+      "name": "correct_maximum_score_aggregation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "threshold": 0.4000000000000001
+      },
+      "name": "calibration_evaluation_separation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "expected": 0.25000000000000006,
+        "threshold": 0.25000000000000006
+      },
+      "name": "frozen_threshold_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "external": [
+          32,
+          8,
+          24
+        ],
+        "full": [
+          72,
+          12,
+          60
+        ]
+      },
+      "name": "genuine_impostor_denominator_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "Apple_iPadMini": [
+          "D20"
+        ],
+        "Apple_iPhone4s": [
+          "D02"
+        ],
+        "Apple_iPhone5c": [
+          "D05",
+          "D14"
+        ],
+        "Apple_iPhone6": [
+          "D06",
+          "D15"
+        ]
+      },
+      "name": "same_model_physical_device_accounting",
+      "passed": true
+    },
+    {
+      "detail": {
+        "second": {
+          "margin": -0.2,
+          "rank": 2,
+          "tie": false,
+          "unique_rank_one": false
+        },
+        "tie": {
+          "margin": 0.0,
+          "rank": 1,
+          "tie": true,
+          "unique_rank_one": false
+        },
+        "unique": {
+          "margin": 0.5,
+          "rank": 1,
+          "tie": false,
+          "unique_rank_one": true
+        }
+      },
+      "name": "correct_rank_and_tie_behavior",
+      "passed": true
+    },
+    {
+      "detail": {
+        "development": true,
+        "external": true,
+        "video": true
+      },
+      "name": "qualification_gate_calculation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sha256": "44ff8088185882f814160792efc04fb181ab78c73daf1c7e0824c2709cd594d5"
+      },
+      "name": "reference_fingerprint_immutability",
+      "passed": true
+    },
+    {
+      "detail": {
+        "score": 0.9973289060429933
+      },
+      "name": "deterministic_representative_replay",
+      "passed": true
+    },
+    {
+      "detail": [
+        0.748,
+        0.749,
+        0.75,
+        0.751,
+        0.752,
+        0.753
+      ],
+      "name": "published_scale_grid_endpoints",
+      "passed": true
+    },
+    {
+      "detail": {
+        "archives": [
+          {
+            "bytes": 395867915,
+            "name": "PRIV12_R3A_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 34613751,
+            "name": "PRIV12_R4AR_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 261369728,
+            "name": "PRIV12_R4B_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 252431782,
+            "name": "PRIV12_R5_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 66056587,
+            "name": "PRIV12_R6A_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 47799318,
+            "name": "PRIV12_R6A2_PI_HANDOFF.zip",
+            "passed": true
+          },
+          {
+            "bytes": 429289464,
+            "name": "PRIV12_R6A2_TEMPLATE_BANK_FULL.zip",
+            "passed": true
+          },
+          {
+            "bytes": 123890752,
+            "name": "PRIV12_R6A2_TEMPLATE_BANK_PRECROP.zip",
+            "passed": true
+          },
+          {
+            "bytes": 334496,
+            "name": "research/R6A2/r6a2_frozen_implementation.zip",
+            "passed": true
+          }
+        ],
+        "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+        "prompt_commit_not_used": "91e1585a39287e26f9e770a71cf9124c35d9248d"
+      },
+      "name": "historical_archive_integrity",
+      "passed": true
+    },
+    {
+      "detail": {
+        "guard_getitem": true,
+        "sandbox": false,
+        "signature": [
+          "reference_token",
+          "probe_token",
+          "reference_fingerprint",
+          "probe_fingerprint",
+          "reference_template_bundle",
+          "probe_template_bundle",
+          "support_reference",
+          "support_probe",
+          "geometry_assumptions"
+        ]
+      },
+      "name": "r6a2_minimal_paired_inference_interface",
+      "passed": true
+    },
+    {
+      "detail": {
+        "max_abs": 0.0,
+        "mismatches": 0,
+        "rows": 592
+      },
+      "name": "original_r6a2_numerical_output_preservation",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sources": 108
+      },
+      "name": "official_dataset_source_identity",
+      "passed": true
+    },
+    {
+      "detail": {
+        "inventory_rows": 803
+      },
+      "name": "source_selection_determinism",
+      "passed": true
+    },
+    {
+      "detail": {
+        "sources": 108
+      },
+      "name": "duplicate_source_detection",
+      "passed": true
+    },
+    {
+      "detail": {
+        "devices": [
+          "D02",
+          "D06"
+        ]
+      },
+      "name": "reference_probe_capture_independence",
+      "passed": true
+    },
+    {
+      "detail": {
+        "forbidden": [],
+        "members": 22,
+        "sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5"
+      },
+      "name": "prospective_freeze_integrity",
+      "passed": true
+    }
+  ]
+}

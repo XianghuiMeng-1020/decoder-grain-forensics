@@ -1,0 +1,18 @@
+{
+  "d20_flat_video_blocks_image_reference": false,
+  "image_devices": [
+    "D02",
+    "D06",
+    "D05",
+    "D14",
+    "D15",
+    "D20"
+  ],
+  "image_reference_requires_flat_video": false,
+  "thresholds": {
+    "W0": 37.42570844441914,
+    "W1": 0.0042335450054939135,
+    "W2": 0.011152018283414113
+  },
+  "video_enrollment_requires_flat_video": true
+}

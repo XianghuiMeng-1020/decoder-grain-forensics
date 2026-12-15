@@ -1,0 +1,121 @@
+{
+  "gates": {
+    "A": {
+      "mandatory": true,
+      "name": "information_integrity",
+      "pass": true
+    },
+    "B": {
+      "denominator": 6,
+      "grain_on_positive_unique_rank_one": 6,
+      "name": "template_specificity",
+      "observed_records": 6,
+      "pass": true
+    },
+    "C": {
+      "denominator": 6,
+      "name": "paired_decoder_sensitivity",
+      "pass": true,
+      "q_g_above_q_b": 6
+    },
+    "D": {
+      "denominator": 6,
+      "e0_counted_as_independent_negative_samples": false,
+      "e0_positive_unique_rank_one_reported_separately": 1,
+      "grain_off_positive_unique_rank_one": 1,
+      "name": "negative_control_specificity",
+      "native_positive_unique_rank_one": 0,
+      "pass": true
+    },
+    "E": {
+      "denominator": 6,
+      "median_directional_energy_fraction": 0.4873314749101847,
+      "median_method": "numpy.median; even counts use the mean of the two central values",
+      "minimum_median": 0.1,
+      "name": "mechanistic_relevance",
+      "pass": true,
+      "positive_alignment_d": 6,
+      "valid_fingerprint_changes": 6
+    },
+    "F": {
+      "mandatory": true,
+      "name": "correctness",
+      "pass": true
+    }
+  },
+  "records": [
+    {
+      "alignment_d": 0.7708880527358833,
+      "alignment_defined": true,
+      "b_witness": true,
+      "bank_id": "M02_A_REF",
+      "directional_energy_fraction": 0.594268389850922,
+      "e0_witness": true,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": 0.002383422344222492,
+      "q_g": 0.3680679758816974
+    },
+    {
+      "alignment_d": 0.7443596588609414,
+      "alignment_defined": true,
+      "b_witness": false,
+      "bank_id": "M02_B_REF",
+      "directional_energy_fraction": 0.554071301739577,
+      "e0_witness": false,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": 0.0006960881693233057,
+      "q_g": 0.2729413587100921
+    },
+    {
+      "alignment_d": 0.725933630245834,
+      "alignment_defined": true,
+      "b_witness": false,
+      "bank_id": "M02_A_P1",
+      "directional_energy_fraction": 0.5269796355218953,
+      "e0_witness": false,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": 0.00029466035423865515,
+      "q_g": 0.5283563953399434
+    },
+    {
+      "alignment_d": 0.6605666464199782,
+      "alignment_defined": true,
+      "b_witness": false,
+      "bank_id": "M02_A_P2",
+      "directional_energy_fraction": 0.43634829436253647,
+      "e0_witness": false,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": 0.002145748437140504,
+      "q_g": 0.29493414974635446
+    },
+    {
+      "alignment_d": 0.6690914095237467,
+      "alignment_defined": true,
+      "b_witness": false,
+      "bank_id": "M02_B_P1",
+      "directional_energy_fraction": 0.4476833142984741,
+      "e0_witness": false,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": -0.0003736505507609111,
+      "q_g": 0.25285143369502944
+    },
+    {
+      "alignment_d": 0.601848415950263,
+      "alignment_defined": true,
+      "b_witness": false,
+      "bank_id": "M02_B_P2",
+      "directional_energy_fraction": 0.36222151578184075,
+      "e0_witness": false,
+      "g_witness": true,
+      "n_witness": false,
+      "q_b": -0.0004106824137435711,
+      "q_g": 0.18662054754334653
+    }
+  ],
+  "status": "R6A_FEASIBILITY_PASS_PENDING_PI_AUDIT"
+}

@@ -1,0 +1,9 @@
+{
+  "applicability": "LIMITED",
+  "e0_negative_controls": 12,
+  "e0_negative_controls_pass": 12,
+  "limitation": "The registered aggregate is the existing unweighted recurrence-set mean. It is not an AOM per-frame schedule and it is not CCEV-W2.",
+  "multiset_agreements": 12,
+  "order_agreements": 0,
+  "recordings": 12
+}

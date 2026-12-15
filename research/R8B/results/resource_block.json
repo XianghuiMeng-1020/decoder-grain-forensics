@@ -1,0 +1,22 @@
+{
+  "status": "R8B_RESOURCE_BLOCKED",
+  "unfinished": [
+    "canonicalization of the twelve acquired recordings",
+    "RESET suffix identity audit",
+    "Registration B freeze",
+    "24 primary encodes",
+    "same-bitstream grain-on and grain-off decode",
+    "PRNU fingerprint extraction",
+    "observed CCEV scoring and seal",
+    "private seed validation",
+    "pair-level CFEA"
+  ],
+  "completed_before_block": [
+    "historical device exposure audit",
+    "metadata eligibility and deterministic ranking",
+    "Registration A freeze",
+    "download of six ranked devices, twelve source files"
+  ],
+  "scientific_design_changed": false,
+  "sources_replaced_after_outcomes": false
+}

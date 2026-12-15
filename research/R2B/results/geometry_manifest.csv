@@ -1,0 +1,17 @@
+device,role,support,display_width,display_height,crop_x,crop_y,out_width,out_height,origin_even,resize,same_displayed_coordinates_as_other_role,sensor_alignment
+D01,flat,S320,1280,720,480,240,320,240,true,false,true,not_established
+D01,flat,S640,1280,720,320,168,640,384,true,false,true,not_established
+D01,outdoor,S320,1280,720,480,240,320,240,true,false,true,not_established
+D01,outdoor,S640,1280,720,320,168,640,384,true,false,true,not_established
+D04,flat,S320,800,480,240,120,320,240,true,false,true,not_established
+D04,flat,S640,800,480,80,48,640,384,true,false,true,not_established
+D04,outdoor,S320,800,480,240,120,320,240,true,false,true,not_established
+D04,outdoor,S640,800,480,80,48,640,384,true,false,true,not_established
+D07,flat,S320,1280,720,480,240,320,240,true,false,true,not_established
+D07,flat,S640,1280,720,320,168,640,384,true,false,true,not_established
+D07,outdoor,S320,1280,720,480,240,320,240,true,false,true,not_established
+D07,outdoor,S640,1280,720,320,168,640,384,true,false,true,not_established
+D08,flat,S320,1280,720,480,240,320,240,true,false,true,not_established
+D08,flat,S640,1280,720,320,168,640,384,true,false,true,not_established
+D08,outdoor,S320,1280,720,480,240,320,240,true,false,true,not_established
+D08,outdoor,S640,1280,720,320,168,640,384,true,false,true,not_established

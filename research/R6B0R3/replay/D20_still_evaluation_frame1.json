@@ -1,0 +1,35 @@
+[
+  {
+    "best": {
+      "block_index": 4,
+      "defined": true,
+      "evaluated_locations": 13629186,
+      "frame_index": 1,
+      "scale": 0.815,
+      "scale_count": 16,
+      "score": 0.050901710793775326,
+      "x": 118,
+      "y": 1192
+    },
+    "reference_device": "D20",
+    "residual_sha256": "76755631f4dd73ec621bd63acbf2399e80bd3cab8ffe82e152b9eba1fbf604a8",
+    "scale_grid": [
+      0.806,
+      0.807,
+      0.808,
+      0.809,
+      0.81,
+      0.811,
+      0.812,
+      0.813,
+      0.814,
+      0.815,
+      0.816,
+      0.817,
+      0.818,
+      0.819,
+      0.82,
+      0.821
+    ]
+  }
+]

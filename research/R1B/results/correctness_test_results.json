@@ -1,0 +1,115 @@
+{
+  "exitstatus": 0,
+  "collected": 21,
+  "passed": 21,
+  "failed": 0,
+  "skipped": 0,
+  "tests": [
+    {
+      "nodeid": "tests/test_r1b.py::test_01_historical_archive_integrity",
+      "outcome": "passed",
+      "duration_seconds": 0.31447983300313354
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_02_native_source_hashes",
+      "outcome": "passed",
+      "duration_seconds": 0.8513881670078263
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_03_canonical_source_extraction",
+      "outcome": "passed",
+      "duration_seconds": 0.0027145000058226287
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_04_historical_sixteen_frame_equivalence",
+      "outcome": "passed",
+      "duration_seconds": 0.027281792019493878
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_05_registered_encoder_option_validation",
+      "outcome": "passed",
+      "duration_seconds": 0.0012657910119742155
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_06_expected_encoded_frame_counts",
+      "outcome": "passed",
+      "duration_seconds": 0.025552415987476707
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_07_independent_segment_extraction",
+      "outcome": "passed",
+      "duration_seconds": 0.0022381250164471567
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_08_source_frame_alignment",
+      "outcome": "passed",
+      "duration_seconds": 0.027277749963104725
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_09_actual_keyframe_detection",
+      "outcome": "passed",
+      "duration_seconds": 0.026291416957974434
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_10_native_effective_seed_extraction",
+      "outcome": "passed",
+      "duration_seconds": 0.1692826660000719
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_11_grain_disabled_negative_control",
+      "outcome": "passed",
+      "duration_seconds": 0.032142375013791025
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_12_signed_pixel_subtraction",
+      "outcome": "passed",
+      "duration_seconds": 0.00024983298499137163
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_13_zero_variance_handling",
+      "outcome": "passed",
+      "duration_seconds": 0.0005213750409893692
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_14_seed_equality_category_assignment",
+      "outcome": "passed",
+      "duration_seconds": 0.00021374999778345227
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_15_matrix_indexing_and_denominator_accounting",
+      "outcome": "passed",
+      "duration_seconds": 0.48856308398535475
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_16_spatial_covariance_decomposition",
+      "outcome": "passed",
+      "duration_seconds": 0.07571254199137911
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_17_temporal_covariance_decomposition",
+      "outcome": "passed",
+      "duration_seconds": 0.003836416988633573
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_18_aggregation_prefix_correctness",
+      "outcome": "passed",
+      "duration_seconds": 0.002288041985593736
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_19_vectorized_versus_direct_metric_agreement",
+      "outcome": "passed",
+      "duration_seconds": 0.008071540971286595
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_20_deterministic_representative_replay",
+      "outcome": "passed",
+      "duration_seconds": 0.03917408298002556
+    },
+    {
+      "nodeid": "tests/test_r1b.py::test_21_freeze_integrity_and_log_order",
+      "outcome": "passed",
+      "duration_seconds": 0.007441791996825486
+    }
+  ],
+  "decoder_wrapper": "reused the frozen R1A dav1d wrapper without modification"
+}

@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D32",
+    "model_id": "Samsung_GalaxyA52s",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D32_P1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D32_P1__G.npy",
+    "representation": "G",
+    "sha256": "d025b7dc536f565120c9f27e06aafee348947af41d36f7feb5d192c410941014",
+    "source_sha256": "97349ee8304a6a68149c8fb444be9edf8f4eb43d9a0193f3cbc865868ed0f662"
+  },
+  "source_sha256": "97349ee8304a6a68149c8fb444be9edf8f4eb43d9a0193f3cbc865868ed0f662"
+}

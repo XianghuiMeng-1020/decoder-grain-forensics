@@ -1,0 +1,15 @@
+{
+  "cfea_framework_outcomes_observed_before_this_correction": true,
+  "created_utc": "2026-12-07T06:38:12.329004+00:00",
+  "defect": "The R2B historical-score join kept the last row for each off/off key. Prefix-96 native-reference rows overwrote factorial BB rows, so 64 history flags failed although the CFEA scores matched the factorial archive. The join now keeps matrix_kind same. Score formulas and stored component values were not recomputed.",
+  "event": "c1_correction_freeze",
+  "file_count": 23,
+  "implementation_zip_bytes": 818860,
+  "implementation_zip_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+  "list_sha256": "c374de00757acf5895ebbb924c0cc395213492c9663307bf26e1add31d547d9e",
+  "not_the_original_preoutcome_implementation": true,
+  "original_freeze_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+  "original_freeze_unchanged": true,
+  "scientific_score_formulas_changed": false,
+  "stage": "R4A"
+}

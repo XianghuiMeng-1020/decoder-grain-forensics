@@ -1,0 +1,2 @@
+reference_device,probe_device,reference_model,probe_model,reference_type,reference_source,probe_source,probe_sha256,capture_mode,workflow,frame_bank,phase,assignment,search_space,score,defined,best_frame,best_block,best_scale,best_y,best_x,reason,genuine,same_model,relation,resource_branch_count,threshold,match,rank,unique_rank_one,margin,tie
+,,,,,,,,,,,evaluation,,,,false,,,,,,NOT_EXECUTED computation budget exhausted after calibration and before evaluation,,,,,,,,,,

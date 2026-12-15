@@ -1,0 +1,103 @@
+{
+  "checks": [
+    {
+      "id": 1,
+      "name": "r6cd_archive",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "original_freeze_preserved",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "amendment_limited_to_two_files",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "checkpoint_denominators",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "r6b1_records",
+      "status": "ABSENT"
+    },
+    {
+      "id": 6,
+      "name": "accepted_r6b2_counts",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "svt_fixed_h0_counts",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "svt_peak_persistent_separate",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "fixture_not_repeated",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "encoder_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "encode_count",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "e0_negative_controls",
+      "status": "PASS"
+    },
+    {
+      "byte_equal_count": 0,
+      "id": 13,
+      "name": "e1_decoder_rows",
+      "status": "PASS"
+    },
+    {
+      "failures": 0,
+      "id": 14,
+      "name": "cfea_identity_failures",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "observed_only_seal",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "multiset_agreements": 12,
+      "name": "private_validation_after_seal",
+      "order_agreements": 0,
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "comparison_groups",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "prospective_freeze",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "no_ccev_w2_extension",
+      "status": "PASS"
+    }
+  ]
+}

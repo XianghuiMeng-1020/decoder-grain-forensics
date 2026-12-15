@@ -1,0 +1,21 @@
+{
+  "manifest_row": {
+    "basis": "extracted",
+    "cohort": "evaluation",
+    "condition": "DELIVERY_CENTER",
+    "device_id": "A",
+    "device_key": "M03_A",
+    "independent_extraction": true,
+    "model_id": "M03",
+    "range_mode": "limited",
+    "recording_id": "M03_A_P1",
+    "relative_path": "research/R4B/fingerprints/DELIVERY_CENTER__M03_A_P1__G.npy",
+    "representation": "G",
+    "role": "P1",
+    "sha256": "dd836782ca2d07f3198e40bb24240b6edabc89d5278142a9a77670bb97d30701",
+    "shape": "384x640",
+    "source_sha256": "ed1d35a524561ac7a7ac7e35ccc65040e35f84158942cddfce463f8143deb4bc",
+    "w2_sha256": "2b5d65d3eac1a99047a76eb84d8b50f36c5f44d0eaed89be8027dffa51ed26bf"
+  },
+  "source_sha256": "ed1d35a524561ac7a7ac7e35ccc65040e35f84158942cddfce463f8143deb4bc"
+}

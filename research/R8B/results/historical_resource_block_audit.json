@@ -1,0 +1,14 @@
+{
+  "archives_overwritten": false,
+  "blocked_archives": {
+    "PRIV12_R8B_BITSTREAMS.zip": "e0aa2d4e39ed1f1f8118e5bf185897732dcd6890406ad5dedb7f8b673d1ab0ef",
+    "PRIV12_R8B_FINGERPRINTS.zip": "e0aa2d4e39ed1f1f8118e5bf185897732dcd6890406ad5dedb7f8b673d1ab0ef",
+    "PRIV12_R8B_PI_HANDOFF.zip": "806596467afe845ed623c14123ea5fe87dd950c48e82881b5b285b18ca474b0a",
+    "PRIV12_R8B_REPRODUCIBILITY.zip": "0e7f79285c01789eccf2b1a3de3420cbb0369ddc0af812cab96a54c3679e812a"
+  },
+  "cause": "source acquisition consumed the original wall-clock budget before canonicalization",
+  "historical_run_started_utc": "2026-12-14T11:06:10Z",
+  "registration_a_sha256": "fb65657f45484cd8204dd1dcf432cbdb4c1deed507eb8954febe6a3bac37d325",
+  "scientific_outcomes_observed": false,
+  "status": "R8B_RESOURCE_BLOCKED"
+}

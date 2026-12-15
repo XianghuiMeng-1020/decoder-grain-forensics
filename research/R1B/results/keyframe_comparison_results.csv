@@ -1,0 +1,13 @@
+device,encoder,requested_presentation_index,condition_realized,continuous_keyframe_indices,forced_keyframe_indices,before_compared,before_seed_equal,at_and_after_compared,at_and_after_seed_equal
+D01,svt,24,true,0,0;24,24,24,24,24
+D01,aom,24,true,0,0;24,24,4,24,7
+D02,svt,24,true,0,0;24,24,24,24,24
+D02,aom,24,true,0,0;24,24,4,24,3
+D04,svt,24,true,0,0;24,24,24,24,24
+D04,aom,24,true,0,0;24,24,4,24,5
+D06,svt,24,true,0,0;24,24,24,24,24
+D06,aom,24,true,0,0;24,24,6,24,7
+D07,svt,24,true,0,0;24,24,24,24,24
+D07,aom,24,true,0,0;24,24,4,24,5
+D08,svt,24,true,0,0;24,24,24,24,24
+D08,aom,24,true,0,0;24,24,4,24,4

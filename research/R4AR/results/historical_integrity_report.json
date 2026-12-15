@@ -1,0 +1,76 @@
+{
+  "all_match": true,
+  "archives": [
+    {
+      "bytes": 57124258,
+      "exists": true,
+      "expected_bytes": 57124258,
+      "expected_sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+      "match": true,
+      "name": "R4A_handoff",
+      "relative": "PRIV12_R4A_PI_HANDOFF.zip",
+      "sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661"
+    },
+    {
+      "bytes": 55140724,
+      "exists": true,
+      "expected_bytes": 55140724,
+      "expected_sha256": "1acbb43db5059f3fe459457a1caa6e9ad4e874125ad95e6a6666d1db430fc03c",
+      "match": true,
+      "name": "R4A_replay",
+      "relative": "PRIV12_R3A_REPRESENTATIVE_REPLAY.zip",
+      "sha256": "1acbb43db5059f3fe459457a1caa6e9ad4e874125ad95e6a6666d1db430fc03c"
+    },
+    {
+      "bytes": 814475,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+      "match": true,
+      "name": "R4A_original_freeze",
+      "relative": "research/R4A/r4a_frozen_implementation.zip",
+      "sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561"
+    },
+    {
+      "bytes": 818860,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+      "match": true,
+      "name": "R4A_c1_freeze",
+      "relative": "research/R4A/r4a_c1_frozen_implementation.zip",
+      "sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65"
+    },
+    {
+      "bytes": 395867915,
+      "exists": true,
+      "expected_bytes": 395867915,
+      "expected_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+      "match": true,
+      "name": "R3A_handoff",
+      "relative": "PRIV12_R3A_PI_HANDOFF.zip",
+      "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+    },
+    {
+      "bytes": 222256062,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "5e73c36938c5b14ca87a179c886268e37ac7dff4b924991cb47f180f94b65519",
+      "match": true,
+      "name": "R2B_review",
+      "relative": "PRIV12_R2B_PI_REVIEW.zip",
+      "sha256": "5e73c36938c5b14ca87a179c886268e37ac7dff4b924991cb47f180f94b65519"
+    },
+    {
+      "bytes": 224324089,
+      "exists": true,
+      "expected_bytes": null,
+      "expected_sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566",
+      "match": true,
+      "name": "R2A_handoff",
+      "relative": "PRIV12_R2A_PI_HANDOFF.zip",
+      "sha256": "bfa357b966f8d48b44833fe0e67763509f7ea0064f48fdf064d9f7f45a129566"
+    }
+  ],
+  "r4a_directory_overwritten": false
+}

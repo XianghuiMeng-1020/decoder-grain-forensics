@@ -1,0 +1,22 @@
+stage,evidence_class,exact_result,artifact,note,condition,profile,joint_crossings,ccev_support_on_joint_crossings,groups,different_device_joint_crossings,genuine_joint_crossings,score_setting,threshold
+R6A2,controlled_synthetic_mechanism_evidence,grain_on_supported 16; grain_off_supported 0,research/R6A2/results/r6a2_summary.json,Synthetic template-bank result. It is not a physical-device confirmation.,,,,,,,,,
+R6CD,spatial_coordinate_causal_evidence,spatial_support PASS on the stored correctness record,research/R6CD/results/synthetic_fixture_note.json,The fixture isolates spatial support on a constant neutral carrier. It does not establish the same behavior for every content-dependent grain model.,,,,,,,,,
+R6B2,authentic_video_evidence,genuine median 0.00035112346224083334 versus no-op 0.0007775284258992226; direction 15/16,research/R6B2/results/gate_results.json,Earlier VISION cohort and windowed hypothesis. It is not the R6E result.,,,,,,,,,
+R6CD,encoder_configuration_generalization,,,SVT-D1 reuses historical D0 sources. It is not an independent device confirmation. AOM was blocked.,FULL_CENTER,SVT-D1,13,13,36,,,,
+R6CD,encoder_configuration_generalization,,,SVT-D1 reuses historical D0 sources. It is not an independent device confirmation. AOM was blocked.,FULL_COMMON_ORIGIN,SVT-D1,20,20,36,,,,
+R6CD,same_bitstream_intervention,,,Stored retained SVT-D0 count. Fixed-location threshold 100.,FULL_CENTER,SVT-D0,13,,36,11,2,,
+R6CD,same_bitstream_intervention,,,Stored retained SVT-D0 count. Fixed-location threshold 100.,FULL_COMMON_ORIGIN,SVT-D0,20,,36,17,3,,
+R6CD-R,cross_encoder_generalization,,,AOM-E1 was not quality-matched to SVT. Counts are diagnostic.,FULL_CENTER,AOM-E1,18,18,36,15,3,,
+R6CD-R,cross_encoder_generalization,,,AOM-E1 was not quality-matched to SVT. Counts are diagnostic.,FULL_COMMON_ORIGIN,AOM-E1,32,32,36,27,5,,
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,60,,64,53,7,fixed_H0,30
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,59,,64,52,7,fixed_H0,60
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,52,,64,45,7,fixed_H0,100
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,46,,64,40,6,ordinary_peak_search,30
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,59,,64,52,7,ordinary_peak_search,60
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_CENTER,,52,,64,45,7,ordinary_peak_search,100
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,62,,64,55,7,fixed_H0,30
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,60,,64,53,7,fixed_H0,60
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,57,,64,50,7,fixed_H0,100
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,54,,64,47,7,ordinary_peak_search,30
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,60,,64,53,7,ordinary_peak_search,60
+R6E,new_physical_device_confirmation,,,Diagnostic counts are not calibrated false-positive rates or a prevalence.,FULL_COMMON_ORIGIN,,57,,64,50,7,ordinary_peak_search,100

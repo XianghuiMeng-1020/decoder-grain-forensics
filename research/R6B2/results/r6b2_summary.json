@@ -1,0 +1,63 @@
+{
+  "anchors": [
+    {
+      "note": "Exploratory PI anchor on previously observed data. Differences are not used to change the template.",
+      "observed_difference": 0.0,
+      "projected_difference": 1.734723475976807e-18,
+      "quality": "Q18",
+      "true_b_difference": 0.0,
+      "wrong_128_difference": 0.0
+    },
+    {
+      "note": "Exploratory PI anchor on previously observed data. Differences are not used to change the template.",
+      "observed_difference": 6.938893903907228e-18,
+      "projected_difference": -6.938893903907228e-18,
+      "quality": "Q10",
+      "true_b_difference": 0.0,
+      "wrong_128_difference": 0.0
+    }
+  ],
+  "created_utc": "2026-12-13T11:55:34.929670+00:00",
+  "dav1d_version": "1.5.5",
+  "elapsed_seconds": 389.56564291601535,
+  "freeze_sha256": "2038bd309f04b0f600cd04a7eeaea60465f2d4034fba5a1796c004c762ec1f59",
+  "gates": {
+    "A": {
+      "state": "PASS"
+    },
+    "B": {
+      "state": "PASS"
+    },
+    "C": {
+      "state": "PASS"
+    },
+    "D": {
+      "state": "PASS"
+    },
+    "E": {
+      "state": "PASS"
+    },
+    "F": {
+      "state": "PASS"
+    }
+  },
+  "handoff": {
+    "bytes": 19634654,
+    "members": 47,
+    "path": "outputs/export/PRIV12_R6B2_PI_HANDOFF.zip",
+    "sha256": "155a94be2f8b8518f8d0a447f70ed8db0bfbbf5c6f8181e8624ab7f7b4966ac6"
+  },
+  "hard_negative": {
+    "datasets": {
+      "R3A": 128,
+      "R4B": 320,
+      "R5": 144
+    },
+    "e0_alias_groups": 492,
+    "e0_independent_groups": 100,
+    "groups": 592,
+    "stored_flag_mismatches": 0
+  },
+  "publication_readiness_awarded": false,
+  "status": "R6B2_TECHNICAL_GATES_PASS_PENDING_PI_AUDIT"
+}

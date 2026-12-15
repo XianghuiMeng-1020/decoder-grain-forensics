@@ -1,0 +1,14 @@
+{
+  "note": "C2 repackaged the primary review archive after a test-harness import fix. The raw evidence archive and the score tables were not regenerated. This packaging manifest is not part of the prospective scientific freeze.",
+  "pre_c2_handoff": "PRIV12_R3A_PI_HANDOFF_SEALED_BEFORE_C2.zip",
+  "pre_c2_handoff_sha256": "1798fa6057b30b4ea443a30e467ffe265ac445930d190f43e79628695c895a41",
+  "primary": "PRIV12_R3A_PI_HANDOFF.zip",
+  "primary_bytes": 395867915,
+  "primary_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+  "scientific_summary_inside_primary_zip": "research/R3A/results/r3a_summary.json",
+  "scientific_tables_recomputed_for_c2": false,
+  "sealed_scientific_status": "R3A_COMPLETE_PENDING_PI_AUDIT",
+  "supplemental": "PRIV12_R3A_RAW_EVIDENCE.zip",
+  "supplemental_bytes": 18155392440,
+  "supplemental_sha256": "e1565ef29eb184c4e65cf6e90fb7ef0c5f1fc65030dafcec1380aec6f20f09f7"
+}

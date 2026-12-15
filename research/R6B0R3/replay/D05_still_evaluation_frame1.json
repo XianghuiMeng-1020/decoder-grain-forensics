@@ -1,0 +1,58 @@
+[
+  {
+    "best": {
+      "block_index": 1,
+      "defined": true,
+      "evaluated_locations": 26906460,
+      "frame_index": 1,
+      "scale": 0.688,
+      "scale_count": 11,
+      "score": 0.015913760952199547,
+      "x": 235,
+      "y": 701
+    },
+    "reference_device": "D05",
+    "residual_sha256": "3a4e0c44156a734143a60c61976340e6a01354d8a64a51d8ae3e5f2c5981769c",
+    "scale_grid": [
+      0.681,
+      0.682,
+      0.683,
+      0.684,
+      0.685,
+      0.686,
+      0.687,
+      0.688,
+      0.689,
+      0.69,
+      0.691
+    ]
+  },
+  {
+    "best": {
+      "block_index": 5,
+      "defined": true,
+      "evaluated_locations": 26906460,
+      "frame_index": 1,
+      "scale": 0.685,
+      "scale_count": 11,
+      "score": 0.0075193153665740154,
+      "x": 372,
+      "y": 1537
+    },
+    "reference_device": "D14",
+    "residual_sha256": "3a4e0c44156a734143a60c61976340e6a01354d8a64a51d8ae3e5f2c5981769c",
+    "scale_grid": [
+      0.681,
+      0.682,
+      0.683,
+      0.684,
+      0.685,
+      0.686,
+      0.687,
+      0.688,
+      0.689,
+      0.69,
+      0.691
+    ]
+  }
+]

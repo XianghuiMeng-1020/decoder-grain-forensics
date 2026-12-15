@@ -1,0 +1,18 @@
+{
+  "handoff_hash_inside_zip": false,
+  "packages": {
+    "PRIV12_R6A2_PI_HANDOFF.zip": {
+      "bytes": 47799318,
+      "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+    },
+    "PRIV12_R6A2_TEMPLATE_BANK_FULL.zip": {
+      "bytes": 429289464,
+      "sha256": "bd3c6e40a9fd4784958904e4fd236517294697dae5e4190e206bd1ca5e07d782"
+    },
+    "PRIV12_R6A2_TEMPLATE_BANK_PRECROP.zip": {
+      "bytes": 123890752,
+      "sha256": "1f0bc13acccbcbdef8c2583ff0ccc119e132f7b8c466bd359ea04f3797319f20"
+    }
+  },
+  "summary_inside_zip_excludes_handoff_hash": true
+}

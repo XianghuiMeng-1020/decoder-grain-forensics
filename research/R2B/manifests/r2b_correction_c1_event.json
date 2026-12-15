@@ -1,0 +1,10 @@
+{
+  "event": "r2b_correction_c1",
+  "timestamp_utc": "2026-12-05T16:19:56.714164+00:00",
+  "freeze_list_sha256": "db0f7cd20d9a18abdc33765f4367ec5172ff331f5f4897a72ccca371ca8c9088",
+  "file_count": 55,
+  "original_freeze_event_preserved": true,
+  "evaluation_native_outcomes_already_observed": true,
+  "encoded_fingerprints_observed_before_c1": false,
+  "note": "Capacity-only decoder correction. No scientific parameter was changed after native outcomes."
+}

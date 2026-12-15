@@ -1,0 +1,213 @@
+{
+  "threshold": 100,
+  "historical_rows": 12,
+  "distinct_source_recording_pairs": 4,
+  "physical_devices": [
+    "FV_D10",
+    "FV_D15",
+    "FV_D23",
+    "FV_D39"
+  ],
+  "physical_device_count": 4,
+  "minimum_pairs_required": 5,
+  "minimum_devices_required": 3,
+  "support": "INSUFFICIENT",
+  "pairs": [
+    {
+      "reference_recording": "FV_D10_R1",
+      "probe_recording": "FV_D10_P1",
+      "devices": [
+        "FV_D10"
+      ],
+      "repeated_observations": 4,
+      "observations": [
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "common_HGG",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D10_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D10_P1",
+          "devices": [
+            "FV_D10"
+          ]
+        },
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D10_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D10_P1",
+          "devices": [
+            "FV_D10"
+          ]
+        },
+        {
+          "cohort": "R6B2",
+          "condition": "FULL_CENTER",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1|FULL_CENTER",
+          "probe": "FV_D10_P1|FULL_CENTER",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D10_P1",
+          "devices": [
+            "FV_D10"
+          ]
+        },
+        {
+          "cohort": "R6B2",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1|FULL_COMMON_ORIGIN",
+          "probe": "FV_D10_P1|FULL_COMMON_ORIGIN",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D10_P1",
+          "devices": [
+            "FV_D10"
+          ]
+        }
+      ]
+    },
+    {
+      "reference_recording": "FV_D10_R1",
+      "probe_recording": "FV_D15_P1",
+      "devices": [
+        "FV_D10",
+        "FV_D15"
+      ],
+      "repeated_observations": 2,
+      "observations": [
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "common_HGG",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D15_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D15_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D15"
+          ]
+        },
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D15_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D15_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D15"
+          ]
+        }
+      ]
+    },
+    {
+      "reference_recording": "FV_D10_R1",
+      "probe_recording": "FV_D39_P1",
+      "devices": [
+        "FV_D10",
+        "FV_D39"
+      ],
+      "repeated_observations": 5,
+      "observations": [
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "common_HGG",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D39_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D39"
+          ]
+        },
+        {
+          "cohort": "R6CD",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1",
+          "probe": "FV_D39_P1",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D39"
+          ]
+        },
+        {
+          "cohort": "R6B2",
+          "condition": "FULL_CENTER",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1|FULL_CENTER",
+          "probe": "FV_D39_P1|FULL_CENTER",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D39"
+          ]
+        },
+        {
+          "cohort": "R6B2",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1|FULL_COMMON_ORIGIN",
+          "probe": "FV_D39_P1|FULL_COMMON_ORIGIN",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D39"
+          ]
+        },
+        {
+          "cohort": "R6B2",
+          "condition": "DELIVERY_CENTER",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D10_R1|DELIVERY_CENTER",
+          "probe": "FV_D39_P1|DELIVERY_CENTER",
+          "reference_recording": "FV_D10_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D10",
+            "FV_D39"
+          ]
+        }
+      ]
+    },
+    {
+      "reference_recording": "FV_D23_R1",
+      "probe_recording": "FV_D39_P1",
+      "devices": [
+        "FV_D23",
+        "FV_D39"
+      ],
+      "repeated_observations": 1,
+      "observations": [
+        {
+          "cohort": "R6B2",
+          "condition": "FULL_COMMON_ORIGIN",
+          "setting": "ordinary_peak_search",
+          "reference": "FV_D23_R1|FULL_COMMON_ORIGIN",
+          "probe": "FV_D39_P1|FULL_COMMON_ORIGIN",
+          "reference_recording": "FV_D23_R1",
+          "probe_recording": "FV_D39_P1",
+          "devices": [
+            "FV_D23",
+            "FV_D39"
+          ]
+        }
+      ]
+    }
+  ],
+  "counting_rule": "Different thresholds, spatial conditions, encoder profiles, and duplicate representations of the same source recordings are one pair."
+}

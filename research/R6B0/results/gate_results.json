@@ -1,0 +1,12 @@
+{
+  "C": {
+    "denominator": 4,
+    "passed": true,
+    "required": 3,
+    "unique": 4
+  },
+  "detail": "Gate C uses only the development reference set. External gates were not run.",
+  "external_cohort": "not_established",
+  "image_reference_qualified": false,
+  "video_enrollment_qualified": false
+}

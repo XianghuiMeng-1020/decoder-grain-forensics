@@ -1,0 +1,9 @@
+bank_id,recording_id,historical_frame_count,hypothesis_frame_count,seed_sequence_agreement,first_mismatch_index,e1_frames_with_grain,e1_num_y_points,e0_historical_frame_count,e0_frames_with_grain,sequence_realigned
+M02_A_REF,M02_A_R1,96,96,true,,96,2 3 4 5 6 7 8 9 10,96,0,false
+M02_A_REF,M02_A_R2,96,96,true,,96,4 5 6 7 8 9,96,0,false
+M02_B_REF,M02_B_R1,96,96,true,,96,2 3 4 5 6 7 8 9 13,96,0,false
+M02_B_REF,M02_B_R2,96,96,true,,96,2 3 4 5 6 7 8 9 10 11 12 13,96,0,false
+M02_A_P1,M02_A_P1,96,96,true,,96,2 3 4 5 6 7 8,96,0,false
+M02_A_P2,M02_A_P2,96,96,true,,96,2 3 4 5 6 7 8 10,96,0,false
+M02_B_P1,M02_B_P1,96,96,true,,96,2 4 5 6 7 8 9 10 11,96,0,false
+M02_B_P2,M02_B_P2,96,96,true,,96,2 3 4 5 6 7 8 9 10 11,96,0,false

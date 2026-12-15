@@ -1,0 +1,30 @@
+{
+  "acquired_devices_logged": [
+    "FV_D46",
+    "FV_D40",
+    "FV_D44",
+    "FV_D18",
+    "FV_D31",
+    "FV_D01"
+  ],
+  "blocked_branch": "canonicalization, Registration B, encoding, fingerprint extraction, and scientific evaluation",
+  "budget_seconds": 28800,
+  "completed_source_files": 12,
+  "encodes_completed": 0,
+  "gates": {
+    "A": "NOT_EVALUATED",
+    "B": "NOT_EVALUATED",
+    "C": "NOT_EVALUATED",
+    "D": "NOT_EVALUATED",
+    "E": "NOT_EVALUATED"
+  },
+  "manuscript_writing_authorized": false,
+  "r6e_gates_unchanged": true,
+  "r8a_gates_unchanged": true,
+  "reason": "The 8 hour active computation budget expired during source acquisition, before any canonical input, encode, fingerprint, or scientific score.",
+  "registration_b_created": false,
+  "run_started_utc": "2026-12-14T11:06:10Z",
+  "scientific_outcomes_observed": false,
+  "status": "R8B_RESOURCE_BLOCKED",
+  "utc": "2026-12-14T19:50:06Z"
+}

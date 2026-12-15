@@ -1,0 +1,13 @@
+profile,reason,recording_id,status
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D04_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D04_P1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D10_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D10_P1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D19_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D19_P1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D23_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D23_P1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D15_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D15_P1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D39_R1,BLOCKED
+AOM-E0,"libaom 3.12.1 is unavailable, so the AOM-E0 grain-off control was not encoded",FV_D39_P1,BLOCKED

@@ -1,0 +1,83 @@
+{
+  "sources": [
+    {
+      "relative_path": "resources/sources/D01_Samsung_GalaxyA40/Nat/jpeg-h264/L1/S1/D01_L1S1C4.mp4",
+      "bytes": 56130339,
+      "sha256": "a6a54f980882235918c11ff016d8a4a0088d8f388aaf64cd2b27ebaa49a28f42",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D01_Samsung_GalaxyA40/Nat/jpeg-h264/L2/S4/D01_L2S4C4.mp4",
+      "bytes": 57215327,
+      "sha256": "5aa96b4262c96027adfef4850aa9acdf56898a95347f1e41196f5550514ca9a1",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D18_Samsung_GalaxyS6/Nat/jpeg-h264/L1/S5/D18_L1S5C4.mp4",
+      "bytes": 55216510,
+      "sha256": "beb78db38d121e4245fdfe1124a9e79dc0bb61305d91e659ecfebcfd306122bd",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D18_Samsung_GalaxyS6/Nat/jpeg-h264/L2/S2/D18_L2S2C4.mp4",
+      "bytes": 56794730,
+      "sha256": "0b95634268024007f0fd50a25e8da4d54ead821a5b54308aa5e842d10f109b58",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D31_Xiaomi_MiA2Lite/Nat/jpeg-h264/L1/S2/D31_L1S2C4.mp4",
+      "bytes": 64831872,
+      "sha256": "4f58032526ccfbbb2fb6eeac9030a385c1a9d7319ce1d091124bd2257fcb6701",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D31_Xiaomi_MiA2Lite/Nat/jpeg-h264/L2/S1/D31_L2S1C4.mp4",
+      "bytes": 62514448,
+      "sha256": "6b7a17bec3df92493bb161330aa00bdb091eba6de529bead0572992802355d7e",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D40_Motorola_MotoG9Plus/Nat/jpeg-h264/L1/S1/D40_L1S1C4.mp4",
+      "bytes": 65393914,
+      "sha256": "c9fc8699b24616af07c3366d1a8bf3cf9ace47c5191d4107b2c9147426916945",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D40_Motorola_MotoG9Plus/Nat/jpeg-h264/L2/S2/D40_L2S2C4.mp4",
+      "bytes": 67778587,
+      "sha256": "053e9052ff73ae61a5efaf76b9fbeda36fae13b3fc5d458b1af17fe6580ef6de",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D44_Samsung_GalaxyS10/Nat/jpeg-h264/L1/S4/D44_L1S4C4.mp4",
+      "bytes": 56015857,
+      "sha256": "ea173fdf49a0ea8679eeae5d849844c230a494ed6d47b18ebf34d7cefeb92647",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D44_Samsung_GalaxyS10/Nat/jpeg-h264/L2/S2/D44_L2S2C4.mp4",
+      "bytes": 45893404,
+      "sha256": "b6615b2a20aac6c25a326babb005627305f390d9ea82b2cbc6f4b40978a9cfb6",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D46_Xiaomi_MiMix3/Nat/jpeg-h264/L1/S6/D46_L1S6C4.mp4",
+      "bytes": 64254166,
+      "sha256": "5cca47498745083f7cfb89b033fe4a7c0c2bff9417583478b7035c5e5d61ef81",
+      "redistributed": false
+    },
+    {
+      "relative_path": "resources/sources/D46_Xiaomi_MiMix3/Nat/jpeg-h264/L2/S5/D46_L2S5C4.mp4",
+      "bytes": 63882311,
+      "sha256": "8684175fb7a7b7bdd3bfe9b6995b626b86ef2c9d08b26d9c9bd5708146b8050d",
+      "redistributed": false
+    }
+  ],
+  "partials": [
+    {
+      "relative_path": "resources/sources/D46_Xiaomi_MiMix3/Nat/jpeg-h264/L1/S1/D46_L1S1C4.mp4.partial",
+      "bytes": 7340032,
+      "note": "incomplete download retained locally; not a registered source"
+    }
+  ]
+}

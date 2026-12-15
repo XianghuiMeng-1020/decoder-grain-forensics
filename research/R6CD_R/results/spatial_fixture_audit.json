@@ -1,0 +1,31 @@
+{
+  "ar_coeff_lag": 0,
+  "comparison_counts": {
+    "A_same_geometry_same_seed_same_origin": 12,
+    "B_horizontal_origin": 12,
+    "C_vertical_origin": 12,
+    "D_different_geometry_common_origin": 12,
+    "E_different_geometry_center_origin": 12,
+    "F_different_seed": 12
+  },
+  "comparisons": 72,
+  "content_dependent_grain_models_not_established": true,
+  "dav1d_version": "1.5.5",
+  "evidence_classes": {
+    "constant_carrier_equality": "neutral_luma is 128 and the recorded base-patch hash is the constant 128 patch.",
+    "natural_media_evidence": false,
+    "verified_independent_synthesis_invocations": "The retained manifest records two independent luma_difference calls per geometry, position and offset, and full_frame_replay_equal on those calls.",
+    "verified_numerical_replay_using_retained_arrays": "The retained representative array and the 72 recorded comparison rows are the replay evidence. This stage did not recompute the fixture."
+  },
+  "full_frame_replay_equal": 24,
+  "full_spatial_study_repeated": false,
+  "manifest_rows": 24,
+  "neutral_luma": 128,
+  "representative_array": {
+    "bytes": 4147328,
+    "copied_to": "research/R6CD_R/witnesses/representative_neutral_1920x1080_position0.npy",
+    "sha256": "6695d03fccb4ee9124bc824f9d3cd639f7742efeae7e3f80af049af8586acf1d",
+    "source": "research/R6CD/templates/representative_neutral_1920x1080_position0.npy"
+  },
+  "y_scaling0": 64
+}

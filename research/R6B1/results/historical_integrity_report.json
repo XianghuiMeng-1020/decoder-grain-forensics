@@ -1,0 +1,103 @@
+{
+  "archives": {
+    "predevelopment": {
+      "bytes": 193974,
+      "expected_sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5",
+      "match": true,
+      "path": "research/R6B0/r6b0_frozen_implementation_pre_development_scores.zip",
+      "sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5"
+    },
+    "r6a2_handoff": {
+      "bytes": 47799318,
+      "expected_sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f",
+      "match": true,
+      "path": "PRIV12_R6A2_PI_HANDOFF.zip",
+      "sha256": "bbd25256477f63c5f5e471c2b0ca8ef12ab4899f7e2cbb37dee11859b800df0f"
+    },
+    "r6b0r2_freeze": {
+      "bytes": 289740,
+      "expected_sha256": "0064f0a016ff4a277e25b4c9e147aead1140e3de14d9dfa0be2dcd34bb13f447",
+      "match": true,
+      "path": "research/R6B0R2/r6b0r2_frozen_implementation.zip",
+      "sha256": "0064f0a016ff4a277e25b4c9e147aead1140e3de14d9dfa0be2dcd34bb13f447"
+    },
+    "r6b0r2_handoff": {
+      "bytes": 169664352,
+      "expected_sha256": "8a6f62687f7429e19259331f9ff809a6e3d8461c2a60bea48d2737d860d602a8",
+      "match": true,
+      "path": "PRIV12_R6B0R2_PI_HANDOFF.zip",
+      "sha256": "8a6f62687f7429e19259331f9ff809a6e3d8461c2a60bea48d2737d860d602a8"
+    },
+    "r6b0r3_freeze": {
+      "bytes": 284656,
+      "expected_sha256": "288b9d9f17ec2a1312f5233ba3d8d439b5facac1239d321ff64deede0d5d2040",
+      "match": true,
+      "path": "research/R6B0R3/r6b0r3_frozen_implementation.zip",
+      "sha256": "288b9d9f17ec2a1312f5233ba3d8d439b5facac1239d321ff64deede0d5d2040"
+    },
+    "r6b0r3_handoff": {
+      "bytes": 221315605,
+      "expected_sha256": "0ec337488c8346b54d79b78560a3505e3617fd464d05f8b76f654686ef99d9e0",
+      "match": true,
+      "path": "PRIV12_R6B0R3_PI_HANDOFF.zip",
+      "sha256": "0ec337488c8346b54d79b78560a3505e3617fd464d05f8b76f654686ef99d9e0"
+    }
+  },
+  "historical_native_outcomes_already_observed": true,
+  "native_w2": {
+    "external": {
+      "auc": 0.8802083333333334,
+      "genuine_hits": 7,
+      "impostor_hits": 0,
+      "impostors": 24,
+      "probes": 8,
+      "unique": 7
+    },
+    "external_vs_full": {
+      "auc": 0.878125,
+      "genuine_hits": 7,
+      "impostor_hits": 0,
+      "impostors": 40,
+      "probes": 8,
+      "unique": 7
+    },
+    "full": {
+      "auc": 0.8902777777777777,
+      "genuine_hits": 9,
+      "impostor_hits": 1,
+      "impostors": 60,
+      "probes": 12,
+      "unique": 10
+    },
+    "impostor_crossings": [
+      {
+        "assignment": "still_evaluation",
+        "block_index": "1",
+        "defined": true,
+        "evaluated_locations": "231255972",
+        "frame_index": "2",
+        "genuine": false,
+        "origin": "historical_r6b0r3",
+        "phase": "evaluation",
+        "probe_device": "D06",
+        "quality": "native",
+        "reference_device": "D02",
+        "relation": "different_model_impostor",
+        "representation": "N",
+        "scale": "0.751",
+        "score": 0.011260079359747937,
+        "threshold": 0.011152018283414113,
+        "x": "160",
+        "y": "923"
+      }
+    ],
+    "match": true,
+    "tau_w0": 37.42570844441914,
+    "tau_w1": 0.0042335450054939135
+  },
+  "passed": true,
+  "population_false_positive_rate": false,
+  "prnu_commit": "91e1585a39287e26f9e770b71cf9124c35d9248d",
+  "prnu_module": "research/R2A/third_party/prnu-python/prnu/__init__.py",
+  "tau_n": 0.011152018283414113
+}

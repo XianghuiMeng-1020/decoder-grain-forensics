@@ -1,0 +1,25 @@
+{
+  "correction_freeze_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+  "crossing_surfaces_unchanged": {
+    "bytes": 583137991,
+    "path": "PRIV12_R4A_CROSSING_SURFACES.zip",
+    "sha256": "29625d8c9c870131793efa70d699bf8fb3569d70fffa7bb5f72bd448bf092c20"
+  },
+  "desktop": [
+    "outputs/export/PRIV12_R4A_PI_HANDOFF.zip"
+  ],
+  "handoff": {
+    "bytes": 57124258,
+    "members": 67,
+    "path": "PRIV12_R4A_PI_HANDOFF.zip",
+    "sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+    "verified": true
+  },
+  "original_freeze_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+  "previous_handoff_sha256": "60634437920405ed994ff6dc4fc036373e40398b24d5e93b6463893ba44d512d",
+  "replay_unchanged": {
+    "bytes": 55140724,
+    "path": "PRIV12_R3A_REPRESENTATIVE_REPLAY.zip",
+    "sha256": "1acbb43db5059f3fe459457a1caa6e9ad4e874125ad95e6a6666d1db430fc03c"
+  }
+}

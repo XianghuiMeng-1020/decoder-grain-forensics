@@ -1,0 +1,17 @@
+{
+  "exposed_floreview_devices": 6,
+  "exposed_keys": [
+    "FV_D04",
+    "FV_D10",
+    "FV_D15",
+    "FV_D19",
+    "FV_D23",
+    "FV_D39"
+  ],
+  "floreview_devices": 46,
+  "other_datasets_recorded_separately": [
+    "VideoACID physical devices are a different collection and do not make a FloreView device ineligible.",
+    "VISION flat-image devices D02, D05, D06, D14, D15 and D20 are a different collection and do not make a FloreView device ineligible."
+  ],
+  "r6b1_records_archive": "ABSENT"
+}

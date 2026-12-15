@@ -1,0 +1,203 @@
+{
+  "A": {
+    "freeze_before_scores": true,
+    "geometry": true,
+    "hidden_counterpart_separation": true,
+    "historical_hashes": true,
+    "local_missing_artifacts_match": true,
+    "observed_only_signature": true,
+    "state": "PASS"
+  },
+  "B": {
+    "complete": true,
+    "different_device": {
+      "correct_direction": 41,
+      "count": 48,
+      "defined": 48,
+      "mean_absolute_error": 0.0007126521032305913,
+      "mean_noop_absolute_error": 0.0013277982528256303,
+      "median_absolute_error": 0.00048379484332837334,
+      "median_noop_absolute_error": 0.0010892366751931132
+    },
+    "genuine": {
+      "correct_direction": 15,
+      "count": 16,
+      "defined": 16,
+      "mean_absolute_error": 0.0005489274134315738,
+      "mean_noop_absolute_error": 0.0009312840310582457,
+      "median_absolute_error": 0.00035112346224083334,
+      "median_noop_absolute_error": 0.0007775284258992226
+    },
+    "median_reduction_at_least_10_percent": true,
+    "quality": {
+      "Q10": {
+        "correct_direction": 7,
+        "count": 8,
+        "defined": 8,
+        "mean_absolute_error": 0.0005845246526737025,
+        "mean_no_worse": true,
+        "mean_noop_absolute_error": 0.0010106520133077441,
+        "median_absolute_error": 0.00035112346224083334,
+        "median_noop_absolute_error": 0.0008063396949348437
+      },
+      "Q18": {
+        "correct_direction": 8,
+        "count": 8,
+        "defined": 8,
+        "mean_absolute_error": 0.000513330174189445,
+        "mean_no_worse": true,
+        "mean_noop_absolute_error": 0.0008519160488087473,
+        "median_absolute_error": 0.00035917590954495735,
+        "median_noop_absolute_error": 0.0006730878961331245
+      }
+    },
+    "state": "PASS"
+  },
+  "C": {
+    "codec_strictly_better_than_each_control": true,
+    "medians": {
+      "codec:primary": 0.00035112346224083334,
+      "empirical:D02_D06_still_calibration": 0.0004467923988328874,
+      "phase:61201": 0.0007780831343652339,
+      "phase:61202": 0.0007753466730436778,
+      "phase:61203": 0.0007812798950403328,
+      "phase:61204": 0.0007767909231981207,
+      "wrong:128": 0.0007713485804459125,
+      "wrong:256": 0.00077973343699431,
+      "wrong:384": 0.0007778443524168325,
+      "wrong:512": 0.0007782686615271832
+    },
+    "state": "PASS"
+  },
+  "D": {
+    "codec_median_absolute_error": 0.00035112346224083334,
+    "codec_more_accurate": true,
+    "complete": true,
+    "empirical_median_absolute_error": 0.0004467923988328874,
+    "empirical_more_accurate": false,
+    "state": "PASS"
+  },
+  "E": {
+    "count": 96,
+    "expected": 96,
+    "hypothetical_threshold_changes": 0,
+    "limit": 0.0002,
+    "median_absolute_perturbation": 1.3342385968210906e-06,
+    "state": "PASS"
+  },
+  "F": {
+    "checks": [
+      {
+        "id": 1,
+        "name": "historical_input_hashes",
+        "status": "PASS"
+      },
+      {
+        "id": 2,
+        "name": "r6b1_missing_artifact_reconciliation",
+        "status": "PASS"
+      },
+      {
+        "id": 3,
+        "name": "fixed_location_score_reproduction",
+        "status": "PASS"
+      },
+      {
+        "id": 4,
+        "name": "search_reselection_identity",
+        "status": "PASS"
+      },
+      {
+        "id": 5,
+        "name": "neutral_full_resolution_template",
+        "status": "PASS"
+      },
+      {
+        "id": 6,
+        "name": "source_frame_seed_convention",
+        "status": "PASS"
+      },
+      {
+        "id": 7,
+        "name": "w2_geometric_transformation",
+        "status": "PASS"
+      },
+      {
+        "id": 8,
+        "name": "strip_and_window_coordinates",
+        "status": "PASS"
+      },
+      {
+        "id": 9,
+        "name": "template_centering_and_norm",
+        "status": "PASS"
+      },
+      {
+        "id": 10,
+        "name": "projection_identity",
+        "status": "PASS"
+      },
+      {
+        "id": 11,
+        "name": "signed_numerator",
+        "status": "PASS"
+      },
+      {
+        "id": 12,
+        "name": "denominator_factor",
+        "status": "PASS"
+      },
+      {
+        "id": 13,
+        "name": "undefined_zero_norm",
+        "status": "PASS"
+      },
+      {
+        "id": 14,
+        "name": "observed_only_signature",
+        "status": "PASS"
+      },
+      {
+        "id": 15,
+        "name": "inference_independence",
+        "status": "PASS"
+      },
+      {
+        "id": 16,
+        "name": "frozen_controls",
+        "status": "PASS"
+      },
+      {
+        "id": 17,
+        "name": "empirical_donor_separation",
+        "status": "PASS"
+      },
+      {
+        "id": 18,
+        "name": "comparison_accounting",
+        "status": "PASS"
+      },
+      {
+        "id": 19,
+        "name": "alias_aware_negative_evidence",
+        "status": "PASS"
+      },
+      {
+        "id": 20,
+        "name": "primary_error_definition",
+        "status": "PASS"
+      },
+      {
+        "id": 21,
+        "name": "gate_calculation",
+        "status": "PASS"
+      },
+      {
+        "id": 22,
+        "name": "prospective_freeze_integrity",
+        "status": "PASS"
+      }
+    ],
+    "state": "PASS"
+  }
+}

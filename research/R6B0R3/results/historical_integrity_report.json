@@ -1,0 +1,36 @@
+{
+  "predevelopment_members": 22,
+  "predevelopment_note": "The original pre-development zip was hashed in place. No retrospective snapshot was substituted.",
+  "r6b0_handoff": {
+    "bytes": 81288255,
+    "exists": true,
+    "expected_sha256": "5d795524fc4e77bbd353ec34fb11ac2fb1dde3730629659ca925a10c5a87eaf2",
+    "match": true,
+    "path": "PRIV12_R6B0_PI_HANDOFF.zip",
+    "sha256": "5d795524fc4e77bbd353ec34fb11ac2fb1dde3730629659ca925a10c5a87eaf2"
+  },
+  "r6b0_predevelopment": {
+    "bytes": 193974,
+    "exists": true,
+    "expected_sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5",
+    "match": true,
+    "path": "research/R6B0/r6b0_frozen_implementation_pre_development_scores.zip",
+    "sha256": "d5afcd8df52f7577c0b19491cc5aa4e5de9fc47e75fd3688f4826426f51d27d5"
+  },
+  "r6b0r2_freeze": {
+    "bytes": 289740,
+    "exists": true,
+    "expected_sha256": "0064f0a016ff4a277e25b4c9e147aead1140e3de14d9dfa0be2dcd34bb13f447",
+    "match": true,
+    "path": "research/R6B0R2/r6b0r2_frozen_implementation.zip",
+    "sha256": "0064f0a016ff4a277e25b4c9e147aead1140e3de14d9dfa0be2dcd34bb13f447"
+  },
+  "r6b0r2_handoff": {
+    "bytes": 169664352,
+    "exists": true,
+    "expected_sha256": "8a6f62687f7429e19259331f9ff809a6e3d8461c2a60bea48d2737d860d602a8",
+    "match": true,
+    "path": "PRIV12_R6B0R2_PI_HANDOFF.zip",
+    "sha256": "8a6f62687f7429e19259331f9ff809a6e3d8461c2a60bea48d2737d860d602a8"
+  }
+}

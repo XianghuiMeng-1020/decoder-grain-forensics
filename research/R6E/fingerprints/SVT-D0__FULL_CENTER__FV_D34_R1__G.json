@@ -1,0 +1,15 @@
+{
+  "manifest_row": {
+    "capture_class": "same_bitstream_decoder_grain_enabled",
+    "condition": "FULL_CENTER",
+    "device_key": "FV_D34",
+    "model_id": "Google_Pixel5",
+    "profile": "SVT-D0",
+    "recording_id": "FV_D34_R1",
+    "relative_path": "research/R6E/fingerprints/SVT-D0__FULL_CENTER__FV_D34_R1__G.npy",
+    "representation": "G",
+    "sha256": "bb43f8939da12e231d9b32d700a2496d2cd8eb7c2f3d39831ff459c0b4fd4a29",
+    "source_sha256": "fbcc7b964561bdcca92a9f2b5268fa0f4c4ce0d9f63bd619c4afd37c89c15a97"
+  },
+  "source_sha256": "fbcc7b964561bdcca92a9f2b5268fa0f4c4ce0d9f63bd619c4afd37c89c15a97"
+}

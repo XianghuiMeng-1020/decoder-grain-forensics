@@ -1,0 +1,270 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "evidence": {
+        "archives": [
+          {
+            "bytes": 395867915,
+            "expected_sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8",
+            "filename": "PRIV12_R3A_PI_HANDOFF.zip",
+            "found": true,
+            "label": "R3A",
+            "match": true,
+            "path": "PRIV12_R3A_PI_HANDOFF.zip",
+            "sha256": "9c64f547ed0312e370b56d803a0858b633d5553d7294e48deeddc507332d45e8"
+          },
+          {
+            "bytes": 34613751,
+            "expected_sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be",
+            "filename": "PRIV12_R4AR_PI_HANDOFF.zip",
+            "found": true,
+            "label": "R4AR",
+            "match": true,
+            "path": "PRIV12_R4AR_PI_HANDOFF.zip",
+            "sha256": "7e3480297029fda58de61be3921041df6392ec4ccd1dbe5cfb09c2daa22680be"
+          },
+          {
+            "bytes": 261369728,
+            "expected_sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0",
+            "filename": "PRIV12_R4B_PI_HANDOFF.zip",
+            "found": true,
+            "label": "R4B",
+            "match": true,
+            "path": "PRIV12_R4B_PI_HANDOFF.zip",
+            "sha256": "8c54d1cdffba663d4ae1c9a1175dbe2ade6ee99f5c7b1f9f20f2ada27d4452b0"
+          },
+          {
+            "bytes": 252431782,
+            "expected_sha256": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a",
+            "filename": "PRIV12_R5_PI_HANDOFF.zip",
+            "found": true,
+            "label": "R5",
+            "match": true,
+            "path": "PRIV12_R5_PI_HANDOFF.zip",
+            "sha256": "dfa7a991999d4e6a66fa0fce1ef7acb516d5ff3e5b4ae23c9b9fbb8389c01a2a"
+          }
+        ]
+      },
+      "name": "historical_archive_integrity",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "compared": 40,
+        "historical_primary_m02_rows": 40,
+        "mismatches": []
+      },
+      "name": "historical_fingerprint_identity",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "bytes": 368640,
+        "constant_128": true,
+        "fingerprint_load_refused_during_synthetic_phase": true,
+        "template_builder_calls_load": false
+      },
+      "name": "synthetic_fixture_independence",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "parameters": {
+          "dav1d_version": "1.5.5",
+          "effective_parameters": {
+            "ar_coeff_lag": 0,
+            "ar_coeff_shift": 6,
+            "bitdepth": 8,
+            "chroma_scaling_from_luma": 0,
+            "clip_to_restricted_range": 0,
+            "grain_scale_shift": 0,
+            "neutral_chroma": 128,
+            "neutral_luma": 128,
+            "num_uv_points_u": 0,
+            "num_uv_points_v": 0,
+            "num_y_points": 2,
+            "overlap_flag": 1,
+            "scaling_shift": 8,
+            "y_scaling0": 64,
+            "y_scaling1": 64,
+            "y_value0": 0,
+            "y_value1": 255
+          }
+        }
+      },
+      "name": "valid_registered_decoder_parameters",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "different_seed_unequal": true,
+        "matches_saved_fixture": true,
+        "replay_equal": true,
+        "variance": 65.8574133544498
+      },
+      "name": "deterministic_template_generation",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "block_count": 16,
+        "prefix_matches_linear_rule": true,
+        "seed_count": 2016,
+        "start": 7391,
+        "step": 3381,
+        "zero_state_inside_registered_span": false
+      },
+      "name": "correct_recurrence_implementation",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "blocks": 16,
+        "pair_defects": []
+      },
+      "name": "wrong_schedule_disjointness",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "alternate_shape": [
+          96,
+          160
+        ],
+        "primary_shape": [
+          384,
+          640
+        ],
+        "shifted_score": 0.8741258741258741,
+        "unshifted_score": 1.0
+      },
+      "name": "fixed_coordinate_support",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "defects": [],
+        "templates": 32
+      },
+      "name": "template_normalization",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "expected": 0.8432740427115678,
+        "negative": -0.8432740427115678,
+        "observed": 0.8432740427115678
+      },
+      "name": "signed_projection_correctness",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "report_status": "UNDEFINED",
+        "score": null
+      },
+      "name": "zero_norm_and_undefined_handling",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "inference_loads": 6,
+        "inference_module_imports_private_evaluation": false,
+        "missing_observed_paths": [],
+        "private_load_refused": true,
+        "unexpected_inference_paths": []
+      },
+      "name": "true_inference_input_isolation",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "extra_argument_rejected": true,
+        "scores_unchanged": true
+      },
+      "name": "inference_invariance_to_hidden_fixtures",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "comparisons": 8,
+        "different_physical_device": 4,
+        "genuine": 4,
+        "probes": [
+          "M02_A_P1",
+          "M02_A_P2",
+          "M02_B_P1",
+          "M02_B_P2"
+        ],
+        "references": [
+          "M02_A_REF",
+          "M02_B_REF"
+        ]
+      },
+      "name": "reference_probe_accounting",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "second": {
+          "margin": -0.09999999999999998,
+          "max_alternative_score": 0.3,
+          "positive_unique_rank_one": false,
+          "primary_score": 0.2,
+          "rank": 2,
+          "status": "DEFINED",
+          "tie": true
+        },
+        "tied": {
+          "margin": 0.0,
+          "max_alternative_score": 0.5,
+          "positive_unique_rank_one": false,
+          "primary_score": 0.5,
+          "rank": 1,
+          "status": "DEFINED",
+          "tie": true
+        },
+        "unique": {
+          "margin": 0.2,
+          "max_alternative_score": 0.0,
+          "positive_unique_rank_one": true,
+          "primary_score": 0.2,
+          "rank": 1,
+          "status": "DEFINED",
+          "tie": false
+        }
+      },
+      "name": "rank_and_tie_handling",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "changed": [],
+        "rehashed": 40
+      },
+      "name": "historical_array_immutability",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "expected_median": 0.25,
+        "toy_median": 0.25,
+        "undefined_denominator": 6
+      },
+      "name": "gate_calculation",
+      "passed": true
+    },
+    {
+      "evidence": {
+        "crc_error_member": null,
+        "leaked_outcome_members": [],
+        "member_mismatch": [],
+        "template_mismatch": [],
+        "zip_sha256": "5b3aee1d5aac2768321743b865dc92d35ba3cb7a88cb667c86ca9028da9d1c0a"
+      },
+      "name": "prospective_pilot_freeze_integrity",
+      "passed": true
+    }
+  ]
+}

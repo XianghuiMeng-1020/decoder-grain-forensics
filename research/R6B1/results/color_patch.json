@@ -1,0 +1,98 @@
+{
+  "cases": [
+    {
+      "actual_rgb": [
+        0,
+        0,
+        0
+      ],
+      "expected_rgb": [
+        0,
+        0,
+        0
+      ],
+      "mode": "limited",
+      "name": "limited_black",
+      "pass": true
+    },
+    {
+      "actual_rgb": [
+        255,
+        255,
+        255
+      ],
+      "expected_rgb": [
+        255,
+        255,
+        255
+      ],
+      "mode": "limited",
+      "name": "limited_white",
+      "pass": true
+    },
+    {
+      "actual_rgb": [
+        0,
+        0,
+        0
+      ],
+      "expected_rgb": [
+        0,
+        0,
+        0
+      ],
+      "mode": "full",
+      "name": "full_black",
+      "pass": true
+    },
+    {
+      "actual_rgb": [
+        255,
+        255,
+        255
+      ],
+      "expected_rgb": [
+        255,
+        255,
+        255
+      ],
+      "mode": "full",
+      "name": "full_white",
+      "pass": true
+    },
+    {
+      "actual_rgb": {
+        "full": [
+          218,
+          104,
+          15
+        ],
+        "limited": [
+          233,
+          103,
+          1
+        ]
+      },
+      "expected_rgb": "different",
+      "mode": "both",
+      "name": "colored_full_differs_from_limited",
+      "pass": true
+    },
+    {
+      "actual_rgb": [
+        128,
+        128,
+        128
+      ],
+      "expected_rgb": [
+        128,
+        128,
+        128
+      ],
+      "mode": "full",
+      "name": "full_neutral_midgray",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

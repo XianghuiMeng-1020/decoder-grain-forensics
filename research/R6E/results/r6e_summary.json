@@ -1,0 +1,364 @@
+{
+  "created_utc": "2026-12-13T20:46:23.443547+00:00",
+  "eligible_devices": 31,
+  "freeze_sha256": "f7b6d02e58e1f431a1147d641c20fff476149c45b0e9948bc273825e670636cc",
+  "gates": [
+    {
+      "devices": 8,
+      "encodes": 16,
+      "gate": "A",
+      "name": "integrity_and_independence",
+      "overlap": [],
+      "status": "PASS"
+    },
+    {
+      "comparison_groups": 64,
+      "criterion": "minimum_witness_not_a_prevalence",
+      "devices_in_different_device_joint_crossings": 8,
+      "different_device_joint_crossings": 45,
+      "gate": "B",
+      "genuine_joint_crossings": 7,
+      "joint_crossings": 52,
+      "name": "mechanism_confirmation",
+      "pairs": [
+        [
+          "FV_D36",
+          "FV_D36"
+        ],
+        [
+          "FV_D36",
+          "FV_D32"
+        ],
+        [
+          "FV_D36",
+          "FV_D41"
+        ],
+        [
+          "FV_D36",
+          "FV_D38"
+        ],
+        [
+          "FV_D36",
+          "FV_D26"
+        ],
+        [
+          "FV_D36",
+          "FV_D09"
+        ],
+        [
+          "FV_D36",
+          "FV_D29"
+        ],
+        [
+          "FV_D32",
+          "FV_D36"
+        ],
+        [
+          "FV_D32",
+          "FV_D32"
+        ],
+        [
+          "FV_D32",
+          "FV_D34"
+        ],
+        [
+          "FV_D32",
+          "FV_D41"
+        ],
+        [
+          "FV_D32",
+          "FV_D38"
+        ],
+        [
+          "FV_D32",
+          "FV_D26"
+        ],
+        [
+          "FV_D32",
+          "FV_D09"
+        ],
+        [
+          "FV_D32",
+          "FV_D29"
+        ],
+        [
+          "FV_D34",
+          "FV_D36"
+        ],
+        [
+          "FV_D34",
+          "FV_D26"
+        ],
+        [
+          "FV_D34",
+          "FV_D09"
+        ],
+        [
+          "FV_D41",
+          "FV_D36"
+        ],
+        [
+          "FV_D41",
+          "FV_D32"
+        ],
+        [
+          "FV_D41",
+          "FV_D41"
+        ],
+        [
+          "FV_D41",
+          "FV_D38"
+        ],
+        [
+          "FV_D41",
+          "FV_D26"
+        ],
+        [
+          "FV_D41",
+          "FV_D09"
+        ],
+        [
+          "FV_D41",
+          "FV_D29"
+        ],
+        [
+          "FV_D38",
+          "FV_D36"
+        ],
+        [
+          "FV_D38",
+          "FV_D32"
+        ],
+        [
+          "FV_D38",
+          "FV_D41"
+        ],
+        [
+          "FV_D38",
+          "FV_D38"
+        ],
+        [
+          "FV_D38",
+          "FV_D26"
+        ],
+        [
+          "FV_D38",
+          "FV_D09"
+        ],
+        [
+          "FV_D38",
+          "FV_D29"
+        ],
+        [
+          "FV_D26",
+          "FV_D36"
+        ],
+        [
+          "FV_D26",
+          "FV_D32"
+        ],
+        [
+          "FV_D26",
+          "FV_D41"
+        ],
+        [
+          "FV_D26",
+          "FV_D38"
+        ],
+        [
+          "FV_D26",
+          "FV_D26"
+        ],
+        [
+          "FV_D26",
+          "FV_D09"
+        ],
+        [
+          "FV_D26",
+          "FV_D29"
+        ],
+        [
+          "FV_D09",
+          "FV_D36"
+        ],
+        [
+          "FV_D09",
+          "FV_D32"
+        ],
+        [
+          "FV_D09",
+          "FV_D41"
+        ],
+        [
+          "FV_D09",
+          "FV_D26"
+        ],
+        [
+          "FV_D09",
+          "FV_D09"
+        ],
+        [
+          "FV_D09",
+          "FV_D29"
+        ],
+        [
+          "FV_D29",
+          "FV_D36"
+        ],
+        [
+          "FV_D29",
+          "FV_D32"
+        ],
+        [
+          "FV_D29",
+          "FV_D41"
+        ],
+        [
+          "FV_D29",
+          "FV_D38"
+        ],
+        [
+          "FV_D29",
+          "FV_D26"
+        ],
+        [
+          "FV_D29",
+          "FV_D09"
+        ],
+        [
+          "FV_D29",
+          "FV_D29"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "applicable": 52,
+      "coverage": 1.0,
+      "gate": "C",
+      "joint_cases": 52,
+      "name": "ccev_aggregate_confirmation",
+      "not_established": 0,
+      "status": "PASS",
+      "supported": 52,
+      "supported_control_recordings": [],
+      "supported_native_or_base_controls": 0,
+      "unavailable": 0
+    },
+    {
+      "device_genuine_absolute_error": {
+        "FV_D09": 0.00043296903032423017,
+        "FV_D26": 0.0001395771322056298,
+        "FV_D29": 0.00011767530879255774,
+        "FV_D32": 0.0002838152176298332,
+        "FV_D34": 0.0003289472192639824,
+        "FV_D36": 0.00027755205719857533,
+        "FV_D38": 0.00046581602248887337,
+        "FV_D41": 2.4741904592218405e-05
+      },
+      "different_device_comparisons": 56,
+      "different_device_median_absolute_error": 0.00026532908721653393,
+      "different_device_noop_median_absolute_error": 0.0003687329440872941,
+      "empirical_donor": "UNAVAILABLE",
+      "empirical_superiority_claimed": false,
+      "gate": "D",
+      "genuine_comparisons": 8,
+      "genuine_improved_count": 5,
+      "genuine_improved_fraction": 0.625,
+      "genuine_median_absolute_error": 0.00028068363741420426,
+      "genuine_noop_median_absolute_error": 0.0003700315028468134,
+      "leave_one_device_out": [
+        {
+          "different_device_median_absolute_error": 0.00024307135007274096,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D09"
+        },
+        {
+          "different_device_median_absolute_error": 0.00026532908721653393,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D26"
+        },
+        {
+          "different_device_median_absolute_error": 0.00021048732461960212,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D29"
+        },
+        {
+          "different_device_median_absolute_error": 0.0003252405915433168,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D32"
+        },
+        {
+          "different_device_median_absolute_error": 0.0003112992851367209,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D34"
+        },
+        {
+          "different_device_median_absolute_error": 0.00021048732461960212,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D36"
+        },
+        {
+          "different_device_median_absolute_error": 0.00024307135007274096,
+          "genuine_median_absolute_error": 0.00027755205719857533,
+          "genuine_remaining": 7,
+          "left_out": "FV_D38"
+        },
+        {
+          "different_device_median_absolute_error": 0.0001907135506708941,
+          "genuine_median_absolute_error": 0.0002838152176298332,
+          "genuine_remaining": 7,
+          "left_out": "FV_D41"
+        }
+      ],
+      "name": "ccev_w2_confirmation",
+      "pass": false,
+      "primary_condition": "FULL_CENTER",
+      "status": "NOT_ESTABLISHED"
+    }
+  ],
+  "handoff": {
+    "bytes": 5482599,
+    "path": "PRIV12_R6E_PI_HANDOFF.zip",
+    "sha256": "9b6cb5f41bc47447ee8fc545f9c623c4fd9c0cb44a36a2935d27dc717c35c89c",
+    "supplements": [
+      {
+        "bytes": 103142092,
+        "path": "PRIV12_R6E_BITSTREAMS.zip",
+        "sha256": "c7f3efba74cfdd45d4499598d2907842e24041375b3210922d21d02361b5fd6d"
+      },
+      {
+        "bytes": 94501998,
+        "path": "PRIV12_R6E_FINGERPRINTS.zip",
+        "sha256": "f7d4686b46d6883f9376f6cdb16b79f1375f26e42ed32a6fb9aff5450b82d36d"
+      },
+      {
+        "bytes": 188900540,
+        "path": "PRIV12_R6E_TEMPLATES.zip",
+        "sha256": "644e2e08c77ce57a5a5bfb342b854f770e4579cb5db8b483334923f9691bcc4f"
+      }
+    ]
+  },
+  "historical_r6b1_records": "ABSENT",
+  "manuscript_writing_authorized": false,
+  "profile": "SVT-D0",
+  "publication_readiness_awarded": false,
+  "r7_authorized": false,
+  "reporting_closure": {
+    "alignment_rows": 24,
+    "joint_rows": 216,
+    "original_score_csv_preserved": true,
+    "probe_alignments": 12,
+    "quantity_cells_relabeled": 288,
+    "reference_alignments": 12,
+    "score_rows": 1440,
+    "working_libaom_byte_identical_to_historical_cellar": false
+  },
+  "status": "R6E_COMPLETE_PENDING_PI_AUDIT"
+}

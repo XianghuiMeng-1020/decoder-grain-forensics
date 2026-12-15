@@ -1,0 +1,5 @@
+quality,candidate_set,track,threshold,unique,unique_denominator,genuine_hits,genuine_denominator,impostor_hits,impostor_denominator,auc,required_unique,required_genuine,maximum_impostor_crossings,state
+Q18,external,N,0.011152018283414113,6,8,6,8,0,24,0.796875,6,6,2,PASS
+Q18,external,B,0.0115240008891033,6,8,6,8,0,24,0.796875,6,6,2,PASS
+Q10,external,N,0.011152018283414113,7,8,6,8,1,24,0.9010416666666666,6,6,2,PASS
+Q10,external,B,0.011373182452769135,7,8,6,8,1,24,0.9010416666666666,6,6,2,PASS

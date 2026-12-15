@@ -1,0 +1,207 @@
+{
+  "devices": [
+    {
+      "key": "FV_D46",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Xiaomi_MiMix3",
+      "official": "D46_Xiaomi_MiMix3",
+      "rank_digest": "0d07912f28ed73bd3fef681149a5ababfe9c5811cca6f9e6d43e14f624742700",
+      "short": "D46"
+    },
+    {
+      "key": "FV_D40",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Motorola_MotoG9Plus",
+      "official": "D40_Motorola_MotoG9Plus",
+      "rank_digest": "0faa19537684be2772d37e77316b068b47e7064783d7b3b0eee3a7eec07fa9ca",
+      "short": "D40"
+    },
+    {
+      "key": "FV_D44",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyS10",
+      "official": "D44_Samsung_GalaxyS10",
+      "rank_digest": "3295b97e6fd17ba9c5ffa5110367014d785c6b735f3cb8a211da76b5a2bc845f",
+      "short": "D44"
+    },
+    {
+      "key": "FV_D18",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyS6",
+      "official": "D18_Samsung_GalaxyS6",
+      "rank_digest": "4a86f5f0cca07c3cfaf1e16bdae9be986feb41548b3e5c29f82b98f9f210410d",
+      "short": "D18"
+    },
+    {
+      "key": "FV_D31",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Xiaomi_MiA2Lite",
+      "official": "D31_Xiaomi_MiA2Lite",
+      "rank_digest": "53da128b9adfc1a5612e2f2b70ca8bde78014a00d99637cc232aebb41e0ab3f5",
+      "short": "D31"
+    },
+    {
+      "key": "FV_D01",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyA40",
+      "official": "D01_Samsung_GalaxyA40",
+      "rank_digest": "53f7c3f5e068727393179349456e9ec4045639a4b54f9b23745c4bfc48e7a40f",
+      "short": "D01"
+    },
+    {
+      "key": "FV_D17",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyS21+",
+      "official": "D17_Samsung_GalaxyS21+",
+      "rank_digest": "579277c36aa02ca4b89f3de61415852d21f5e2e209a9955cb8314b43cb9f6012",
+      "short": "D17"
+    },
+    {
+      "key": "FV_D21",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "OnePlus_6T",
+      "official": "D21_OnePlus_6T",
+      "rank_digest": "67a9850be1829d8372baacda206d4c2aa076d14423c6852ff94fdc335bb8a119",
+      "short": "D21"
+    },
+    {
+      "key": "FV_D43",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "OnePlus_8T",
+      "official": "D43_OnePlus_8T",
+      "rank_digest": "6c5d2b27b7c5a631c8babd265ea658accf8248c8917b1683bdc8a2ddeb52c100",
+      "short": "D43"
+    },
+    {
+      "key": "FV_D20",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Xiaomi_RedmiNote8",
+      "official": "D20_Xiaomi_RedmiNote8",
+      "rank_digest": "7143884fb2b333e0222c6356dc5108b0e791224dfd9ea4c85cf50c136546071c",
+      "short": "D20"
+    },
+    {
+      "key": "FV_D30",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyS10+",
+      "official": "D30_Samsung_GalaxyS10+",
+      "rank_digest": "85ced44fccae30757b4b44c237cc3bd18aafb3fc0351ab8104b15d453ee83669",
+      "short": "D30"
+    },
+    {
+      "key": "FV_D42",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "LG_G7ThinQ",
+      "official": "D42_LG_G7ThinQ",
+      "rank_digest": "8cd60d9d74d257c1009fd6ddf9942a78e7b470fd33d66be176056b4a276363fe",
+      "short": "D42"
+    },
+    {
+      "key": "FV_D12",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Huawei_P30Lite",
+      "official": "D12_Huawei_P30Lite",
+      "rank_digest": "942395a65aa11130c3d5c2d9abff7f1d09c22dfe4c77f59c506a526afd5a3e51",
+      "short": "D12"
+    },
+    {
+      "key": "FV_D11",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Huawei_Mate10Lite",
+      "official": "D11_Huawei_Mate10Lite",
+      "rank_digest": "970dd2fb90c5e6a5c6829e35b862191084ee8a97f19dca327a6406b8c40c3d10",
+      "short": "D11"
+    },
+    {
+      "key": "FV_D25",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyS20+",
+      "official": "D25_Samsung_GalaxyS20+",
+      "rank_digest": "adba0822591f574eefd66e448f22d708dd56ea5be9d3fd9943c9e772ee7f506a",
+      "short": "D25"
+    },
+    {
+      "key": "FV_D33",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Huawei_Mate10Pro",
+      "official": "D33_Huawei_Mate10Pro",
+      "rank_digest": "c035250e46fecae8ebbda6ff6c7f94b27766e634dc6ee7244cb06cd13516e50b",
+      "short": "D33"
+    },
+    {
+      "key": "FV_D05",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Huawei_P9Lite",
+      "official": "D05_Huawei_P9Lite",
+      "rank_digest": "dc37dc54279004b993c65abaaecf3ee4486a81b6aea97a844f57335d40bb6749",
+      "short": "D05"
+    },
+    {
+      "key": "FV_D07",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyNote8",
+      "official": "D07_Samsung_GalaxyNote8",
+      "rank_digest": "e341f460346bccc889e805773db4bd500cfc78c117f5bd58c280b2a4f97773ff",
+      "short": "D07"
+    },
+    {
+      "key": "FV_D16",
+      "l1_candidates": 6,
+      "l2_candidates": 5,
+      "metadata_only": true,
+      "model": "Samsung_GalaxyA12",
+      "official": "D16_Samsung_GalaxyA12",
+      "rank_digest": "fdd068f49402d538f2f400bb2d9ab99e171c6fd22f6ec1882c308be338224b49",
+      "short": "D16"
+    }
+  ],
+  "eligible_device_count": 19,
+  "geometry": "1920x1080",
+  "intended_first_six": [
+    "FV_D46",
+    "FV_D40",
+    "FV_D44",
+    "FV_D18",
+    "FV_D31",
+    "FV_D01"
+  ],
+  "metadata_minimum_frames": 240,
+  "note": "Metadata ranking is not the registered scientific cohort until acquisition and canonicalization succeed.",
+  "rank_salt": "PRIV12-R8B-20261214"
+}

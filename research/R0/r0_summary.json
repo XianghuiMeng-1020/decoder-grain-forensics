@@ -1,0 +1,151 @@
+{
+  "status": "LOCAL_WORKSPACE_READY",
+  "workspace": ".",
+  "archive": {
+    "path": "historical/PI_audited_archives/PRIV12_P0_PI_HANDOFF.zip",
+    "present": true,
+    "bytes": 221546926,
+    "size_match": true,
+    "sha256": "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1",
+    "sha256_match": true,
+    "crc_bad_member": null,
+    "zip_member_count": 183,
+    "internal_manifest_lines": 182,
+    "internal_manifest_matched": 182,
+    "internal_manifest_mismatches": [],
+    "status": "VERIFIED"
+  },
+  "bitstream_matches": 12,
+  "yuv_matches": 24,
+  "luma_matches": 24,
+  "numerical": {
+    "compared_rows": 168,
+    "max_abs_error": 2.0941581801992015e-14,
+    "within_tolerance": true,
+    "anchors": {
+      "A": {
+        "devices": [
+          "D04",
+          "D06"
+        ],
+        "measured": {
+          "grain_T0": 0.8221962554655984,
+          "grain_T1": 0.0029234923683601347,
+          "grain_T5": 3.9238021434184606e-05,
+          "grain_off_residual_T0": -0.0018420002990876382,
+          "grain_on_residual_T0": 0.685607896516554,
+          "residual_delta_T0": 0.6857042775675475,
+          "direct_covariance_T0": 0.41416417561635266
+        },
+        "archived_summary": {
+          "grain_T0": 0.8221962554655984,
+          "grain_T1": 0.0029234923683601347,
+          "grain_T5": 3.9238021434184606e-05,
+          "residual_delta_T0": 0.6857042775675478,
+          "direct_covariance_T0": 0.41416417561635266
+        },
+        "anchor_abs_error": {
+          "grain_T0": 0.0,
+          "grain_T1": 0.0,
+          "grain_T5": 0.0,
+          "residual_delta_T0": 3.3306690738754696e-16,
+          "direct_covariance_T0": 0.0
+        },
+        "temporal": {
+          "T0": {
+            "grain_corr": 0.8221962554655984,
+            "off_corr": -0.0018420002990876382,
+            "on_corr": 0.685607896516554,
+            "delta_corr": 0.6857042775675475,
+            "grain_grain": 0.41416417561635266,
+            "count": 16
+          },
+          "T1": {
+            "grain_corr": 0.0029234923683601347,
+            "off_corr": -0.0020344793452319173,
+            "on_corr": 0.0014915341335000705,
+            "delta_corr": 0.004939890710258279,
+            "grain_grain": 0.0011108677235259956,
+            "count": 15
+          },
+          "T5": {
+            "grain_corr": 3.9238021434184606e-05,
+            "off_corr": -0.000583612151291327,
+            "on_corr": 0.0008746574810704906,
+            "delta_corr": 0.0001786269290638548,
+            "grain_grain": 0.0006435521350491584,
+            "count": 11
+          }
+        },
+        "within_tolerance": true
+      },
+      "B": {
+        "devices": [
+          "D07",
+          "D08"
+        ],
+        "measured": {
+          "grain_T0": 0.8111454292774773,
+          "grain_T1": -0.00040697126491482516,
+          "grain_T5": 0.002029310268750617,
+          "grain_off_residual_T0": 0.004089144482202144,
+          "grain_on_residual_T0": 0.622545536219269,
+          "residual_delta_T0": 0.6227341573752189,
+          "direct_covariance_T0": 0.3203104529594842
+        },
+        "archived_summary": {
+          "grain_T0": 0.8111454292774773,
+          "grain_T1": -0.00040697126491482516,
+          "grain_T5": 0.002029310268750617,
+          "residual_delta_T0": 0.622734157375219,
+          "direct_covariance_T0": 0.3203104529594842
+        },
+        "anchor_abs_error": {
+          "grain_T0": 0.0,
+          "grain_T1": 0.0,
+          "grain_T5": 0.0,
+          "residual_delta_T0": 1.1102230246251565e-16,
+          "direct_covariance_T0": 0.0
+        },
+        "temporal": {
+          "T0": {
+            "grain_corr": 0.8111454292774773,
+            "off_corr": 0.004089144482202144,
+            "on_corr": 0.622545536219269,
+            "delta_corr": 0.6227341573752189,
+            "grain_grain": 0.3203104529594842,
+            "count": 16
+          },
+          "T1": {
+            "grain_corr": -0.00040697126491482516,
+            "off_corr": 0.001979889913758984,
+            "on_corr": 0.0033601043045848157,
+            "delta_corr": -0.0002722807068556146,
+            "grain_grain": 0.0012105612587560222,
+            "count": 15
+          },
+          "T5": {
+            "grain_corr": 0.002029310268750617,
+            "off_corr": 0.003227115407394781,
+            "on_corr": -0.0004686654101072446,
+            "delta_corr": 0.0002817178104302662,
+            "grain_grain": 0.0001338817919904121,
+            "count": 11
+          }
+        },
+        "within_tolerance": true
+      }
+    },
+    "failures": []
+  },
+  "decoder": "1.5.3",
+  "ffmpeg": "ffmpeg version 8.0.1 Copyright (c) 2000-2025 the FFmpeg developers",
+  "integrity_utility": {
+    "mode": "integrity-only",
+    "checked_utc": "2026-12-05T03:38:46.520063+00:00",
+    "mandatory_failure_categories": 0
+  },
+  "native_flat_blocking": false,
+  "outdoor_downloaded": false,
+  "workspace_zip_locally_present": false
+}

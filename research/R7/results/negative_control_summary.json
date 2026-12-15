@@ -1,0 +1,46 @@
+{
+  "groups": [
+    {
+      "condition": "FULL_CENTER",
+      "maximum_absolute_perturbation": 8.961840336144458e-06,
+      "median_absolute_perturbation": 1.244106191865919e-06,
+      "n": 64,
+      "representation": "N",
+      "worst_probe": "FV_D29",
+      "worst_reference": "FV_D26"
+    },
+    {
+      "condition": "FULL_CENTER",
+      "maximum_absolute_perturbation": 9.949751443827934e-06,
+      "median_absolute_perturbation": 1.4127933288675572e-06,
+      "n": 64,
+      "representation": "B",
+      "worst_probe": "FV_D29",
+      "worst_reference": "FV_D26"
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "maximum_absolute_perturbation": 4.935910007179169e-06,
+      "median_absolute_perturbation": 3.39146477556021e-07,
+      "n": 64,
+      "representation": "N",
+      "worst_probe": "FV_D41",
+      "worst_reference": "FV_D26"
+    },
+    {
+      "condition": "FULL_COMMON_ORIGIN",
+      "maximum_absolute_perturbation": 4.1693392085389094e-06,
+      "median_absolute_perturbation": 8.347247512239999e-07,
+      "n": 64,
+      "representation": "B",
+      "worst_probe": "FV_D41",
+      "worst_reference": "FV_D26"
+    }
+  ],
+  "overall": {
+    "maximum_absolute_perturbation": 9.949751443827934e-06,
+    "median_absolute_perturbation": 8.347247512239999e-07,
+    "n": 256,
+    "threshold_changes": 0
+  }
+}

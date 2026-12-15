@@ -1,0 +1,135 @@
+{
+  "mandatory_checks": [
+    {
+      "id": 1,
+      "name": "historical_archive_identities",
+      "status": "PASS"
+    },
+    {
+      "id": 2,
+      "name": "reference_fingerprint_identities",
+      "status": "PASS"
+    },
+    {
+      "id": 3,
+      "name": "registered_source_identities",
+      "status": "PASS"
+    },
+    {
+      "id": 4,
+      "name": "source_frame_correspondence",
+      "status": "PASS"
+    },
+    {
+      "id": 5,
+      "name": "native_display_geometry",
+      "status": "PASS"
+    },
+    {
+      "id": 6,
+      "name": "canonical_rgb_control",
+      "status": "PASS"
+    },
+    {
+      "id": 7,
+      "name": "encoder_configurations",
+      "status": "PASS"
+    },
+    {
+      "id": 8,
+      "name": "same_bitstream_bg",
+      "status": "PASS"
+    },
+    {
+      "id": 9,
+      "name": "e0_negative_controls",
+      "status": "PASS"
+    },
+    {
+      "id": 10,
+      "name": "matched_base",
+      "status": "PASS"
+    },
+    {
+      "id": 11,
+      "name": "frozen_prnu",
+      "status": "PASS"
+    },
+    {
+      "id": 12,
+      "name": "scale_and_strips",
+      "status": "PASS"
+    },
+    {
+      "id": 13,
+      "name": "cache_identity",
+      "status": "PASS"
+    },
+    {
+      "id": 14,
+      "name": "calibration_completeness",
+      "status": "PASS"
+    },
+    {
+      "id": 15,
+      "name": "calibration_freeze_before_evaluation",
+      "status": "PASS"
+    },
+    {
+      "id": 16,
+      "name": "threshold_reproduction",
+      "status": "PASS"
+    },
+    {
+      "id": 17,
+      "name": "comparison_accounting",
+      "status": "PASS"
+    },
+    {
+      "id": 18,
+      "name": "genuine_impostor_labels",
+      "status": "PASS"
+    },
+    {
+      "id": 19,
+      "name": "rank_and_tie",
+      "status": "PASS"
+    },
+    {
+      "id": 20,
+      "name": "individual_qualification_logic",
+      "status": "PASS"
+    },
+    {
+      "id": 21,
+      "name": "witness_logic",
+      "status": "PASS"
+    },
+    {
+      "id": 22,
+      "name": "fixed_location_reproduction",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": 23,
+      "name": "search_reselection_identity",
+      "status": "NOT_EXECUTED"
+    },
+    {
+      "id": 24,
+      "name": "historical_score_immutability",
+      "status": "PASS"
+    },
+    {
+      "id": 25,
+      "name": "prospective_freeze",
+      "status": "PASS"
+    },
+    {
+      "id": 26,
+      "name": "representative_replay",
+      "status": "PASS"
+    }
+  ],
+  "synthetic_checks_are_not_empirical_degradation": true
+}

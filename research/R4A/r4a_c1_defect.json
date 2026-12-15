@@ -1,0 +1,11 @@
+{
+  "affected_history_rows": 64,
+  "cfea_outcomes_already_observed": true,
+  "component_tables_recomputed": false,
+  "scientific_score_formulas_changed": false,
+  "studies_affected": [
+    "R2B n96 factorial",
+    "R2B n96 E0 control"
+  ],
+  "summary": "The R2B historical-score join kept the last row for each off/off key. Prefix-96 native-reference rows overwrote factorial BB rows, so 64 history flags failed although the CFEA scores matched the factorial archive. The join now keeps matrix_kind same. Score formulas and stored component values were not recomputed."
+}

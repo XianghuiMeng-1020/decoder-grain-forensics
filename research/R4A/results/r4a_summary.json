@@ -1,0 +1,229 @@
+{
+  "beyond_b3": "B3 reports only the grain-off score. On the 60 primary evaluation different-device cells, GG fixed PCE exceeds BB in 60 and 50 reach the diagnostic value 100. Among the 50 cells where GG reaches 100 and BB does not, the median signed joint ratio is 0.9970817384008972 and the joint term is the largest absolute component in 50 cells. That identifies the correlation term B3 does not report. It is not a claim that M3 is a better camera classifier, and this inspected cohort is not an untouched confirmation.",
+  "cells_are_not_independent_devices": true,
+  "correction": {
+    "affected_history_rows": 64,
+    "cause": "R2B off/off historical rows from matrix_kind other than same overwrote factorial BB for prefix 96.",
+    "correction_freeze_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+    "event": "c1_history_join",
+    "original_freeze_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+    "original_freeze_unchanged": true,
+    "outcomes_observed_before_correction": true,
+    "previous_handoff_sha256": "60634437920405ed994ff6dc4fc036373e40398b24d5e93b6463893ba44d512d",
+    "scientific_scores_recomputed": false
+  },
+  "correctness_failed": [],
+  "correctness_passed_after_correction": 42,
+  "diagnostic_thresholds_are_not_operating_points": true,
+  "elapsed_seconds": 188.99523679199956,
+  "exploratory_precheck": {
+    "a_peak_positive": 60,
+    "c_dd_positive": 60,
+    "gg_fixed_at_least_100": 50,
+    "gg_fixed_exceeds_bb": 60,
+    "median_minus_pi_approximation": 8.97171226199589e-13,
+    "median_signed_joint_ratio_among_crossings": 0.9970817384008972,
+    "n_evaluation_different_device": 60,
+    "not_a_preregistered_confirmation": true,
+    "pi_approximate_median": 0.9970817384,
+    "status": "post_observation_method_development_evidence"
+  },
+  "held_out_confirmation": false,
+  "historical_r3a_scores_previously_observed": true,
+  "hypotheses": {
+    "H1_joint_component_on_decoder_dependent_crossings": {
+      "joint_is_largest_absolute_component": 50,
+      "median_joint_magnitude_ratio": 0.9666218529398068,
+      "median_joint_ratio": 0.9970817384008972,
+      "n_crossings_gg100_bb_below": 50
+    },
+    "H2_peak_and_background": {
+      "median_A_background": -649.076283689984,
+      "median_A_peak": 2056.3193273293496,
+      "negative_A_background": 50,
+      "negative_A_peak": 0
+    },
+    "H3_reselection_not_identical_to_fixed": {
+      "displacement_changed": 59,
+      "n": 60,
+      "positive_reselection_term": 0,
+      "sign_disagreement": 3
+    },
+    "H4_single_sided_less_complete": {
+      "masked_rows_without_joint_component": 1392,
+      "median_GB": 0.10221144778584498,
+      "median_GG_minus_BB": 793.8154922062624
+    },
+    "H5_negative_and_mixed_retained": {
+      "negative_fixed_delta": 0,
+      "negative_joint_ratio": 0,
+      "suppression_labels": 0
+    },
+    "H6_identity_by_study": {
+      "R2A": {
+        "n": 144,
+        "passed": 144
+      },
+      "R2B": {
+        "n": 128,
+        "passed": 128
+      },
+      "R3A": {
+        "n": 512,
+        "passed": 512
+      }
+    }
+  },
+  "identity": {
+    "atol": 1e-08,
+    "comparisons": 784,
+    "historical_archive_match": {
+      "failed": 0,
+      "passed": 784
+    },
+    "historical_pce_failures": [],
+    "identity_failures": [],
+    "max_gg_surface_abs_discrepancy": 1.8189894035458565e-12,
+    "rtol": 1e-10
+  },
+  "limitations": [
+    "High PCE is not by itself decoder contamination.",
+    "A grain-off score does not prove a common acquisition device.",
+    "The decomposition does not recover sensor information lost during compression.",
+    "Diagnostic crossings are not calibrated false-positive rates or population error rates.",
+    "The six-device R3A evaluation cohort was already inspected and is not independent confirmation of CFEA.",
+    "Correlation bilinearity is not the claimed contribution.",
+    "Disabling AV1 grain is the counterfactual intervention, not the attribution method.",
+    "Pairwise cells are nested in a small number of devices and recordings.",
+    "Other non-unique artifacts can remain in the base reconstruction.",
+    "A missing counterfactual is insufficient evidence, not evidence that codec contamination is absent."
+  ],
+  "method": "Counterfactual Forensic Evidence Attribution",
+  "package": {
+    "correction_freeze_sha256": "6c0aa858681b97ad63828baa82e86c2505c23abe8cb7752b1e1ef454a11cdf65",
+    "crossing_surfaces_unchanged": {
+      "bytes": 583137991,
+      "path": "PRIV12_R4A_CROSSING_SURFACES.zip",
+      "sha256": "29625d8c9c870131793efa70d699bf8fb3569d70fffa7bb5f72bd448bf092c20"
+    },
+    "desktop": [
+      "outputs/export/PRIV12_R4A_PI_HANDOFF.zip"
+    ],
+    "handoff": {
+      "bytes": 57124258,
+      "members": 67,
+      "path": "PRIV12_R4A_PI_HANDOFF.zip",
+      "sha256": "2e81182abfaa60c1f33013f0467c723640e2ea79146c9107be7e8536a40b4661",
+      "verified": true
+    },
+    "original_freeze_sha256": "b8603a1bf2682ec1b7e9eb97cacc0720ca6013ed28339ea95760b088a9702561",
+    "previous_handoff_sha256": "60634437920405ed994ff6dc4fc036373e40398b24d5e93b6463893ba44d512d",
+    "replay_unchanged": {
+      "bytes": 55140724,
+      "path": "PRIV12_R3A_REPRESENTATIVE_REPLAY.zip",
+      "sha256": "1acbb43db5059f3fe459457a1caa6e9ad4e874125ad95e6a6666d1db430fc03c"
+    }
+  },
+  "pi_mean_pattern_medians": {
+    "16": 0.02485504,
+    "32": 0.01301445,
+    "64": 0.00670702,
+    "96": 0.00456697
+  },
+  "retained_mixed_effects": {
+    "H5_zero_counts_are_the_absence_of_suppression_and_negative_delta": true,
+    "evaluation_primary_joint_ratio_median": {
+      "different_model_impostor": 0.9976281632751254,
+      "genuine": 0.9532722715681873,
+      "same_model_impostor": 0.9982689508705223
+    },
+    "median_A_background": -649.076283689984,
+    "median_A_peak": 2056.3193273293496,
+    "negative_A_background_among_50_crossings": 50
+  },
+  "skipped_groups": [],
+  "stage": "R4A",
+  "status": "R4A_COMPLETE_PENDING_PI_AUDIT",
+  "temporal_energy": {
+    "authoritative": "computed arrays",
+    "historical_source": "research/R3A/results/grain_mechanism_results.csv",
+    "historical_table_modified": false,
+    "medians": {
+      "all_recordings": {
+        "max_abs_pooled_minus_historical_16": 0.0,
+        "max_abs_pooled_minus_historical_32": 0.0,
+        "max_abs_pooled_minus_historical_64": 0.0,
+        "max_abs_pooled_minus_historical_96": 0.0,
+        "mean_pattern_energy_16": 0.02485504150390625,
+        "mean_pattern_energy_32": 0.013014453649520873,
+        "mean_pattern_energy_64": 0.006707022090752919,
+        "mean_pattern_energy_96": 0.0045669661627875426,
+        "n": 32,
+        "pooled_frame_energy_16": 0.3978686014811198,
+        "pooled_frame_energy_32": 0.4172608057657877,
+        "pooled_frame_energy_64": 0.4307349840799967,
+        "pooled_frame_energy_96": 0.4404324849446615
+      },
+      "development": {
+        "max_abs_pooled_minus_historical_16": 0.0,
+        "max_abs_pooled_minus_historical_32": 0.0,
+        "max_abs_pooled_minus_historical_64": 0.0,
+        "max_abs_pooled_minus_historical_96": 0.0,
+        "mean_pattern_energy_16": 0.027797245979309083,
+        "mean_pattern_energy_32": 0.01329365571339925,
+        "mean_pattern_energy_64": 0.006666981180508931,
+        "mean_pattern_energy_96": 0.004443283213509453,
+        "n": 8,
+        "pooled_frame_energy_16": 0.4446412404378255,
+        "pooled_frame_energy_32": 0.42615203857421874,
+        "pooled_frame_energy_64": 0.4283859888712565,
+        "pooled_frame_energy_96": 0.42706712086995446
+      },
+      "evaluation": {
+        "max_abs_pooled_minus_historical_16": 0.0,
+        "max_abs_pooled_minus_historical_32": 0.0,
+        "max_abs_pooled_minus_historical_64": 0.0,
+        "max_abs_pooled_minus_historical_96": 0.0,
+        "mean_pattern_energy_16": 0.023853222529093422,
+        "mean_pattern_energy_32": 0.012606958548227947,
+        "mean_pattern_energy_64": 0.006781358520189921,
+        "mean_pattern_energy_96": 0.0045669661627875426,
+        "n": 24,
+        "pooled_frame_energy_16": 0.38219019571940105,
+        "pooled_frame_energy_32": 0.40495211283365884,
+        "pooled_frame_energy_64": 0.43639984130859377,
+        "pooled_frame_energy_96": 0.4404324849446615
+      }
+    },
+    "pi_approximate_comparison": {
+      "16": {
+        "actual_all_recordings_median": 0.02485504150390625,
+        "actual_evaluation_median": 0.023853222529093422,
+        "all_minus_pi": 1.5039062530031178e-09,
+        "evaluation_minus_pi": -0.0010018174709065762,
+        "pi_approximate_median": 0.02485504
+      },
+      "32": {
+        "actual_all_recordings_median": 0.013014453649520873,
+        "actual_evaluation_median": 0.012606958548227947,
+        "all_minus_pi": 3.6495208730058515e-09,
+        "evaluation_minus_pi": -0.0004074914517720532,
+        "pi_approximate_median": 0.01301445
+      },
+      "64": {
+        "actual_all_recordings_median": 0.006707022090752919,
+        "actual_evaluation_median": 0.006781358520189921,
+        "all_minus_pi": 2.0907529188832208e-09,
+        "evaluation_minus_pi": 7.433852018992083e-05,
+        "pi_approximate_median": 0.00670702
+      },
+      "96": {
+        "actual_all_recordings_median": 0.0045669661627875426,
+        "actual_evaluation_median": 0.0045669661627875426,
+        "all_minus_pi": -3.83721245750257e-09,
+        "evaluation_minus_pi": -3.83721245750257e-09,
+        "pi_approximate_median": 0.00456697
+      }
+    }
+  }
+}

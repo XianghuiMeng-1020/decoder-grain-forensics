@@ -1,0 +1,40 @@
+{
+  "build_status": "READY",
+  "probe": {
+    "bytes": 490344,
+    "commit": "10aece4157eb79315da205f39e19bf6ab3ee30d0",
+    "denoise_help_lines": [
+      "--denoise-noise-level=<arg> Amount of noise (from 0 = don't denoise, to 50)",
+      "--denoise-block-size=<arg>  Denoise block size (default = 32)",
+      "Apply denoising to the frame being encoded when denoise-noise-level is enabled (0: false, 1: true (default))"
+    ],
+    "denoise_option_present": true,
+    "dyld_library_path": "research/R6CD_R/toolchain/recovered-3.12.1/lib",
+    "enable_dnl_denoising_default": "1 (true) when denoise-noise-level is enabled. The registered command does not override it.",
+    "help_returncode": 0,
+    "identity": "recovered_historical_executable",
+    "is_original_cellar_binary": true,
+    "is_rebuilt_executable": false,
+    "official_source_retrieved": false,
+    "path": "research/R6CD_R/toolchain/recovered-3.12.1/bin/aomenc",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "recovery": {
+      "bottle_platform": "arm64_sequoia",
+      "bottle_sha256": "7187a5accf9da7614d96b6fb07df1c0b144cfb096d920e9936fa78b6fba18c4a",
+      "formula_source": "Homebrew/homebrew-core aom 3.12.1, tag v3.12.1, revision 10aece4157eb79315da205f39e19bf6ab3ee30d0",
+      "historical_cellar_libaom_present": false,
+      "historical_cellar_libaom_sha256_recorded": "e02a56bc3c8f8acced36d6e1f6d2ac2a4c50f08c9528bb10c510c0295e4c8559",
+      "libvmaf": "/opt/homebrew/opt/libvmaf/lib/libvmaf.3.dylib",
+      "note": "aomenc bytes match the audited Cellar executable. The bottle libaom still contained the @@HOMEBREW_PREFIX@@ placeholder, so only that local dylib install name was pointed at the already installed libvmaf 3.2.1 and re-signed. The working dylib hash is therefore neither the unmodified bottle payload nor the absent historical cellar dylib. Official googlesource was unreachable, so this is not a source rebuild. System aomenc 3.15.3 was not used.",
+      "unmodified_bottle_libaom_sha256": "817244a23574aee8bf438e0876003215def31e31e5f26be274bdede5f067267b",
+      "working_libaom_bytes": 3864464,
+      "working_libaom_sha256": "73b94258672a62e9ddacc3601a9e8640a6e09d362710711b8f79e13db90b24c0"
+    },
+    "release_tag": "v3.12.1",
+    "sha256": "7be4172894a1845cb4eba7a9ac6d9c6c33fe10c3acc0167e2a4b37936109b692",
+    "source_origin": "https://aomedia.googlesource.com/aom",
+    "system_aomenc_3_15_3_used": false,
+    "system_encoder_replaced": false,
+    "version_line": "av1    - AOMedia Project AV1 Encoder 3.12.1 (default)"
+  }
+}
