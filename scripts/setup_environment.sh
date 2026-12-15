@@ -26,4 +26,10 @@ print("Registered SVT-AV1 version: 4.3.0")
 print("Registered libaom version: 3.12.1")
 print("dav1d is required only when building the grain decoder.")
 PY
+bundled="$root/toolchain/libaom/3.12.1/bin/aomenc"
+if [ -x "$bundled" ]; then
+  "$bundled" --help 2>&1 | awk '/AOMedia Project AV1 Encoder/{print; exit}'
+else
+  echo "bundled aomenc 3.12.1: not found"
+fi
 python -c "import decoder_grain_forensics; print(decoder_grain_forensics.configure())"

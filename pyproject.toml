@@ -22,5 +22,5 @@ dev = ["pytest==9.2.0", "matplotlib==3.10.8"]
 where = ["src"]
 
 [tool.pytest.ini_options]
-testpaths = ["tests", "research/R8B/tests"]
+testpaths = ["tests", "research/R8A/tests", "research/R8B/tests"]
 addopts = "-q"

@@ -43,7 +43,7 @@ The diagnostic PCE threshold is not a calibrated false-positive rate for a popul
 
 ## Installation
 
-The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, and `PyWavelets==1.8.0`. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom version is 3.12.1. A newer libaom binary is not a substitute for that version.
+The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, and `PyWavelets==1.8.0`. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom 3.12.1 executable and library are in `toolchain/libaom/3.12.1`. `bin/aomenc` reports `AOMedia Project AV1 Encoder 3.12.1`. A newer system `aomenc` is not a substitute for that binary.
 
 ```bash
 git clone https://github.com/XianghuiMeng-1020/decoder-grain-forensics.git
@@ -59,7 +59,7 @@ sh scripts/setup_environment.sh
 
 ## Data
 
-FloreView recordings are not in this repository. The twelve temporal-origin sources, their official URLs, sizes, and SHA-256 values are in `data/manifests/floreview_sources.csv`. The dataset page is [https://lesc.dinfo.unifi.it/FloreView/](https://lesc.dinfo.unifi.it/FloreView/). The recordings are CC BY-SA 4.0 and are not redistributed here.
+Source recordings are not in this repository. `data/manifests/floreview_sources.csv` lists the twelve temporal-origin FloreView files. `data/manifests/registered_sources.csv` also lists the other registered FloreView files, the VISION files, and the eight VideoACID device archives, each with a direct URL, size, and SHA-256. FloreView is CC BY-SA 4.0. VISION and VideoACID keep their own dataset terms and are not redistributed here.
 
 ```bash
 python scripts/download_data.py
@@ -75,7 +75,7 @@ python scripts/prepare_data.py --execute --output outputs/media
 
 ## Replay and reproduction
 
-Numerical replay recomputes the temporal-origin correlations, PCE, conditional scores, support decisions, and contrasts from the stored arrays. It also recomputes the template-subspace categories for the rows whose fingerprint arrays are in the repository. Rows without those arrays are counted in the report and are not treated as replayed. The fixed-location projection implementation and its reference table are included; the historical projection strips are not in the compact array set, so that table is not replayed by this command.
+Numerical replay recomputes temporal-origin correlations, PCE, conditional scores, support decisions, and contrasts from the stored arrays. It recomputes the fixed-location projection from the native and grain-on fingerprints and the registered templates: 2560 defined scores, 128 unavailable empirical-donor scores, and 256 negative-control rows. On the genuine fixed-center pairs the median absolute error falls by 24.15 percent (5 of 8 pairs). On the genuine common-origin pairs the median absolute error rises by 20.46 percent. The template-subspace replay scores the same stored fingerprints and templates. It matches 864 primary fixed-denominator rows, 38880 wrong-schedule rows, 38880 phase-control rows, and 2592 empirical-availability rows. Among the 52 genuine fixed-center joint crossings, 39 are category T1 and 13 are T3. Among the 57 genuine common-origin joint crossings, 24 are T1, 31 are T3, and 2 are T5.
 
 ```bash
 python scripts/verify_results.py

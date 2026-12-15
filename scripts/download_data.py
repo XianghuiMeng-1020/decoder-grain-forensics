@@ -85,6 +85,10 @@ def main() -> None:
     failures = 0
     for row in rows:
         relative = Path(row["relative_path"])
+        if not row.get("url") or not row.get("sha256") or not row.get("bytes"):
+            print(f"no direct verified download for {relative}")
+            failures += 1
+            continue
         destination = args.data_dir / relative
         expected = row["sha256"].strip().lower()
         expected_bytes = int(row["bytes"])

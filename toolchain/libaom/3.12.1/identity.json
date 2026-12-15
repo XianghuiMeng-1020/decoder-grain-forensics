@@ -1,0 +1,25 @@
+{
+  "name": "libaom",
+  "version": "3.12.1",
+  "reported_encoder": "AOMedia Project AV1 Encoder 3.12.1",
+  "license": "LICENSE",
+  "files": {
+    "LICENSE": {
+      "bytes": 1316,
+      "sha256": "4764a286d8b2faeaf42f4418e7d7a28d58fc8fd4d00a3d0a7f44b0a4099de7f2"
+    },
+    "bin/aomdec": {
+      "bytes": 447288,
+      "sha256": "24e88a832eb0095ba36bf711f4fbe0d80a00f475e6240421b23795238aa826f6"
+    },
+    "bin/aomenc": {
+      "bytes": 490344,
+      "sha256": "7be4172894a1845cb4eba7a9ac6d9c6c33fe10c3acc0167e2a4b37936109b692"
+    },
+    "lib/libaom.3.12.1.dylib": {
+      "bytes": 3864464,
+      "sha256": "73b94258672a62e9ddacc3601a9e8640a6e09d362710711b8f79e13db90b24c0"
+    }
+  },
+  "invocation": "toolchain/libaom/3.12.1/bin/aomenc"
+}

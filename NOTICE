@@ -8,5 +8,10 @@ License: MIT. Copyright (c) 2018. The upstream LICENSE.md is included
 with the vendored source.
 
 dav1d is linked when the grain decoder is built. It is not vendored.
-SVT-AV1, libaom, and FFmpeg are external tools. This repository does
-not claim ownership of those projects.
+SVT-AV1 and FFmpeg are external tools. This repository does not claim
+ownership of those projects.
+
+libaom 3.12.1
+The executable and library under toolchain/libaom/3.12.1 are the
+registered encoder build. Copyright (c) 2016, Alliance for Open Media.
+The upstream BSD-style license is stored beside the binary.

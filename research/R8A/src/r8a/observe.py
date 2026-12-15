@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -28,6 +29,12 @@ from r8a.tsa import (
 
 
 def results_dir() -> Path:
+    """Reference directory, unless a replay redirected new score files."""
+    override = os.environ.get("DGF_OUTPUT")
+    if override:
+        path = Path(override) / "template_ablation"
+        path.mkdir(parents=True, exist_ok=True)
+        return path
     return workspace() / "research" / "R8A" / "results"
 EMPIRICAL_DONORS = frozenset({"M02_A_REF", "M02_B_REF", "M02_A_P1", "M02_A_P2", "M02_B_P1", "M02_B_P2"})
 SETTINGS = ("fixed_H0", "common_HGG", "ordinary_peak_search")

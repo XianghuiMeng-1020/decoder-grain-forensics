@@ -109,6 +109,16 @@ def main() -> None:
     if args.family == "temporal_origin" and args.execute:
         temporal(args.output)
         return
+    if args.family == "score_projection" and args.execute:
+        from decoder_grain_forensics.projection import replay
+
+        print(replay(ROOT))
+        return
+    if args.family == "template_ablation" and args.execute:
+        from decoder_grain_forensics.ablation import replay
+
+        print(replay(ROOT, args.output))
+        return
     if args.family and args.execute:
         raise SystemExit(
             f"{args.family} is preserved as source and reference tables. "

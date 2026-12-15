@@ -130,115 +130,30 @@ def independent_ccev() -> dict:
     }
 
 
-def template_subspace(limit: int) -> dict:
-    from decoder_grain_forensics import configure
+def score_projection() -> dict:
+    from decoder_grain_forensics.projection import replay
 
-    configure(ROOT)
-    from r8a.tsa import center, component_surfaces, diagnose, evaluate_bundle
+    report = replay(ROOT)
+    if not report["passed"]:
+        raise SystemExit(f"projection replay failed: {json.dumps(report, sort_keys=True)}")
+    return report
 
-    replay = load_replay()
-    bundles = replay.bundles(ROOT / "outputs" / "numerical_replay")
-    rows = [
-        row for row in read_csv(ROOT / "research" / "R8A" / "results" / "primary_tsa_observed.csv")
-        if row["template_family"] == "primary" and row["setting"] == "fixed_H0"
-    ]
-    if limit:
-        rows = rows[:limit]
 
-    def fingerprint(recording: str, condition: str, profile: str) -> Path | None:
-        base = recording.split("|", 1)[0]
-        named = {
-            "SVT-D0": [
-                ROOT / "research" / "R6E" / "fingerprints" / f"SVT-D0__{condition}__{base}__G.npy",
-                ROOT / "research" / "R5" / "fingerprints" / f"{condition}__{base}__G.npy",
-            ],
-            "SVT-D1": [ROOT / "research" / "R6CD" / "fingerprints" / f"SVT-D1__{condition}__{base}__G.npy"],
-            "AOM-E1": [ROOT / "research" / "R6CD_R" / "fingerprints" / f"AOM-E1__{condition}__{base}__G.npy"],
-            "R5": [ROOT / "research" / "R5" / "fingerprints" / f"{condition}__{base}__G.npy"],
-            "R4B": [
-                ROOT / "research" / "R4B" / "fingerprints" / f"{condition}__{base}__G.npy",
-                ROOT / "research" / "R5" / "fingerprints" / f"{condition}__{base}__G.npy",
-            ],
-        }
-        for path in named.get(profile, []):
-            if path.is_file():
-                return path
-        return None
+def template_subspace(output: Path) -> dict:
+    from decoder_grain_forensics.ablation import replay
 
-    template_paths = {}
-    for manifest in (
-        ROOT / "research" / "R6A2" / "manifests" / "template_bank_manifest.csv",
-        ROOT / "research" / "R6A" / "results" / "template_bank_manifest.csv",
-    ):
-        if not manifest.is_file():
-            continue
-        for entry in read_csv(manifest):
-            template_paths.setdefault(entry["template_id"], ROOT / entry["relative_path"])
-    template_cache: dict[str, np.ndarray] = {}
-
-    def template_array(identity: str):
-        if identity not in template_cache:
-            path = template_paths.get(identity)
-            if path is None or not path.is_file():
-                return None
-            template_cache[identity] = np.load(path)
-        return template_cache[identity]
-
-    cache: dict[Path, np.ndarray] = {}
-    mismatches = 0
-    counts = {}
-    missing_rows = 0
-    for row in rows:
-        condition = row["condition"]
-        if ("H0", condition) not in bundles:
-            missing_rows += 1
-            continue
-        paths = [
-            fingerprint(row["reference_id"], condition, row["profile"]),
-            fingerprint(row["probe_id"], condition, row["profile"]),
-        ]
-        identities = row["template_identity"].split("|")
-        if len(identities) != 2 or any(path is None for path in paths):
-            missing_rows += 1
-            continue
-        templates = [template_array(identity) for identity in identities]
-        if any(template is None for template in templates):
-            missing_rows += 1
-            continue
-        pair = []
-        for path in paths:
-            if path not in cache:
-                cache[path] = np.load(path)
-            pair.append(cache[path])
-        if pair[0].shape != templates[0].shape or pair[1].shape != templates[1].shape:
-            missing_rows += 1
-            continue
-        bundle = component_surfaces(center(pair[0]), center(pair[1]), templates[0], templates[1])
-        evaluated = evaluate_bundle(bundle)
-        item = evaluated["fixed_H0"]
-        pce = item["pce"]
-        bilateral = row["bilateral_support"] == "true"
-        category = diagnose(pce["KK"], pce["VV"], pce["KV"], pce["VK"], bilateral, True, 100)
-        counts[category] = counts.get(category, 0) + 1
-        if category != row["category_100"]:
-            mismatches += 1
-    replayed = len(rows) - missing_rows
-    if mismatches:
-        raise SystemExit(f"template-subspace category mismatches {mismatches} of {replayed}")
-    return {
-        "passed": replayed > 0 and mismatches == 0,
-        "rows_in_reference_table": len(rows),
-        "rows_replayed": replayed,
-        "rows_without_loaded_arrays": missing_rows,
-        "categories": counts,
-    }
+    report = replay(ROOT, output)
+    if not report["passed"]:
+        raise SystemExit(f"template-subspace replay failed: {json.dumps(report, sort_keys=True)}")
+    return report
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Replay registered numerical results.")
     parser.add_argument("--skip-temporal", action="store_true")
     parser.add_argument("--skip-ccev", action="store_true")
-    parser.add_argument("--tsa-limit", type=int, default=0, help="Replay only the first N template-subspace rows. Zero means all primary fixed-location rows.")
+    parser.add_argument("--skip-projection", action="store_true")
+    parser.add_argument("--skip-ablation", action="store_true")
     parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "verify_results.json")
     args = parser.parse_args()
     report = {}
@@ -250,13 +165,14 @@ def main() -> None:
         print("independent-device conditional verification")
         report["independent_ccev"] = independent_ccev()
         print(json.dumps(report["independent_ccev"], sort_keys=True))
-    print("template-subspace replay")
-    report["template_subspace"] = template_subspace(args.tsa_limit)
-    print(json.dumps(report["template_subspace"], sort_keys=True))
-    report["score_projection"] = {
-        "passed": False,
-        "reason": "The historical projection strips are not in the compact replay arrays. The implementation and the reference table are in the repository. This is not a numerical replay of those scores.",
-    }
+    if not args.skip_projection:
+        print("fixed-location projection replay")
+        report["score_projection"] = score_projection()
+        print(json.dumps(report["score_projection"], sort_keys=True))
+    if not args.skip_ablation:
+        print("template-subspace replay")
+        report["template_subspace"] = template_subspace(ROOT / "outputs" / "replay")
+        print(json.dumps(report["template_subspace"], sort_keys=True))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"wrote {args.output}")

@@ -20,6 +20,6 @@ jobs:
       - name: Import the package
         run: python -c "import decoder_grain_forensics; decoder_grain_forensics.configure()"
       - name: Unit tests
-        run: python -m pytest tests research/R8B/tests
+        run: python -m pytest tests research/R8A/tests research/R8B/tests
       - name: Configuration check
         run: python scripts/run_experiments.py --check-config
