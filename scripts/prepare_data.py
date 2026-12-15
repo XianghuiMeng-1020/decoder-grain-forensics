@@ -58,9 +58,16 @@ def main() -> None:
     if missing:
         raise SystemExit("refusing to canonicalize while registered sources are missing")
     configure(ROOT, output=args.output)
-    from r8b.common import mark_start
+    from r2b.geometry import even_center_crop
+    from r8b.common import CROP_H, CROP_W, mark_start
     from r8b.media import canonical_and_reset
 
+    for row in prepared:
+        origin_x, origin_y = even_center_crop(
+            row["displayed_width"], row["displayed_height"], CROP_W, CROP_H
+        )
+        row["crop_x"] = origin_x
+        row["crop_y"] = origin_y
     mark_start()
     built = canonical_and_reset(prepared)
     record = args.output / "results" / "canonical_recordings.json"
