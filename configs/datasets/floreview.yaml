@@ -1,0 +1,11 @@
+name: FloreView
+landing_page: https://lesc.dinfo.unifi.it/FloreView/
+license: CC BY-SA 4.0
+redistributed_in_repository: false
+manifest: data/manifests/floreview_sources.csv
+notes: >
+  The manifest lists the twelve recordings used by the temporal-origin
+  study, with official URLs, byte sizes, and SHA-256 values.
+  Earlier cohorts use the source tables under research/R6E/results
+  and research/R5/results. Those recordings are downloaded from the
+  same official host and are not stored in Git.

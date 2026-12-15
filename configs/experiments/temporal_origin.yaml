@@ -1,0 +1,27 @@
+# Registered temporal-origin protocol. These values are checked against
+# the implementation constants before a media run starts.
+long_frames: 224
+reset_frames: 96
+window_frames: 96
+skip_frames: 16
+frame_end: 239
+fps: 15
+geometry: [1920, 1080]
+crop: [640, 384]
+reset_start_frame: 128
+support_threshold: 0.05
+pce_thresholds: [30, 60, 100]
+primary_pce_threshold: 100
+phase_seed_first: 61201
+phase_seed_last: 61215
+supports:
+  - FULL_CENTER
+  - FULL_COMMON_ORIGIN
+windows:
+  - L0
+  - L128
+  - R0
+representations:
+  native: N
+  grain_disabled_same_bitstream: B
+  grain_enabled_same_bitstream: G

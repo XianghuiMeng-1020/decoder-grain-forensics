@@ -1,0 +1,13 @@
+# Registered SVT-AV1 grain profile used by the temporal-origin study.
+# The implementation reads the same values from its Python constants.
+id: E1-Q18-D0
+library: SVT-AV1
+version: "4.3.0"
+preset: 6
+crf: 18
+film_grain: 8
+film_grain_denoise: 0
+extra: "keyint=-1:scd=0:lp=1"
+threads: 1
+framerate: 15
+pixel_format: yuv420p

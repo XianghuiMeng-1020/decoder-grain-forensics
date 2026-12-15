@@ -1,0 +1,12 @@
+Third-party notices
+
+polimi-ispl/prnu-python
+Commit 91e1585a39287e26f9e770b71cf9124c35d9248d
+Source: https://github.com/polimi-ispl/prnu-python
+Location: research/R2A/third_party/prnu-python
+License: MIT. Copyright (c) 2018. The upstream LICENSE.md is included
+with the vendored source.
+
+dav1d is linked when the grain decoder is built. It is not vendored.
+SVT-AV1, libaom, and FFmpeg are external tools. This repository does
+not claim ownership of those projects.

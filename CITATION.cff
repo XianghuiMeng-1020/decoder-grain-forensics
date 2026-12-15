@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "When Noise Agreement Is Not Camera Evidence: Decoder-Synthesized Grain in AV1 Video Forensics"
+message: "If you use this software, please cite it as below. This software citation is not a published paper."
+type: software
+authors:
+  - name: "Meng xianghui"
+    email: "xmeng19@illinois.edu"
+repository-code: "https://github.com/XianghuiMeng-1020/decoder-grain-forensics"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: "LicenseRef-AllRightsReserved"

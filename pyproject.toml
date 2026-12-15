@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decoder-grain-forensics"
+version = "1.0.0"
+description = "Decoder-induced forensic evidence in AV1 video: counterfactual attribution and conditional codec-structure verification."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Meng xianghui", email = "xmeng19@illinois.edu"}]
+dependencies = [
+  "numpy==2.3.5",
+  "scipy==1.17.0",
+  "PyWavelets==1.8.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "matplotlib==3.10.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "research/R8B/tests"]
+addopts = "-q"

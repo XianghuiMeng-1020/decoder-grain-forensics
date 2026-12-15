@@ -1,0 +1,12 @@
+name: decoder-grain-forensics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.3.5
+  - scipy=1.17.0
+  - pywavelets=1.8.0
+  - pytest=9.2.0
+  - matplotlib=3.10.8
+  - ffmpeg=9.1
+  - pip

@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install package
+        run: python -m pip install -e ".[dev]"
+      - name: Import the package
+        run: python -c "import decoder_grain_forensics; decoder_grain_forensics.configure()"
+      - name: Unit tests
+        run: python -m pytest tests research/R8B/tests
+      - name: Configuration check
+        run: python scripts/run_experiments.py --check-config
