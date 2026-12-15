@@ -11,7 +11,9 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import socket
 import sys
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -38,30 +40,39 @@ def read_manifest(path: Path) -> list[dict]:
     return rows
 
 
-def fetch(url: str, destination: Path, expected_bytes: int) -> None:
+def fetch(url: str, destination: Path, expected_bytes: int) -> str:
     destination.parent.mkdir(parents=True, exist_ok=True)
     partial = destination.with_suffix(destination.suffix + ".partial")
-    offset = partial.stat().st_size if partial.exists() else 0
-    request = urllib.request.Request(url)
-    if offset:
-        request.add_header("Range", f"bytes={offset}-")
-    try:
-        response = urllib.request.urlopen(request, timeout=120)
-    except urllib.error.HTTPError as exc:
-        raise SystemExit(f"download failed {url}: HTTP {exc.code}") from exc
-    except urllib.error.URLError as exc:
-        raise SystemExit(f"download failed {url}: {exc.reason}") from exc
-    status = getattr(response, "status", 200)
-    if offset and status == 200:
-        offset = 0
-        partial.unlink(missing_ok=True)
-    mode = "ab" if offset else "wb"
-    with response, partial.open(mode) as handle:
-        while True:
-            chunk = response.read(1 << 20)
-            if not chunk:
-                break
-            handle.write(chunk)
+    last_error: Exception | None = None
+    for attempt in range(1, 7):
+        offset = partial.stat().st_size if partial.exists() else 0
+        request = urllib.request.Request(url)
+        if offset:
+            request.add_header("Range", f"bytes={offset}-")
+        try:
+            response = urllib.request.urlopen(request, timeout=180)
+            status = getattr(response, "status", 200)
+            if offset and status == 200:
+                offset = 0
+                partial.unlink(missing_ok=True)
+            mode = "ab" if offset else "wb"
+            with response, partial.open(mode) as handle:
+                while True:
+                    chunk = response.read(1 << 20)
+                    if not chunk:
+                        break
+                    handle.write(chunk)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code not in {408, 429} and exc.code < 500:
+                raise SystemExit(f"download failed {url}: HTTP {exc.code}") from exc
+            last_error = exc
+        except (TimeoutError, socket.timeout, urllib.error.URLError, ConnectionError, OSError) as exc:
+            last_error = exc
+        print(f"retry {attempt} {destination.name}: {last_error}", flush=True)
+        time.sleep(min(30, 2 * attempt))
+    else:
+        raise SystemExit(f"download failed {url}: {last_error}")
     size = partial.stat().st_size
     if expected_bytes and size != expected_bytes:
         raise SystemExit(
