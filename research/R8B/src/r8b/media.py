@@ -28,6 +28,8 @@ from .common import (
     budget_ok,
     log,
     read_json,
+    repo_path,
+    repo_relative,
     sha256_file,
     write_json,
 )
@@ -118,7 +120,7 @@ def _checkpoint_valid(source: dict, path: Path, seed_path: Path) -> bool:
         if not bitstream.exists() or sha256_file(bitstream) != row.get("bitstream_sha256"):
             return False
     for row in stored.get("fingerprints", []):
-        fingerprint = ROOT / row["relative_path"]
+        fingerprint = repo_path(row["relative_path"])
         if not fingerprint.exists() or sha256_file(fingerprint) != row.get("sha256"):
             return False
     return True
@@ -365,7 +367,7 @@ def _fingerprints(source, windows) -> list[dict]:
             "condition": window["condition"],
             "representation": window["representation"],
             "fingerprint_id": identity,
-            "relative_path": destination.resolve().relative_to(ROOT).as_posix(),
+            "relative_path": repo_relative(destination),
             "sha256": array_sha,
             "shared_native_identity": bool(window["representation"] == "N" and window["window"] in {"L128", "R0"}),
         }

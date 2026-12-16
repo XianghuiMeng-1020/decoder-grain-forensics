@@ -33,6 +33,7 @@ from r8b.common import (
     log,
     read_csv,
     read_json,
+    repo_path,
     sha256_file,
     utc_now,
     write_csv,
@@ -230,7 +231,7 @@ def _flatten(payload: dict) -> tuple[list[dict], list[dict], list[dict]]:
         windows.extend(recording["windows"])
         for row in recording["fingerprints"]:
             item = dict(row)
-            item["absolute_path"] = str(ROOT / row["relative_path"])
+            item["absolute_path"] = str(repo_path(row["relative_path"]))
             fingerprints.append(item)
     return fingerprints, windows, encoders
 

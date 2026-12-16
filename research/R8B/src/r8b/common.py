@@ -43,6 +43,25 @@ if _output:
     FINGERPRINTS = _out / "fingerprints"
     PRIVATE = _out / "private"
     OBSERVED = _out / "observed_inputs"
+    TEMPLATES = _out / "templates"
+
+
+def repo_path(value: str | Path) -> Path:
+    """Resolve a stored path from the repository root, or keep an absolute path."""
+    path = Path(value)
+    if path.is_absolute():
+        return path
+    return ROOT / path
+
+
+def repo_relative(path: Path) -> str:
+    """Store a path relative to the repository when it lives inside the tree."""
+    resolved = Path(path).resolve()
+    try:
+        return resolved.relative_to(ROOT).as_posix()
+    except ValueError:
+        return resolved.as_posix()
+
 
 LONG_FRAMES = 224
 RESET_FRAMES = 96

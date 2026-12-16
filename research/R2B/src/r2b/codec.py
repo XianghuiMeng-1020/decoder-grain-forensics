@@ -78,6 +78,18 @@ def _check_grain_line(profile: dict, line: str | None) -> None:
         raise RuntimeError(f"film-grain line {line} does not contain {expected}")
 
 
+def grain_library_path() -> Path:
+    """Prefer the platform library, then either built name."""
+    build = ROOT / "research" / "R2B" / "build"
+    preferred = "libpriv12grain_r2b.so" if sys.platform.startswith("linux") else "libpriv12grain_r2b.dylib"
+    alternate = "libpriv12grain_r2b.dylib" if preferred.endswith(".so") else "libpriv12grain_r2b.so"
+    for name in (preferred, alternate):
+        candidate = build / name
+        if candidate.is_file():
+            return candidate
+    return build / preferred
+
+
 def _grain_session():
     r1a = ROOT / "research" / "R1A" / "src"
     for path in (R2A_SRC, r1a):
@@ -85,9 +97,12 @@ def _grain_session():
             sys.path.append(str(path))
     from grainlib import DIRECT, GrainSession, load_library, remux_ivf
 
-    library_path = ROOT / "research" / "R2B" / "build" / "libpriv12grain_r2b.dylib"
+    library_path = grain_library_path()
     if not library_path.exists():
-        raise RuntimeError("correction C1 decoder library is missing")
+        raise RuntimeError(
+            "grain decoder library is missing. Build it with scripts/build_grain_library.sh. "
+            f"Expected {library_path.name} under research/R2B/build."
+        )
     return DIRECT, GrainSession, remux_ivf, load_library(library_path)
 
 

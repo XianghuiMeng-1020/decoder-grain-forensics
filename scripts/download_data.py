@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Download registered FloreView recordings and verify their checksums.
+"""Download registered source files and verify their checksums.
+
+With no ``--dataset`` and no ``--manifest``, this downloads the twelve
+temporal-origin FloreView recordings. ``--dataset VideoACID`` selects
+``data/manifests/registered_sources.csv`` and keeps the eight official
+archives. An explicit ``--manifest`` is never replaced.
 
 Source videos are not stored in this repository. A file that already
 matches the registered size and SHA-256 is left unchanged. A partial
@@ -19,7 +24,23 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-DEFAULT_MANIFEST = ROOT / "data" / "manifests" / "floreview_sources.csv"
+FLOREVIEW_MANIFEST = ROOT / "data" / "manifests" / "floreview_sources.csv"
+REGISTERED_MANIFEST = ROOT / "data" / "manifests" / "registered_sources.csv"
+
+
+def select_manifest(dataset: str, manifest: Path | None) -> Path:
+    """Choose the source manifest for this invocation.
+
+    ``--dataset`` without ``--manifest`` reads the registered source
+    manifest, which contains VideoACID, VISION, and FloreView. The
+    twelve-file FloreView manifest remains the default only when neither
+    argument is set.
+    """
+    if manifest is not None:
+        return Path(manifest)
+    if dataset:
+        return REGISTERED_MANIFEST
+    return FLOREVIEW_MANIFEST
 
 
 def sha256_file(path: Path) -> str:
@@ -85,8 +106,8 @@ def fetch(url: str, destination: Path, expected_bytes: int) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Download registered FloreView source recordings.")
-    parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
+    parser = argparse.ArgumentParser(description="Download registered source recordings.")
+    parser.add_argument("--manifest", type=Path, default=None)
     parser.add_argument("--data-root", type=Path, default=None)
     parser.add_argument("--data-dir", type=Path, default=None, help="Alias of --data-root.")
     parser.add_argument("--limit", type=int, default=0, help="Download at most this many files. Zero means all.")
@@ -95,7 +116,13 @@ def main() -> None:
     if args.data_root is not None and args.data_dir is not None and args.data_root != args.data_dir:
         raise SystemExit("data root was given two different paths")
     args.data_dir = args.data_root or args.data_dir or (ROOT / "data" / "sources")
-    rows = read_manifest(args.manifest)
+    manifest = select_manifest(args.dataset, args.manifest)
+    try:
+        shown = manifest.resolve().relative_to(ROOT)
+    except ValueError:
+        shown = manifest
+    print(f"manifest {shown}")
+    rows = read_manifest(manifest)
     if args.dataset:
         rows = [row for row in rows if row.get("dataset") == args.dataset]
         if not rows:

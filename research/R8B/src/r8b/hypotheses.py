@@ -6,7 +6,7 @@ import csv
 
 import numpy as np
 
-from .common import PHASE_SEEDS, ROOT, TEMPLATES, sha256_file, write_csv, write_json
+from .common import PHASE_SEEDS, ROOT, TEMPLATES, repo_path, repo_relative, sha256_file, write_csv, write_json
 
 
 def _rows(path) -> list[dict]:
@@ -27,7 +27,7 @@ def _support_name(value: str) -> str:
 
 
 def _load_verified(row: dict) -> np.ndarray:
-    path = ROOT / row["relative_path"]
+    path = repo_path(row["relative_path"])
     digest = sha256_file(path)
     if digest != row["sha256"]:
         raise RuntimeError(f"historical template hash changed: {row['template_id']}")
@@ -58,7 +58,7 @@ def build_h128_phase(parent: np.ndarray, support: str, parent_id: str) -> list[d
             "support": support,
             "parent_template_id": parent_id,
             "seed": seed,
-            "relative_path": path.resolve().relative_to(ROOT).as_posix(),
+            "relative_path": repo_relative(path),
             "sha256": sha256_file(path),
             "historically_evaluated_primary_control": False,
             "newly_registered": True,
@@ -86,7 +86,7 @@ def bundles() -> dict:
             raise RuntimeError(f"historical phase controls {len(phase_meta)} for {parent_id}")
         phase = []
         for row in sorted(phase_meta, key=lambda item: int(item["seed"])):
-            path = ROOT / row["relative_path"]
+            path = repo_path(row["relative_path"])
             if sha256_file(path) != row["sha256"]:
                 raise RuntimeError(f"historical phase hash changed: {path.name}")
             phase.append(np.load(path))
@@ -98,7 +98,7 @@ def bundles() -> dict:
             raise RuntimeError(f"H128 parent is not historical wrong_0128: {by_offset[128]['template_id']}")
         new_phase_rows = build_h128_phase(h128, support, by_offset[128]["template_id"])
         phase_rows.extend(new_phase_rows)
-        h128_phase = [np.load(ROOT / row["relative_path"]) for row in new_phase_rows]
+        h128_phase = [np.load(repo_path(row["relative_path"])) for row in new_phase_rows]
         built[( "H0", support )] = {"primary": primary, "wrong": wrong, "phase": phase, "empirical": None}
         built[( "H128", support )] = {"primary": h128, "wrong": h128_controls, "phase": h128_phase, "empirical": None}
         identity.append({

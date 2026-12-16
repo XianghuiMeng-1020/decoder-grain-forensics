@@ -31,7 +31,8 @@ else:
     print("SVT-AV1 4.0.1: not built. Run scripts/build_svt_av1_4_0_1.sh")
 print("SVT-AV1 4.3.0 does not replace bitstreams registered under 4.0.1.")
 print("Registered libaom version: 3.12.1")
-print("dav1d is required only when building the grain decoder.")
+print("scripts/build_libaom_3_12_1.sh builds that release and does not substitute a newer libaom.")
+print("dav1d is required only when building the grain decoder. Historical media used dav1d 1.5.5.")
 PY
 bundled="$root/toolchain/libaom/3.12.1/bin/aomenc"
 if [ -x "$bundled" ]; then

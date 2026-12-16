@@ -64,7 +64,7 @@ def get(item):
         if row['status']!='checksum_mismatch':
             return row
     with open(log,'a') as f:
-        result=subprocess.run(['curl','-fLsS','--retry','3','--connect-timeout','30',
+        result=subprocess.run(['curl','-fLsS','--http1.1','--retry','3','--connect-timeout','30',
           '--max-time','2400','-C','-','-o',str(target),url],stderr=f)
     actual=target.stat().st_size if target.exists() else 0
     if result.returncode or actual!=size:

@@ -20,6 +20,20 @@ jobs:
       - name: Import the package
         run: python -c "import decoder_grain_forensics; decoder_grain_forensics.configure()"
       - name: Unit tests
-        run: python -m pytest tests research/R0/tests research/R8A/tests research/R8B/tests
+        run: python -m pytest -o addopts= -rs tests research/R0/tests research/R8A/tests research/R8B/tests
       - name: Configuration check
         run: python scripts/run_experiments.py --check-config
+      - name: Experiment routes
+        run: python scripts/run_experiments.py --list
+      - name: Lightweight numerical replay
+        run: python scripts/run_experiments.py --family score_projection --replay --output-root "$RUNNER_TEMP/replay"
+      - name: Missing media inputs are reported
+        run: |
+          set +e
+          python scripts/run_experiments.py --family mechanism --execute --output-root "$RUNNER_TEMP/mechanism"
+          mechanism=$?
+          python scripts/run_experiments.py --family temporal_origin --execute --output-root "$RUNNER_TEMP/temporal"
+          temporal=$?
+          set -e
+          test "$mechanism" -ne 0
+          test "$temporal" -ne 0
