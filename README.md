@@ -43,7 +43,7 @@ The diagnostic PCE threshold is not a calibrated false-positive rate for a popul
 
 ## Installation
 
-The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, and `PyWavelets==1.8.0`. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom 3.12.1 executable and library are in `toolchain/libaom/3.12.1`. `bin/aomenc` reports `AOMedia Project AV1 Encoder 3.12.1`. A newer system `aomenc` is not a substitute for that binary.
+The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, `PyWavelets==1.8.0`, `scikit-learn==1.6.1`, and `tqdm==4.67.1`. The vendored PRNU package imports the last two when a fingerprint is extracted. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom 3.12.1 executable and library are in `toolchain/libaom/3.12.1`. `bin/aomenc` reports `AOMedia Project AV1 Encoder 3.12.1`. A newer system `aomenc` is not a substitute for that binary.
 
 ```bash
 git clone https://github.com/XianghuiMeng-1020/decoder-grain-forensics.git
