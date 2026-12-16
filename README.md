@@ -43,7 +43,7 @@ The diagnostic PCE threshold is not a calibrated false-positive rate for a popul
 
 ## Installation
 
-The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, `PyWavelets==1.8.0`, `scikit-learn==1.6.1`, and `tqdm==4.67.1`. The vendored PRNU package imports the last two when a fingerprint is extracted. Media reproduction also needs FFmpeg, FFprobe, SVT-AV1 4.3.0, and dav1d when the grain decoder is built. The registered libaom 3.12.1 executable and library are in `toolchain/libaom/3.12.1`. `bin/aomenc` reports `AOMedia Project AV1 Encoder 3.12.1`. A newer system `aomenc` is not a substitute for that binary.
+The numerical reference environment is Python 3.13 with `numpy==2.3.5`, `scipy==1.17.0`, `PyWavelets==1.8.0`, `scikit-learn==1.6.1`, and `tqdm==4.67.1`. The vendored PRNU package imports the last two when a fingerprint is extracted. Media reproduction also needs FFmpeg, FFprobe, and dav1d when the grain decoder is built. The temporal-origin media commands use SVT-AV1 4.3.0. The earlier registered encoder is SVT-AV1 4.0.1. A 4.3.0 binary is not a substitute for bitstreams registered under 4.0.1. The registered libaom 3.12.1 executable and library are in `toolchain/libaom/3.12.1`. `bin/aomenc` reports `AOMedia Project AV1 Encoder 3.12.1`. A newer system `aomenc` is not a substitute for that binary.
 
 ```bash
 git clone https://github.com/XianghuiMeng-1020/decoder-grain-forensics.git
@@ -60,6 +60,19 @@ sh scripts/setup_environment.sh
 ## Data
 
 Source recordings are not in this repository. `data/manifests/floreview_sources.csv` lists the twelve temporal-origin FloreView files. `data/manifests/registered_sources.csv` also lists the other registered FloreView files, the VISION files, and the eight VideoACID device archives, each with a direct URL, size, and SHA-256. FloreView is CC BY-SA 4.0. VISION and VideoACID keep their own dataset terms and are not redistributed here.
+
+Four historical paths are stored under their tracked names. `data/manifests/tracked_copies.csv` records the path, size, and SHA-256. This checks the tracked bytes and can write them back under the historical names:
+
+```bash
+python scripts/restore_tracked_copies.py
+python scripts/restore_tracked_copies.py --output-root /path/to/restored
+```
+
+The twelve registered VISION inputs are downloaded by the acquisition script. It checks the registered file name and byte count:
+
+```bash
+python research/R0/scripts/download_sources.py
+```
 
 ```bash
 python scripts/download_data.py --data-root data/sources

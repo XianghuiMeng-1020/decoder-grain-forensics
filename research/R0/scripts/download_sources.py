@@ -47,8 +47,12 @@ def get(item):
                 sha256=h.hexdigest(),status='downloaded')
 
 
+def registered_tasks():
+    return [(d,*x) for d,xs in FILES.items() for x in xs]
+
+
 def main():
-    tasks=[(d,*x) for d,xs in FILES.items() for x in xs if not (d=='D04' and x[0]=='flat')]
+    tasks=registered_tasks()
     with ThreadPoolExecutor(max_workers=4) as ex:
         fs=[ex.submit(get,x) for x in tasks]
         rows=[]

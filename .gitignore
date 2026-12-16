@@ -10,6 +10,11 @@ data/sources/
 *.yuv
 *.mp4
 !research/R0/resources/smoke/*.mp4
+*.mov
+*.3gp
+research/R0/resources/original/
+research/R0/logs/
+toolchain/svt-av1/
 *.ivf
 *.partial
 *.dylib

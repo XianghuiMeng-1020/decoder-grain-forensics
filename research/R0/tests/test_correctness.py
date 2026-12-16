@@ -34,6 +34,14 @@ def real_sources():
     return rows
 
 
+def test_00_vision_download_includes_every_registered_file():
+    from download_sources import registered_tasks
+    tasks=registered_tasks()
+    assert len(tasks)==12
+    assert [task for task in tasks if task[0]=='D04' and task[1]=='flat']==[
+        ('D04','flat','D04_V_flat_still_0001.mp4',28267832)]
+
+
 def test_01_source_device_split_registration():
     rows=list(registered_urls())
     assert len(rows)==12 and len({r['device'] for r in rows})==6
