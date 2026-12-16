@@ -8,6 +8,7 @@ python - << 'PY'
 import shutil
 import subprocess
 import sys
+from pathlib import Path
 print(f"python: {sys.version.split()[0]}")
 if sys.version_info < (3, 13):
     raise SystemExit("The reference environment is Python 3.13. Create the virtual environment with python3.13.")
@@ -22,7 +23,13 @@ if encoder:
     print(subprocess.check_output([encoder, "--version"], text=True, stderr=subprocess.STDOUT).splitlines()[0])
 else:
     print("SvtAv1EncApp: not found")
-print("Registered SVT-AV1 version: 4.3.0")
+print("SVT-AV1 4.3.0 is the temporal-origin encoder.")
+historical = Path("toolchain/svt-av1/4.0.1/bin/SvtAv1EncApp")
+if historical.is_file():
+    print(subprocess.check_output([str(historical), "--version"], text=True, stderr=subprocess.STDOUT).splitlines()[0])
+else:
+    print("SVT-AV1 4.0.1: not built. Run scripts/build_svt_av1_4_0_1.sh")
+print("SVT-AV1 4.3.0 does not replace bitstreams registered under 4.0.1.")
 print("Registered libaom version: 3.12.1")
 print("dav1d is required only when building the grain decoder.")
 PY
