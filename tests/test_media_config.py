@@ -49,6 +49,8 @@ def test_every_registered_recording_keeps_its_media_fields() -> None:
         assert attached["crop_x"] == 640
         assert attached["crop_y"] == 348
         assert attached["pix_fmt"] == row["pix_fmt"]
+        assert attached["role"] == row["role"]
+        assert row["role"] in {"R1", "P1"}
         if attached["range_mode"] == "limited":
             limited.add(recording_id)
             assert attached["range_name"] == "explicit_limited_range_bt601"
@@ -73,6 +75,7 @@ def test_registered_crop_is_not_replaced() -> None:
             "stored_width": "16",
             "stored_height": "16",
             "pix_fmt": "yuvj420p",
+            "role": "R1",
         },
     )
     assert (attached["crop_x"], attached["crop_y"]) == (7, 9)
@@ -160,6 +163,7 @@ def test_build_source_rows_reports_cache_separately_from_missing_files(tmp_path:
             "stored_width": "8",
             "stored_height": "8",
             "pix_fmt": "yuvj420p",
+            "role": "R1",
         })
     cache = tmp_path / "cache"
     (cache / "device").mkdir(parents=True)

@@ -77,7 +77,7 @@ python scripts/prepare_data.py --data-root data/sources --cache-root /path/to/ve
 
 Lines beginning with `staged` or `present` come from that cache. They are not counted as public downloads. A file whose checksum does not match the manifest is left in place and reported.
 
-`prepare_data.py` copies the registered color range, crop, rotation, stored size, and pixel format from `research/R8B/results/canonical_input_manifest.csv`. It checks that every recording has those fields before canonicalization. The command only checks the files until you pass `--execute`:
+`prepare_data.py` copies the registered color range, crop, rotation, stored size, pixel format, and recording role from `research/R8B/results/canonical_input_manifest.csv`. It checks that every recording has those fields before canonicalization. The command only checks the files until you pass `--execute`:
 
 ```bash
 python scripts/prepare_data.py --execute --data-root data/sources --output-root outputs/media

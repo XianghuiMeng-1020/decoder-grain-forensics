@@ -21,6 +21,7 @@ MEDIA_FIELDS = (
     "stored_width",
     "stored_height",
     "pix_fmt",
+    "role",
 )
 INTEGER_FIELDS = {
     "crop_x",
