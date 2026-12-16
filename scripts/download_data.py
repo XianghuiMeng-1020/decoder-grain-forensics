@@ -87,9 +87,13 @@ def fetch(url: str, destination: Path, expected_bytes: int) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Download registered FloreView source recordings.")
     parser.add_argument("--manifest", type=Path, default=DEFAULT_MANIFEST)
-    parser.add_argument("--data-dir", type=Path, default=ROOT / "data" / "sources")
+    parser.add_argument("--data-root", type=Path, default=None)
+    parser.add_argument("--data-dir", type=Path, default=None, help="Alias of --data-root.")
     parser.add_argument("--limit", type=int, default=0, help="Download at most this many files. Zero means all.")
     args = parser.parse_args()
+    if args.data_root is not None and args.data_dir is not None and args.data_root != args.data_dir:
+        raise SystemExit("data root was given two different paths")
+    args.data_dir = args.data_root or args.data_dir or (ROOT / "data" / "sources")
     rows = read_manifest(args.manifest)
     if args.limit:
         rows = rows[: args.limit]

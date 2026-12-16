@@ -77,7 +77,7 @@ def temporal(output: Path) -> None:
     if not manifest.exists():
         raise SystemExit(
             "Canonical inputs are not in the output directory. "
-            "Run scripts/prepare_data.py --execute --output "
+            "Run scripts/prepare_data.py --execute --output-root "
             f"{output} first."
         )
     import json
@@ -94,9 +94,13 @@ def main() -> None:
     parser.add_argument("--check-config", action="store_true")
     parser.add_argument("--family", choices=FAMILIES)
     parser.add_argument("--execute", action="store_true")
-    parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "media")
+    parser.add_argument("--output-root", type=Path, default=None)
+    parser.add_argument("--output", type=Path, default=None, help="Alias of --output-root.")
     parser.add_argument("--all", action="store_true")
     args = parser.parse_args()
+    if args.output_root is not None and args.output is not None and args.output_root != args.output:
+        raise SystemExit("output root was given two different paths")
+    args.output = args.output_root or args.output or (ROOT / "outputs" / "media")
     if args.list or not any((args.check_config, args.family, args.all)):
         for name in FAMILIES:
             print(name)

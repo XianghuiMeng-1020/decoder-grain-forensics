@@ -124,10 +124,33 @@ def _checkpoint_valid(source: dict, path: Path, seed_path: Path) -> bool:
     return True
 
 
+def require_registered_media(source: dict) -> None:
+    required = (
+        "range_mode",
+        "range_name",
+        "crop_x",
+        "crop_y",
+        "rotation",
+        "displayed_width",
+        "displayed_height",
+        "stored_width",
+        "stored_height",
+        "pix_fmt",
+    )
+    recording = source.get("recording_id", "<unknown>")
+    missing = [name for name in required if source.get(name) in (None, "")]
+    if missing:
+        raise ValueError(f"{recording} is missing registered media fields: {', '.join(missing)}")
+    if str(source["range_mode"]) not in {"full", "limited"}:
+        raise ValueError(f"{recording} has unregistered range_mode {source['range_mode']!r}")
+
+
 def encode_and_fingerprint(sources: list[dict]) -> dict:
     from r2b.codec import decode_pair, encode
     from r4b.yuv import crop_file, luma_signed_difference
 
+    for source in sources:
+        require_registered_media(source)
     checkpoints = []
     for source in sources:
         path = RESULTS / "checkpoints" / f"{source['recording_id']}.json"
@@ -301,6 +324,7 @@ def _grain_summary(base: Path, grain: Path, luma_signed_difference) -> dict:
 
 
 def _fingerprints(source, windows) -> list[dict]:
+    require_registered_media(source)
     from r2b.color import yuv420p_to_rgb
     from r2b.prnu_local import process_sequence
 

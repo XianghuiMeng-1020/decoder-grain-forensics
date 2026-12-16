@@ -62,15 +62,25 @@ sh scripts/setup_environment.sh
 Source recordings are not in this repository. `data/manifests/floreview_sources.csv` lists the twelve temporal-origin FloreView files. `data/manifests/registered_sources.csv` also lists the other registered FloreView files, the VISION files, and the eight VideoACID device archives, each with a direct URL, size, and SHA-256. FloreView is CC BY-SA 4.0. VISION and VideoACID keep their own dataset terms and are not redistributed here.
 
 ```bash
-python scripts/download_data.py
-python scripts/prepare_data.py
+python scripts/download_data.py --data-root data/sources
+python scripts/prepare_data.py --data-root data/sources
 python scripts/prepare_templates.py
 ```
 
-`download_data.py` resumes partial files, skips files that already match the registered checksum, and stops when a download is the wrong size or digest. `prepare_data.py` only checks that the files exist until you pass `--execute`. Canonical YUV is written under the output directory you choose:
+`download_data.py` acquires the official files. It resumes a partial download, skips a file that already matches the registered checksum, and stops when a download has the wrong size or digest. It does not read a local cache.
+
+A directory of files that have already been checked against the manifest can be supplied separately:
 
 ```bash
-python scripts/prepare_data.py --execute --output outputs/media
+python scripts/prepare_data.py --data-root data/sources --cache-root /path/to/verified-sources
+```
+
+Lines beginning with `staged` or `present` come from that cache. They are not counted as public downloads. A file whose checksum does not match the manifest is left in place and reported.
+
+`prepare_data.py` copies the registered color range, crop, rotation, stored size, and pixel format from `research/R8B/results/canonical_input_manifest.csv`. It checks that every recording has those fields before canonicalization. The command only checks the files until you pass `--execute`:
+
+```bash
+python scripts/prepare_data.py --execute --data-root data/sources --output-root outputs/media
 ```
 
 ## Replay and reproduction
@@ -89,10 +99,10 @@ End-to-end media reproduction encodes the canonical inputs and decodes each bits
 
 ```bash
 python scripts/run_experiments.py --check-config
-python scripts/run_experiments.py --family temporal_origin --execute --output outputs/media
+python scripts/run_experiments.py --family temporal_origin --execute --output-root outputs/media
 ```
 
-`--family temporal_origin --execute` requires the canonical JSON written by `prepare_data.py --execute`. Other families remain executable from the preserved modules under `research/` together with their manifests. Their large intermediate frame caches are not stored in Git. `scripts/reproduce_results.py` runs the numerical replay and prints the media commands.
+`--family temporal_origin --execute` requires the canonical JSON written by `prepare_data.py --execute`. That JSON carries the registered range mode into fingerprint extraction. Other families remain executable from the preserved modules under `research/` together with their manifests. Their large intermediate frame caches are not stored in Git. `scripts/reproduce_results.py` runs the numerical replay and prints the media commands. The commands above do not by themselves establish that every historical media workflow has been rerun.
 
 Build the grain decoder on a machine with dav1d headers before a media run:
 
@@ -104,7 +114,7 @@ sh scripts/build_grain_library.sh
 
 ```text
 configs/          registered dataset, codec, and experiment values
-src/decoder_grain_forensics/   workspace setup and import path
+src/decoder_grain_forensics/   workspace setup, media configuration, projection, and ablation
 research/         preserved implementations, templates, fingerprints, reference tables
 scripts/          download, preparation, replay, and figure generation
 data/manifests/   source URLs and checksums
@@ -112,7 +122,7 @@ tests/            numerical convention tests
 assets/figures/   overview figure
 ```
 
-The directories inside `research/` keep the layout the implementations use to locate templates and reference tables. Public commands do not require editing those paths. Set `--output` or the environment variable `DGF_OUTPUT` for new media. `DGF_ROOT` overrides the repository root when the tree is relocated.
+The directories inside `research/` keep the layout the implementations use to locate templates and reference tables. Public commands do not require editing those paths. Set `--output-root` or the environment variable `DGF_OUTPUT` for new media. `--output` remains an alias. `DGF_ROOT` overrides the repository root when the tree is relocated.
 
 ## Extending the implementation
 
