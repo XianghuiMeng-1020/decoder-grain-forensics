@@ -35,11 +35,15 @@ def real_sources():
 
 
 def test_00_vision_download_includes_every_registered_file():
-    from download_sources import registered_tasks
+    from download_sources import EXPECTED_SHA256, registered_tasks
     tasks=registered_tasks()
     assert len(tasks)==12
     assert [task for task in tasks if task[0]=='D04' and task[1]=='flat']==[
         ('D04','flat','D04_V_flat_still_0001.mp4',28267832)]
+    assert EXPECTED_SHA256['D04_V_flat_still_0001.mp4']==(
+        '49087b191b9e0494ba5da321cdfcf0062e0c4d7b87615d317084892e0b0a899e')
+    assert set(EXPECTED_SHA256)=={name for _d,_c,name,_s in tasks if '_flat_still_' in name}
+    assert all(len(value)==64 for value in EXPECTED_SHA256.values())
 
 
 def test_01_source_device_split_registration():

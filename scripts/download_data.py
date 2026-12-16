@@ -90,11 +90,16 @@ def main() -> None:
     parser.add_argument("--data-root", type=Path, default=None)
     parser.add_argument("--data-dir", type=Path, default=None, help="Alias of --data-root.")
     parser.add_argument("--limit", type=int, default=0, help="Download at most this many files. Zero means all.")
+    parser.add_argument("--dataset", default="", help="Keep only rows whose dataset column matches.")
     args = parser.parse_args()
     if args.data_root is not None and args.data_dir is not None and args.data_root != args.data_dir:
         raise SystemExit("data root was given two different paths")
     args.data_dir = args.data_root or args.data_dir or (ROOT / "data" / "sources")
     rows = read_manifest(args.manifest)
+    if args.dataset:
+        rows = [row for row in rows if row.get("dataset") == args.dataset]
+        if not rows:
+            raise SystemExit(f"no manifest rows for dataset {args.dataset}")
     if args.limit:
         rows = rows[: args.limit]
     failures = 0

@@ -68,7 +68,7 @@ python scripts/restore_tracked_copies.py
 python scripts/restore_tracked_copies.py --output-root /path/to/restored
 ```
 
-The twelve registered VISION inputs are downloaded by the acquisition script. It checks the registered file name and byte count:
+The twelve registered VISION inputs are downloaded by the acquisition script. It checks the registered file name and byte count. The six flat recordings are also checked against their registered SHA-256:
 
 ```bash
 python research/R0/scripts/download_sources.py
@@ -80,7 +80,7 @@ python scripts/prepare_data.py --data-root data/sources
 python scripts/prepare_templates.py
 ```
 
-`download_data.py` acquires the official files. It resumes a partial download, skips a file that already matches the registered checksum, and stops when a download has the wrong size or digest. It does not read a local cache.
+`download_data.py` acquires the official files. It resumes a partial download, skips a file that already matches the registered checksum, and stops when a download has the wrong size or digest. It does not read a local cache. `--dataset VideoACID` keeps the eight device archives. `scripts/recover_videoacid.py --archive-dir DIR` then checks each archive and the 232 recording checksums in `data/manifests/videoacid_members.csv`. Those recordings are not stored in this repository.
 
 A directory of files that have already been checked against the manifest can be supplied separately:
 
