@@ -1,0 +1,5 @@
+historical_path,tracked_path,bytes,sha256
+resources/smoke/A_E0.mp4,research/R0/resources/smoke/A_E0.mp4,1283,345f21fb14db56e3614dcf0ba6130bf84e7280072a0adc3cf875940598936a0e
+resources/smoke/A_E1.mp4,research/R0/resources/smoke/A_E1.mp4,77463,7cdc193bf16504c4bb0ec8ec160676d0aee272eb5ebf62c76a482b13893a4029
+resources/smoke/B_E1.mp4,research/R0/resources/smoke/B_E1.mp4,76926,78b6b05b9a0b0464aa187f03b7224427687fdaa90fb7c760faa9df6d7d323626
+datasets/VISION/manifests/VISION_files.txt,research/R0/resources/VISION_files.txt,3521636,318ef924c8f5f2403dd4e0ff9708b51c22d53bcee5af81772472c03eb9eadb5e
