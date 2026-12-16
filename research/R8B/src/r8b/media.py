@@ -354,6 +354,7 @@ def _fingerprints(source, windows) -> list[dict]:
             frames = [yuv420p_to_rgb(payload[index * size:(index + 1) * size], CROP_H, CROP_W, source["range_mode"]) for index in range(WINDOW_FRAMES)]
             fingerprints, _residuals = process_sequence(frames, (WINDOW_FRAMES,))
             array = np.asarray(fingerprints[WINDOW_FRAMES], dtype=np.float32)
+            destination.parent.mkdir(parents=True, exist_ok=True)
             np.save(destination, array)
             array_sha = sha256_file(destination)
             write_json(meta, {"sha256": array_sha, "fingerprint_id": identity})
