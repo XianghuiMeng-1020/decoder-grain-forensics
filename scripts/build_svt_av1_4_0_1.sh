@@ -37,7 +37,13 @@ fi
 cmake -S "$source_dir" -B "$prefix/build" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX="$prefix"
 cmake --build "$prefix/build" --parallel
 cmake --install "$prefix/build"
-version_text=$("$prefix/bin/SvtAv1EncApp" --version 2>&1 || true)
+app="$prefix/bin/SvtAv1EncApp"
+if [ "$(uname -s)" = "Darwin" ]; then
+  if ! otool -l "$app" | grep -F '@loader_path/../lib' >/dev/null; then
+    install_name_tool -add_rpath '@loader_path/../lib' "$app"
+  fi
+fi
+version_text=$("$app" --version 2>&1 || true)
 printf '%s\n' "$version_text"
 printf '%s\n' "$version_text" | grep -F "v$version" >/dev/null
 if printf '%s\n' "$version_text" | grep -F 'v4.3.0' >/dev/null; then
