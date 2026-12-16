@@ -1,0 +1,88 @@
+stage: "R1B"
+freeze_rule: "Written after canonical verification and before any registered encode."
+archives:
+  p0_zip: "PRIV12_P0_PI_HANDOFF.zip"
+  p0_sha256: "823103221c2d3129383ec196876470ad552f27b301ee9159e86015d773852eb1"
+  r0_r1a_zip: "PRIV12_R0_R1A_PI_HANDOFF.zip"
+  r0_r1a_sha256: "26f3695de846bd20cea68d6b87e4787cb0ca6e437ee148fa224e2c6218c4db34"
+  r0_r1a_bytes: 18166249
+devices:
+  - "D01"
+  - "D02"
+  - "D04"
+  - "D06"
+  - "D07"
+  - "D08"
+pairs:
+  -
+    - "D01"
+    - "D02"
+  -
+    - "D04"
+    - "D06"
+  -
+    - "D07"
+    - "D08"
+canonical:
+  skip_presented_frames: 16
+  retain_frames: 48
+  crop: "320x240 center crop from the stored historical geometry"
+  pixel_format: "yuv420p"
+  playback_fps: 15
+  ffmpeg_frame_selection: "select=between(n,16,63), fps_mode=passthrough"
+  fps_mode_note: "FFmpeg 8 name for the historical -vsync 0 extraction behavior"
+encoders:
+  svt: "ffmpeg libsvtav1 preset 6 crf 28 threads 1 film-grain 8 film-grain-denoise 1 keyint -1 scd 0 lp 1"
+  aom: "aomenc cpu-used 6 cq-level 28 end-usage q target-bitrate 0 threads 1 row-mt 0 denoise-noise-level 8"
+  e0: "same commands with SVT film-grain 0 and aomenc denoise-noise-level 0"
+  svt_keyframe: "ffmpeg -force_key_frames expr:eq(n,24) and enable-force-key-frames=1"
+  aom_keyframe: "kf-min-dist 24 and kf-max-dist 24"
+  rejected_svt_syntax: "svtav1-params force-key-frames=4f did not create a keyframe on an 8-frame D01 probe"
+  numerical_grain_setting: "8 is a shared operating point, not evidence that the encoders estimate equivalent grain"
+prediction:
+  rule: "Emit 7391, then repeatedly add 3381 modulo 65536 and replace a wrapped 0 with 7391."
+  presentation_diagnostic: "Compare a displayed seed with the historical linear value at the local presentation index."
+  consuming_prediction: "Compare grain-present, non-show-existing pictures ordered by packet offset with the recurrence."
+  new_process: "restarts at 7391"
+  keyframe: "does not restart the recurrence"
+  grain_absent_seed: "not applicable; never stored as zero"
+  same_position_category: "equal local presentation indices; source-index agreement is recorded separately"
+  source_record: "resources/ENCODER_SEED_IMPLEMENTATION_RECORD.md"
+aggregation_prefixes:
+  - 1
+  - 2
+  - 4
+  - 8
+  - 16
+  - 24
+  - 48
+residual_operator:
+  sigma: 1.2
+  mode: "reflect"
+  truncate: 4
+  excluded_border_pixels: 8
+metrics:
+  undefined_correlation: "zero variance"
+  covariance: "population covariance"
+  primary_matrix_score: "category medians and valid counts; no maximum-over-offset score"
+versions:
+  svt_runtime_version_string: "Svt[info]: SVT [version]:\tSVT-AV1 Encoder Lib v4.0.1"
+  aom_runtime_version_string: "AOMedia Project AV1 Encoder 3.12.1"
+  dav1d_runtime_version: "1.5.3"
+  ffmpeg_lists_libaom_av1_encoder: false
+implementation_sha256:
+  src/common.py: "aa6d384e787db6d6091b5e2a710776fb15c401c7003a90651d802f3d026e1aa0"
+  src/extract.py: "2ab4201e59817dc0cdd6fe6820c00c66b3d6d1518b517151d9fc3e66f09835e9"
+  src/encode.py: "395670c5399e13f088f0357c5f1c8d8c7501a2ed57353ff198fbab44aa747df6"
+  src/decode.py: "8e48c173a3846134c92c25f084c6f87432a6dd9e4e072728f2e170fcd882afe6"
+  src/analyze.py: "591c8e922de1ece86fae54919202e1b720ce2bd1a8e6c98d7b4d472d7b95172d"
+  src/figures.py: "f7020c5939c2ae7f19aafa8b5d530a716fd94b32467c63c2fe231da88bf0ba59"
+  src/run_r1b.py: "18ec0438eae48aafbcd180cf25f051ee78881db460bdc34b75a38f325401b4c3"
+  tests/test_r1b.py: "f7a2165970f3801e26575494c41269bdf1ca10851caf7187a55496162fd100b5"
+  tests/conftest.py: "2587453ebce9ea55574570b1a4d044dcc4fc09e617acec83c3187e5a69cef7e1"
+  resources/ENCODER_SEED_IMPLEMENTATION_RECORD.md: "d99ac0b6e804a682097d728c5eca22422df9392e1911ba2164fc6e46597473d4"
+  manifests/source_manifest.csv: "5ccf0b57c5c1657d0ce2a0877b70b7cb378858ac21059016b99f70bd727bedcc"
+  manifests/canonical_frame_manifest.csv: "5d5c67eb869abd314e6d2fd1b842166ecf49d67541cafea4b8cf274d7bf9702f"
+  manifests/encoder_environment_manifest.json: "8854cfb41f3165ff587cd2e4d87d5d03414a822185a31195d35e188c081afa38"
+  manifests/encoder_source_records.json: "3821792dbf79843a4c393d5ef37e7f4e703d597f5c508704310525696b2f5a1a"
+  configs/encoder_profiles.json: "9760f5c225a343fa3f8ffa011901aa2f4dbd8238dd925ca77c11515cdb8a0d0a"

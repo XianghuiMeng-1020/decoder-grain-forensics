@@ -74,3 +74,13 @@ def test_decoder_manifest_separates_grain_off_and_grain_on() -> None:
             assert row["e0_grain_free_identical"] == "True"
         else:
             assert row["off_raw_yuv_sha256"] != row["on_raw_yuv_sha256"]
+
+
+def test_r1b_protocol_keeps_registered_prediction_without_local_paths() -> None:
+    protocol = (ROOT / "research" / "R1B" / "manifests" / "r1b_frozen_protocol.yaml").read_text(encoding="utf-8")
+    assert "7391" in protocol and "3381" in protocol
+    assert "sigma: 1.2" in protocol
+    assert "retain_frames: 48" in protocol
+    assert "PRIV12_P0_PI_HANDOFF.zip" in protocol
+    assert "/Users/" not in protocol
+    assert "/workspace/" not in protocol
