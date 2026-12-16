@@ -356,7 +356,9 @@ def _verify():
 
 
 def independent_replay() -> dict:
-    report = _verify().independent_ccev()
+    verify = _verify()
+    verify.stage_temporal(ROOT / "outputs" / "numerical_replay")
+    report = verify.independent_ccev()
     report.update(
         {
             "family": "independent_devices",
