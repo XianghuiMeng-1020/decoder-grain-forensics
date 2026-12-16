@@ -57,8 +57,12 @@ def test_03_frame_extraction_crop_geometry():
 
 
 def test_04_identical_canonical_frames_across_conditions():
-    p=ROOT/'manifests/encoding_manifest.csv'
-    if not p.exists():pytest.skip('scientific encoding not executed')
+    candidates=(
+        ROOT/'manifests/encoding_manifest.csv',
+        ROOT.parents[1]/'data/manifests/mechanism/encoding_manifest.csv',
+    )
+    p=next((path for path in candidates if path.exists()), None)
+    if p is None:pytest.skip('scientific encoding not executed')
     with p.open(newline='') as f:rows=list(csv.DictReader(f))
     by={}
     for r in rows:by.setdefault((r['device'],r['category']),set()).add(r['canonical_sha256'])
